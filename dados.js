@@ -3975,7 +3975,7 @@ const CONTEUDO = {
   {
    "id": "com-adapt-03",
    "item": "*comunicacao",
-   "texto": "Dar ao aluno tempo para pensar antes de responder, sem o pressionar",
+   "texto": "Dar ao aluno tempo para pensar antes de responder, sem o apressar",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
@@ -4005,7 +4005,7 @@ const CONTEUDO = {
   {
    "id": "1a-02",
    "item": "1a",
-   "texto": "Acompanhar as instruções orais de apoio visual (ex.: instruções escritas no quadro, imagens, demonstração)",
+   "texto": "Acompanhar as instruções orais com apoio visual (ex.: instruções escritas no quadro, imagens, demonstração)",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
@@ -4045,7 +4045,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "comunicacao",
    "implementacao": "",
-   "eficacia": "Diminuição dos erros resultantes de instruções mal compreendidas"
+   "eficacia": "Realização da tarefa de acordo com a instrução, depois da verificação"
   },
   {
    "id": "frases-curtas",
@@ -4075,7 +4075,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "comunicacao",
    "implementacao": "",
-   "eficacia": "Consulta das instruções escritas pelo aluno e diminuição dos pedidos de ajuda"
+   "eficacia": "Consulta das instruções escritas pelo aluno, realização da tarefa e apoio individual ainda necessário"
   },
   {
    "id": "1a-07",
@@ -4105,7 +4105,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "comunicacao",
    "implementacao": "",
-   "eficacia": "Uso da lista pelo aluno com menos ajuda do adulto"
+   "eficacia": "Uso da lista pelo aluno com menos ajuda dos profissionais"
   },
   {
    "id": "1a-09",
@@ -4155,7 +4155,7 @@ const CONTEUDO = {
   {
    "id": "1b-02",
    "item": "1b",
-   "texto": "Acompanhar as explicações de apoio visual (ex.: imagens, esquemas, demonstração)",
+   "texto": "Acompanhar as explicações com apoio visual (ex.: imagens, esquemas, demonstração)",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
@@ -4240,7 +4240,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "comunicacao",
    "implementacao": "",
-   "eficacia": "Compreensão das expressões que surgem na aula, ou conhecimento pelo aluno de a quem pode perguntar"
+   "eficacia": "Explicação ou uso adequado, pelo aluno, das expressões que surgem na aula, ou pedido de esclarecimento quando não as conhece"
   },
   {
    "id": "2-02",
@@ -4270,7 +4270,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "comunicacao",
    "implementacao": "",
-   "eficacia": "Compreensão das expressões trabalhadas quando surgem"
+   "eficacia": "Explicação ou uso adequado, pelo aluno, das expressões trabalhadas quando surgem, ou pedido de esclarecimento quando não as conhece"
   },
   {
    "id": "2-04",
@@ -4315,7 +4315,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "comunicacao",
    "implementacao": "",
-   "eficacia": "Interações iniciadas pelo aluno com o par"
+   "eficacia": "Interações iniciadas pelo aluno com o colega com quem trabalha"
   },
   {
    "id": "3-03",
@@ -4359,7 +4359,7 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "comunicacao",
-   "implementacao": "Pedido de avaliação feito à equipa especializada",
+   "implementacao": "Pedido de avaliação apresentado à equipa especializada",
    "eficacia": ""
   },
   {
@@ -4390,7 +4390,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "comunicacao",
    "implementacao": "",
-   "eficacia": "Alternância de vez com menos orientação do adulto"
+   "eficacia": "Alternância de vez com menos orientação dos profissionais"
   },
   {
    "id": "4a-03",
@@ -4450,7 +4450,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "comunicacao",
    "implementacao": "",
-   "eficacia": "Respostas do aluno depois da reformulação"
+   "eficacia": "Respostas relacionadas com o que foi dito, depois da reformulação"
   },
   {
    "id": "apoio-visual-conversa",
@@ -4465,7 +4465,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "comunicacao",
    "implementacao": "",
-   "eficacia": "Respostas do aluno na conversa com o apoio visual"
+   "eficacia": "Respostas relacionadas com o que foi dito, com o apoio visual"
   },
   {
    "id": "4c-01",
@@ -4540,7 +4540,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "comunicacao",
    "implementacao": "",
-   "eficacia": "Pedidos de ajuda feitos pelo aluno quando precisa e apreciação do aluno sobre se se sentiu exposto"
+   "eficacia": "Pedidos de ajuda feitos pelo aluno quando precisa e indicação do aluno de se ter sentido, ou não, exposto"
   },
   {
    "id": "5-03",
@@ -4680,7 +4680,7 @@ const CONTEUDO = {
   {
    "id": "6a-05",
    "item": "6a",
-   "texto": "Garantir que os adultos do recreio, da cantina e dos transportes conhecem a forma de comunicação do aluno",
+   "texto": "Garantir que os profissionais do recreio, da cantina e dos transportes conhecem a forma de comunicação do aluno",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "",
@@ -4689,7 +4689,7 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "comunicacao",
-   "implementacao": "Forma de comunicação do aluno conhecida pelos adultos do recreio, da cantina e dos transportes",
+   "implementacao": "Forma de comunicação do aluno conhecida pelos profissionais do recreio, da cantina e dos transportes",
    "eficacia": ""
   },
   {
@@ -4719,7 +4719,7 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "comunicacao",
-   "implementacao": "Pedido de avaliação feito à equipa especializada",
+   "implementacao": "Pedido de avaliação apresentado à equipa especializada",
    "eficacia": ""
   },
   {
@@ -4735,7 +4735,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "interacao",
    "implementacao": "",
-   "eficacia": "Participação do aluno nas atividades em que quer entrar, com menos dificuldade e de uma forma que considera confortável, segundo a apreciação do aluno e a observação dos profissionais"
+   "eficacia": "Novas tentativas do aluno de se juntar aos colegas e apreciação do aluno sobre como se sente nessas tentativas"
   },
   {
    "id": "7-02",
@@ -4749,7 +4749,7 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "interacao",
-   "implementacao": "Seguimento do item respondido na revisão",
+   "implementacao": "Registo das dificuldades identificadas no acesso às atividades com colegas",
    "eficacia": ""
   },
   {
@@ -4780,12 +4780,12 @@ const CONTEUDO = {
    "bloco": "",
    "area": "interacao",
    "implementacao": "",
-   "eficacia": "Realização dos passos pelo aluno com menos ajuda do adulto, por comparação com o registo inicial"
+   "eficacia": "Realização dos passos pelo aluno com menos ajuda dos profissionais, por comparação com o registo inicial"
   },
   {
    "id": "7-05",
    "item": "7",
-   "texto": "Ensinar o aluno a juntar-se a uma atividade, com demonstração exata de como se faz",
+   "texto": "Ensinar o aluno a juntar-se a uma atividade, demonstrando passo a passo como se faz",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
@@ -4885,7 +4885,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "interacao",
    "implementacao": "",
-   "eficacia": "Cumprimento da sequência com menos orientação do adulto"
+   "eficacia": "Cumprimento da sequência com menos orientação dos profissionais"
   },
   {
    "id": "8-04",
@@ -4935,7 +4935,7 @@ const CONTEUDO = {
   {
    "id": "9-01",
    "item": "9",
-   "texto": "Recolher por outro meio a preferência do aluno sobre ter mais momentos de convívio com colegas, ou momentos de outro tipo, e com quem (ex.: imagens, escrita, escala)",
+   "texto": "Recolher, por um meio alternativo à pergunta oral (ex.: imagens, escrita, escala), a preferência do aluno sobre ter mais momentos de convívio com colegas, ou momentos de outro tipo, e com quem",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
@@ -4960,12 +4960,12 @@ const CONTEUDO = {
    "bloco": "",
    "area": "interacao",
    "implementacao": "Oportunidades de convívio acessíveis disponíveis na escola",
-   "eficacia": ""
+   "eficacia": "Participação do aluno, quando o deseja, e apreciação do aluno"
   },
   {
    "id": "9-03",
    "item": "9",
-   "texto": "Criar oportunidades de interação com colegas disponíveis e com interesses em comum, respeitando as preferências do aluno",
+   "texto": "Criar oportunidades de interação com colegas disponíveis e com interesses comuns, respeitando as preferências do aluno",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
@@ -4975,7 +4975,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "interacao",
    "implementacao": "",
-   "eficacia": "Participação do aluno da forma que desejava e apreciação do aluno sobre como correu"
+   "eficacia": "Participação do aluno da forma que pretende e apreciação do aluno sobre como correu"
   },
   {
    "id": "pares-interesses",
@@ -5005,7 +5005,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "interacao",
    "implementacao": "",
-   "eficacia": "Participação do aluno nas atividades ligadas aos seus interesses e apreciação do aluno sobre essas atividades"
+   "eficacia": "Participação do aluno nas atividades ligadas aos seus interesses e apreciação do aluno sobre como correram"
   },
   {
    "id": "9-06",
@@ -5020,12 +5020,12 @@ const CONTEUDO = {
    "bloco": "",
    "area": "interacao",
    "implementacao": "",
-   "eficacia": "Participação do aluno da forma que desejava, apreciação positiva do aluno sobre a experiência e ocorrência de interações recíprocas"
+   "eficacia": "Participação do aluno da forma que pretende, apreciação do aluno sobre a experiência e ocorrência de interações recíprocas"
   },
   {
    "id": "9-07",
    "item": "9",
-   "texto": "Organizar atividades em pequenos grupos a partir de interesses partilhados, com materiais e experiências adequados às preferências dos participantes",
+   "texto": "Organizar atividades em pequenos grupos a partir de interesses comuns, com materiais e experiências adequados às preferências dos participantes",
    "finalidade": "Adaptação",
    "ambito": "Turma ou individual",
    "depende": "",
@@ -5050,7 +5050,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "interacao",
    "implementacao": "",
-   "eficacia": "Uso do registo pelo aluno da forma que pretende e apreciação do aluno sobre a utilidade ou o agrado do registo"
+   "eficacia": "Uso do registo pelo aluno da forma que pretende e apreciação do aluno sobre se o registo lhe é útil ou agradável"
   },
   {
    "id": "9-09",
@@ -5100,7 +5100,7 @@ const CONTEUDO = {
   {
    "id": "9-12",
    "item": "9",
-   "texto": "Considerar, quando o aluno quer desenvolver relações com colegas e precisa de apoio estruturado para o conseguir, a organização de um grupo de apoio entre pares, com participação voluntária, preparação e acompanhamento por um adulto responsável («círculo de amigos»)",
+   "texto": "Considerar a organização de um grupo de apoio entre pares («círculo de amigos»), com participação voluntária, preparação e acompanhamento por um adulto responsável, quando o aluno quer desenvolver relações com colegas e precisa de apoio estruturado para o conseguir",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "Acordo informado do aluno, participação voluntária dos colegas, recursos da escola, acompanhamento por profissionais preparados. Não pressupõe divulgar informação pessoal do aluno à turma",
@@ -5115,7 +5115,7 @@ const CONTEUDO = {
   {
    "id": "10-01",
    "item": "10",
-   "texto": "Explicitar a toda a turma o que se espera em cada uma das situações identificadas (ex.: trabalho de grupo, recreio, cantina)",
+   "texto": "Explicitar a toda a turma o que se espera em cada uma das situações identificadas no item",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
@@ -5175,7 +5175,7 @@ const CONTEUDO = {
   {
    "id": "10-05",
    "item": "10",
-   "texto": "Analisar posteriormente com o aluno, com desenhos ou banda desenhada, as situações que o confundiram",
+   "texto": "Rever depois com o aluno, através de desenhos ou de banda desenhada, as situações que o confundiram",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
@@ -5199,7 +5199,7 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "interacao",
-   "implementacao": "Item respondido na revisão",
+   "implementacao": "Registo das observações realizadas num trabalho de grupo ou no recreio",
    "eficacia": ""
   },
   {
@@ -5295,7 +5295,7 @@ const CONTEUDO = {
   {
    "id": "11-07",
    "item": "11",
-   "texto": "Ensinar, num momento calmo, estratégias para se acalmar em locais com muitas pessoas, escolhidas pelo aluno",
+   "texto": "Ensinar ao aluno, num momento calmo, formas de se acalmar escolhidas por ele, para usar em locais com muitas pessoas",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
@@ -5305,7 +5305,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "sensorial",
    "implementacao": "",
-   "eficacia": "Uso de uma das estratégias escolhidas numa situação real"
+   "eficacia": "Uso, pelo aluno, de uma das formas escolhidas numa situação real"
   },
   {
    "id": "cantina-ambiente",
@@ -5325,7 +5325,7 @@ const CONTEUDO = {
   {
    "id": "13-02",
    "item": "13",
-   "texto": "Antecipar o toque da campainha e combinar com o aluno uma adaptação (ex.: aviso prévio, saída um pouco antes)",
+   "texto": "Avisar o aluno antes do toque da campainha ou combinar com ele outra adaptação (ex.: saída um pouco antes)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "A adaptação concreta depende do horário e da escola",
@@ -5365,7 +5365,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "sensorial",
    "implementacao": "",
-   "eficacia": "Permanência do aluno na tarefa sem pedidos de mudança de lugar"
+   "eficacia": "Participação do aluno nas atividades e apreciação do aluno sobre a adequação do lugar escolhido"
   },
   {
    "id": "13-05",
@@ -5400,7 +5400,7 @@ const CONTEUDO = {
   {
    "id": "13-07",
    "item": "13",
-   "texto": "Avaliar, com o aluno, a utilidade da proteção auditiva em situações concretas",
+   "texto": "Avaliar, com o aluno, a utilidade da proteção auditiva em situações concretas e usá-la naquelas em que se revele útil",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Quando for indicado, a orientação de um terapeuta ocupacional",
@@ -5425,7 +5425,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "sensorial",
    "implementacao": "Espaço disponível e conhecido pelo aluno, que sabe quando o pode usar",
-   "eficacia": "Regresso do aluno à atividade após o uso do espaço"
+   "eficacia": "Regresso do aluno à atividade após o uso do espaço e apreciação do aluno sobre a utilidade do espaço"
   },
   {
    "id": "13-09",
@@ -5440,12 +5440,12 @@ const CONTEUDO = {
    "bloco": "",
    "area": "sensorial",
    "implementacao": "",
-   "eficacia": "Regresso do aluno à atividade após a pausa"
+   "eficacia": "Regresso do aluno à atividade após a pausa e apreciação do aluno sobre a utilidade da pausa"
   },
   {
    "id": "13-10",
    "item": "13",
-   "texto": "Ensinar, num momento calmo, estratégias para se acalmar em situações de muito ruído, escolhidas pelo aluno (ex.: respirar, um objeto calmante)",
+   "texto": "Ensinar ao aluno, num momento calmo, formas de se acalmar escolhidas por ele, para usar em situações de muito ruído (ex.: respirar, um objeto calmante)",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
@@ -5455,7 +5455,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "sensorial",
    "implementacao": "",
-   "eficacia": "Uso de uma das estratégias escolhidas numa situação real"
+   "eficacia": "Uso, pelo aluno, de uma das formas escolhidas numa situação real"
   },
   {
    "id": "14-01",
@@ -5470,7 +5470,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "sensorial",
    "implementacao": "",
-   "eficacia": "Permanência do aluno na tarefa sem pedidos de mudança de lugar"
+   "eficacia": "Participação do aluno nas atividades e apreciação do aluno sobre a adequação do lugar escolhido"
   },
   {
    "id": "14-02",
@@ -5500,7 +5500,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "sensorial",
    "implementacao": "",
-   "eficacia": "Acompanhamento da aula pelo aluno sem necessidade de desviar o olhar da projeção"
+   "eficacia": "Acesso do aluno aos conteúdos através do suporte disponibilizado e apreciação do aluno sobre o desconforto sentido"
   },
   {
    "id": "14-04",
@@ -5635,7 +5635,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "sensorial",
    "implementacao": "Momentos e formas de movimento combinados com o aluno",
-   "eficacia": "Conclusão das tarefas e apreciação do aluno sobre como se sente"
+   "eficacia": "Uso, pelo aluno, dos momentos e das formas combinados, participação nas atividades e apreciação do aluno sobre como se sente"
   },
   {
    "id": "16-02",
@@ -5650,7 +5650,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "sensorial",
    "implementacao": "",
-   "eficacia": "Acompanhamento da aula com menos saídas do lugar, por comparação com o registo inicial"
+   "eficacia": "Participação do aluno nas atividades com movimento e apreciação do aluno sobre o seu conforto"
   },
   {
    "id": "16-03",
@@ -5709,8 +5709,8 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "sensorial",
-   "implementacao": "",
-   "eficacia": "Conclusão do teste"
+   "implementacao": "Decisão registada sobre as condições de realização dos testes",
+   "eficacia": "Conclusão dos testes nas condições acordadas e apreciação do aluno"
   },
   {
    "id": "16-07",
@@ -5760,7 +5760,7 @@ const CONTEUDO = {
   {
    "id": "17-03",
    "item": "17",
-   "texto": "Observar em que momentos os movimentos aumentam (ex.: cansaço, tensão, entusiasmo)",
+   "texto": "Observar em que momentos os movimentos ou os sons aumentam (ex.: em momentos de cansaço, tensão ou entusiasmo)",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
@@ -5769,13 +5769,13 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "sensorial",
-   "implementacao": "Situações em que os movimentos aumentam identificadas na revisão",
+   "implementacao": "Situações em que os movimentos ou os sons aumentam identificadas na revisão",
    "eficacia": ""
   },
   {
    "id": "17-04",
    "item": "17",
-   "texto": "Identificar o que acontece concretamente na aula quando surgem os movimentos ou os sons e se a organização da atividade ou do espaço pode resolver a dificuldade",
+   "texto": "Identificar o que acontece concretamente na aula quando surgem os movimentos ou os sons e verificar se a organização da atividade ou do espaço pode resolver a dificuldade observada",
    "finalidade": "Averiguação",
    "ambito": "Contexto",
    "depende": "",
@@ -5805,7 +5805,7 @@ const CONTEUDO = {
   {
    "id": "17-06",
    "item": "17",
-   "texto": "Procurar com o aluno, perante uma dificuldade concreta de participação, formas de a resolver, mantendo tanto quanto possível os movimentos ou as experiências sensoriais que ele considera importantes, sem pressupor a sua função",
+   "texto": "Procurar com o aluno formas de resolver uma dificuldade concreta de participação, mantendo tanto quanto possível os movimentos ou as experiências sensoriais que ele considera importantes, sem pressupor a sua função",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Ter-se percebido de onde vem a dificuldade",
@@ -5815,12 +5815,12 @@ const CONTEUDO = {
    "bloco": "",
    "area": "sensorial",
    "implementacao": "",
-   "eficacia": "Conclusão da tarefa sem que o aluno deixe de se movimentar como precisa"
+   "eficacia": "Participação do aluno na tarefa, mantendo os movimentos ou as experiências sensoriais que considera importantes, e apreciação do aluno"
   },
   {
    "id": "17-07",
    "item": "17",
-   "texto": "Reduzir os fatores de tensão e prever pausas antes dos momentos em que os movimentos costumam aumentar",
+   "texto": "Reduzir os fatores de tensão e prever pausas antes dos momentos em que os movimentos ou os sons costumam aumentar",
    "finalidade": "Adaptação",
    "ambito": "Turma ou individual",
    "depende": "",
@@ -5835,7 +5835,7 @@ const CONTEUDO = {
   {
    "id": "17-08",
    "item": "17",
-   "texto": "Combinar com o aluno um sinal discreto para quando for necessário interromper",
+   "texto": "Combinar com o aluno, se este concordar, um sinal discreto para indicar quando é necessário interromper os movimentos ou os sons, nas situações em que estes causam uma dificuldade concreta de participação",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo do aluno",
@@ -5845,7 +5845,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "sensorial",
    "implementacao": "",
-   "eficacia": "Continuação da atividade pelo aluno com o sinal combinado, sem aumento do desconforto"
+   "eficacia": "Continuação da atividade pelo aluno com o sinal combinado e apreciação do aluno sobre o desconforto sentido"
   },
   {
    "id": "19-01",
@@ -5859,13 +5859,13 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "sensorial",
-   "implementacao": "Momentos de risco e objetos envolvidos conhecidos pelos profissionais envolvidos",
+   "implementacao": "Supervisão reforçada nos momentos de risco e objetos identificados retirados do alcance",
    "eficacia": "Registo, na revisão, da ocorrência ou não de novos incidentes"
   },
   {
    "id": "19-02",
    "item": "19",
-   "texto": "Analisar a circunstância identificada e preveni-la (ex.: guardar objetos pequenos fora do alcance)",
+   "texto": "Analisar a circunstância identificada e tomar medidas para prevenir o risco (ex.: guardar objetos pequenos fora do alcance)",
    "finalidade": "Segurança",
    "ambito": "Contexto",
    "depende": "",
@@ -5965,7 +5965,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "seguranca-bem-estar",
    "implementacao": "",
-   "eficacia": "Resposta do aluno, com indicação do local onde sente dor ou mal-estar (observação)"
+   "eficacia": "Resposta do aluno, com indicação do local onde sente dor ou mal-estar, registada por observação"
   },
   {
    "id": "6b-02",
@@ -6060,7 +6060,7 @@ const CONTEUDO = {
   {
    "id": "12-02",
    "item": "12",
-   "texto": "Assegurar a supervisão de adultos nos espaços e momentos em que os episódios ocorreram",
+   "texto": "Assegurar a supervisão por profissionais nos espaços e momentos em que os episódios ocorreram",
    "finalidade": "Segurança",
    "ambito": "Contexto",
    "depende": "Organização dos assistentes operacionais",
@@ -6070,7 +6070,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "seguranca-bem-estar",
    "implementacao": "",
-   "eficacia": "Apreciação do aluno sobre o modo como se sente nesses espaços e registo de novos episódios até à revisão"
+   "eficacia": "Apreciação do aluno sobre como se sente nesses espaços e registo de novos episódios até à revisão"
   },
   {
    "id": "pessoa-referencia",
@@ -6084,13 +6084,13 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "seguranca-bem-estar",
-   "implementacao": "Pessoa de referência identificada e conhecida pelo aluno",
+   "implementacao": "Pessoa de referência definida e conhecida pelo aluno",
    "eficacia": "Recurso do aluno à pessoa de referência quando precisa"
   },
   {
    "id": "12-04",
    "item": "12",
-   "texto": "Recolher, individualmente e com privacidade, a perspetiva do aluno sobre as interações com os pares e o seu bem-estar nos intervalos",
+   "texto": "Perguntar ao aluno, em privado e de forma direta, como decorrem os intervalos e com quem está",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
@@ -6114,7 +6114,7 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "seguranca-bem-estar",
-   "implementacao": "Item com resposta na revisão",
+   "implementacao": "Registo das observações realizadas nos intervalos, na cantina e nos corredores",
    "eficacia": ""
   },
   {
@@ -6145,7 +6145,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "seguranca-bem-estar",
    "implementacao": "",
-   "eficacia": "Referência do aluno a um maior acompanhamento nesses espaços"
+   "eficacia": "Apreciação do aluno sobre como se sente nesses espaços e registo de novos episódios até à revisão"
   },
   {
    "id": "turma-diferencas",
@@ -6205,7 +6205,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "seguranca-bem-estar",
    "implementacao": "",
-   "eficacia": "Ajuste da roupa pelo aluno com menos lembretes do adulto"
+   "eficacia": "Ajuste da roupa pelo aluno com menos lembretes dos profissionais"
   },
   {
    "id": "18-04",
@@ -6255,7 +6255,7 @@ const CONTEUDO = {
   {
    "id": "22-02",
    "item": "22",
-   "texto": "Perguntar ao aluno e à família como decorre o dia fora da escola",
+   "texto": "Recolher, junto do aluno e da família, informação sobre o modo como decorre o dia fora da escola",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
@@ -6264,7 +6264,7 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "seguranca-bem-estar",
-   "implementacao": "Item com resposta na revisão",
+   "implementacao": "Registo da informação recolhida junto do aluno e da família sobre o dia fora da escola",
    "eficacia": ""
   },
   {
@@ -6315,7 +6315,7 @@ const CONTEUDO = {
   {
    "id": "23a-01",
    "item": "23a",
-   "texto": "Recolher, num momento calmo, a perspetiva do aluno sobre as contrariedades que lhe custam mais e sobre o que o ajuda",
+   "texto": "Recolher, num momento de tranquilidade, a perspetiva do aluno sobre as contrariedades que lhe causam maior desconforto e os apoios que considera úteis",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
@@ -6330,7 +6330,7 @@ const CONTEUDO = {
   {
    "id": "23a-02",
    "item": "23a",
-   "texto": "Reconhecer o que o aluno sente (ex.: «Isto é mesmo difícil») e disponibilizar uma pausa curta",
+   "texto": "Reconhecer o que o aluno sente (ex.: «Isto é mesmo difícil») e propor uma pausa curta",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
@@ -6385,7 +6385,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "seguranca-bem-estar",
    "implementacao": "",
-   "eficacia": "Aceitação da correção pelo aluno e continuação da tarefa"
+   "eficacia": "Continuação da tarefa após a correção e apreciação do aluno sobre o desconforto sentido"
   },
   {
    "id": "23a-06",
@@ -6400,7 +6400,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "seguranca-bem-estar",
    "implementacao": "",
-   "eficacia": "Conclusão do jogo pelo aluno, independentemente do resultado"
+   "eficacia": "Conclusão do jogo, independentemente do resultado, e apreciação do aluno sobre o desconforto sentido"
   },
   {
    "id": "23a-07",
@@ -6459,13 +6459,13 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "seguranca-bem-estar",
-   "implementacao": "Efeito do desconforto na atividade identificado na revisão",
+   "implementacao": "Situações em que surge o desconforto e efeito na atividade identificados na revisão",
    "eficacia": ""
   },
   {
    "id": "23b-01",
    "item": "23b",
-   "texto": "Identificar os sinais iniciais de sobrecarga e disponibilizar uma pausa numa fase precoce",
+   "texto": "Identificar os sinais iniciais de sobrecarga e propor uma pausa logo que surjam",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
@@ -6475,7 +6475,7 @@ const CONTEUDO = {
    "bloco": "Sinais iniciais",
    "area": "seguranca-bem-estar",
    "implementacao": "",
-   "eficacia": "Registo de episódios que não chegam ao pico de intensidade"
+   "eficacia": "Intensidade dos episódios em que a pausa foi proposta, registada com critérios previamente definidos, por comparação com os episódios anteriores"
   },
   {
    "id": "apoio-visual-pausa",
@@ -6505,7 +6505,7 @@ const CONTEUDO = {
    "bloco": "Sinais iniciais",
    "area": "seguranca-bem-estar",
    "implementacao": "",
-   "eficacia": "Resposta dos adultos sem acréscimo de desconforto para o aluno"
+   "eficacia": "Efeito da resposta dos adultos no desconforto do aluno, segundo o registo do episódio e a apreciação posterior do aluno"
   },
   {
    "id": "23b-04",
@@ -6535,7 +6535,7 @@ const CONTEUDO = {
    "bloco": "Durante o episódio",
    "area": "seguranca-bem-estar",
    "implementacao": "Procedimentos conhecidos pelos profissionais que acompanham o aluno",
-   "eficacia": "Registo, na revisão, sobre se a resposta dos adultos garantiu a segurança"
+   "eficacia": "Registo, na revisão, do modo como a resposta dos adultos garantiu, ou não, a segurança"
   },
   {
    "id": "23b-06",
@@ -6550,7 +6550,7 @@ const CONTEUDO = {
    "bloco": "Durante o episódio",
    "area": "seguranca-bem-estar",
    "implementacao": "",
-   "eficacia": "Resposta dos adultos sem acréscimo de desconforto, segundo o registo do episódio e a apreciação posterior do aluno"
+   "eficacia": "Efeito da resposta dos adultos no desconforto do aluno, segundo o registo do episódio e a apreciação posterior do aluno"
   },
   {
    "id": "23b-07",
@@ -6565,7 +6565,7 @@ const CONTEUDO = {
    "bloco": "Durante o episódio",
    "area": "seguranca-bem-estar",
    "implementacao": "",
-   "eficacia": "Resposta dos adultos sem acréscimo de desconforto, segundo o registo do episódio"
+   "eficacia": "Efeito da resposta dos adultos no desconforto do aluno, segundo o registo do episódio e a apreciação posterior do aluno"
   },
   {
    "id": "23b-08",
@@ -6595,7 +6595,7 @@ const CONTEUDO = {
    "bloco": "Recuperação",
    "area": "seguranca-bem-estar",
    "implementacao": "",
-   "eficacia": "Regresso do aluno à rotina quando está pronto"
+   "eficacia": "Regresso do aluno à rotina, sem lhe terem sido exigidas explicações nem pedidos de desculpa"
   },
   {
    "id": "23b-10",
@@ -6630,7 +6630,7 @@ const CONTEUDO = {
   {
    "id": "23b-12",
    "item": "23b",
-   "texto": "Registar o que acontece antes, durante e depois de cada episódio, para identificar as situações em que surgem (ex.: hora do dia, tipo de tarefa, contexto)",
+   "texto": "Registar o que acontece antes, durante e depois de cada episódio, para identificar as situações em que os episódios surgem (ex.: hora do dia, tipo de tarefa, contexto)",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
@@ -6645,7 +6645,7 @@ const CONTEUDO = {
   {
    "id": "pedir-pausa-ajuda",
    "item": "23b",
-   "texto": "Ensinar e manter disponíveis formas acessíveis de o aluno pedir uma pausa ou ajuda antes de chegar ao limite",
+   "texto": "Ensinar e manter disponíveis formas acessíveis de o aluno pedir uma pausa ou ajuda antes de o desconforto aumentar",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
@@ -6654,13 +6654,13 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "Prevenção",
    "area": "seguranca-bem-estar",
-   "implementacao": "Forma de pedir pausa ou ajuda acessível ao aluno",
-   "eficacia": "Uso, pelo aluno, da forma de pedir em algumas situações, tendo em conta que pode não prevenir todos os episódios"
+   "implementacao": "Forma de pedir pausa ou ajuda disponível e acessível ao aluno",
+   "eficacia": "Pedidos de pausa ou de ajuda feitos pelo aluno em situações reais (esta forma pode não prevenir todos os episódios)"
   },
   {
    "id": "23b-14",
    "item": "23b",
-   "texto": "Disponibilizar pausas regulares antes dos momentos em que a sobrecarga costuma surgir",
+   "texto": "Propor pausas regulares antes dos momentos em que a sobrecarga costuma surgir",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
@@ -6670,7 +6670,7 @@ const CONTEUDO = {
    "bloco": "Prevenção",
    "area": "seguranca-bem-estar",
    "implementacao": "",
-   "eficacia": "Redução das situações de sobrecarga nesses momentos, segundo os registos"
+   "eficacia": "Episódios de mal-estar intenso nesses momentos, por comparação com o registo inicial"
   },
   {
    "id": "23b-15",
@@ -6690,7 +6690,7 @@ const CONTEUDO = {
   {
    "id": "23b-16",
    "item": "23b",
-   "texto": "Disponibilizar um espaço calmo, com elementos de que o aluno gosta, para onde pode ir antes de a sobrecarga aumentar",
+   "texto": "Disponibilizar um espaço calmo, com elementos de que o aluno gosta, para onde possa ir antes de a sobrecarga aumentar",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "Haver um espaço disponível",
@@ -6700,7 +6700,7 @@ const CONTEUDO = {
    "bloco": "Prevenção",
    "area": "seguranca-bem-estar",
    "implementacao": "Espaço disponível e aluno informado sobre quando o pode usar",
-   "eficacia": ""
+   "eficacia": "Uso do espaço pelo aluno e apreciação do aluno sobre a sua utilidade"
   },
   {
    "id": "23b-17",
@@ -6715,12 +6715,12 @@ const CONTEUDO = {
    "bloco": "Prevenção",
    "area": "seguranca-bem-estar",
    "implementacao": "",
-   "eficacia": "Redução das situações de sobrecarga nesses momentos, segundo os registos"
+   "eficacia": "Episódios de mal-estar intenso nesses momentos, por comparação com o registo inicial"
   },
   {
    "id": "23b-18",
    "item": "23b",
-   "texto": "Elaborar um plano para os episódios de mal-estar intenso, articulado com os procedimentos de segurança da escola",
+   "texto": "Elaborar, com a participação do aluno e da família, um plano de prevenção e resposta aos episódios de mal-estar intenso, articulado com os procedimentos de segurança da escola",
    "finalidade": "Segurança",
    "ambito": "Individual",
    "depende": "Acordo da família",
@@ -6729,8 +6729,8 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "Equipa",
    "area": "seguranca-bem-estar",
-   "implementacao": "Plano elaborado, disponibilizado e conhecido pelos profissionais envolvidos",
-   "eficacia": ""
+   "implementacao": "Plano elaborado com o aluno e a família e conhecido pelos profissionais que acompanham o aluno",
+   "eficacia": "Registo, na revisão, dos episódios ocorridos e do modo como o plano foi aplicado"
   },
   {
    "id": "23b-19",
@@ -6774,7 +6774,7 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "seguranca-bem-estar",
-   "implementacao": "Item com resposta na revisão",
+   "implementacao": "Registo da informação recolhida junto da família sobre as mudanças observadas e o seu início",
    "eficacia": ""
   },
   {
@@ -6820,7 +6820,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "seguranca-bem-estar",
    "implementacao": "Redução e regresso gradual acordados com o aluno e a família",
-   "eficacia": "Retoma das exigências habituais pelo aluno sem regresso do cansaço"
+   "eficacia": "Regresso gradual às exigências habituais sem reaparecimento do cansaço, segundo o aluno e a família"
   },
   {
    "id": "24a-06",
@@ -6870,7 +6870,7 @@ const CONTEUDO = {
   {
    "id": "24b-03",
    "item": "24b",
-   "texto": "Perguntar à família se notou que o aluno deixou de fazer coisas que fazia",
+   "texto": "Perguntar à família se observou que o aluno deixou de realizar atividades que antes realizava",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
@@ -6879,7 +6879,7 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "seguranca-bem-estar",
-   "implementacao": "Item com resposta na revisão",
+   "implementacao": "Registo da informação recolhida junto da família",
    "eficacia": ""
   },
   {
@@ -6915,7 +6915,7 @@ const CONTEUDO = {
   {
    "id": "20-02",
    "item": "20",
-   "texto": "Conversar, em situações reais, sobre o que cada pessoa poderá estar a sentir («O que achas que a Maria pode estar a sentir? Porquê?»)",
+   "texto": "Conversar, em situações reais, sobre o que cada pessoa poderá estar a sentir (ex.: «O que achas que a Maria pode estar a sentir? Porquê?»)",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
@@ -6925,7 +6925,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "emocoes-rotinas",
    "implementacao": "",
-   "eficacia": "Identificação ou comunicação pelo aluno, por qualquer meio, das pistas da situação em que assenta a emoção que sugere"
+   "eficacia": "Identificação ou comunicação pelo aluno, por qualquer meio, das pistas da situação em que se baseou para sugerir a emoção"
   },
   {
    "id": "20-03",
@@ -6985,12 +6985,12 @@ const CONTEUDO = {
    "bloco": "",
    "area": "emocoes-rotinas",
    "implementacao": "",
-   "eficacia": "Uso do apoio visual pelo aluno ou pelos colegas para falar do que sentem"
+   "eficacia": "Uso do apoio visual pelo aluno para falar do que ele ou os outros poderão estar a sentir"
   },
   {
    "id": "20-07",
    "item": "20",
-   "texto": "Explicitar verbalmente as emoções dos adultos nas situações relevantes, sem depender apenas da interpretação de sinais não verbais",
+   "texto": "Explicitar verbalmente as emoções dos adultos nas situações relevantes, para que o aluno não dependa apenas da interpretação de sinais não verbais",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
@@ -7065,7 +7065,7 @@ const CONTEUDO = {
   {
    "id": "21-04",
    "item": "21",
-   "texto": "Conversar regularmente com o aluno, em privado, e dar-lhe espaço para dizer como se sente",
+   "texto": "Conversar regularmente com o aluno, em privado, proporcionando-lhe a oportunidade de comunicar como se sente",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
@@ -7140,7 +7140,7 @@ const CONTEUDO = {
   {
    "id": "pedir-pausa-ajuda",
    "item": "21",
-   "texto": "Ensinar e manter disponíveis formas acessíveis de o aluno pedir uma pausa ou ajuda antes de chegar ao limite",
+   "texto": "Ensinar e manter disponíveis formas acessíveis de o aluno pedir uma pausa ou ajuda antes de o desconforto aumentar",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
@@ -7320,7 +7320,7 @@ const CONTEUDO = {
   {
    "id": "26-03",
    "item": "26",
-   "texto": "Preparar o aluno para as alterações previstas através de uma história curta ou de fotografias (ex.: visitas de estudo, professores substitutos, locais novos)",
+   "texto": "Preparar o aluno para as alterações previstas (ex.: visitas de estudo, professores substitutos, locais novos) através de uma história curta ou de fotografias",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
@@ -7345,7 +7345,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "emocoes-rotinas",
    "implementacao": "",
-   "eficacia": "Compreensão pelo aluno do que mudou, apoio ajustado às suas necessidades e retoma ou reorganização da participação"
+   "eficacia": "Indicação pelo aluno, por qualquer meio, do que mudou e retoma ou reorganização da participação"
   },
   {
    "id": "26-05",
@@ -7410,7 +7410,7 @@ const CONTEUDO = {
   {
    "id": "26-09",
    "item": "26",
-   "texto": "Reconhecer junto do aluno a dificuldade que as mudanças lhe causam («Sei que isto mudou. Vamos ver juntos o que vai acontecer»)",
+   "texto": "Reconhecer junto do aluno a dificuldade que as mudanças lhe causam (ex.: «Sei que isto mudou. Vamos ver juntos o que vai acontecer»)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
@@ -7435,7 +7435,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "emocoes-rotinas",
    "implementacao": "",
-   "eficacia": "Regresso do aluno à atividade após a pausa"
+   "eficacia": "Regresso do aluno à atividade após a pausa e apreciação do aluno sobre a utilidade da pausa"
   },
   {
    "id": "26-11",
@@ -7465,7 +7465,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "emocoes-rotinas",
    "implementacao": "",
-   "eficacia": "Contributo dos interesses para a participação ou a aprendizagem nas tarefas, segundo a apreciação dos docentes e do aluno"
+   "eficacia": "Participação do aluno nas tarefas que incluem os seus interesses, por comparação com as restantes, e apreciação do aluno"
   },
   {
    "id": "ligar-conceitos-interesses",
@@ -7480,7 +7480,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "emocoes-rotinas",
    "implementacao": "",
-   "eficacia": "Uso do conceito pelo aluno ao falar do seu interesse ou de outra situação"
+   "eficacia": "Uso do conceito pelo aluno quando fala do seu interesse ou de outra situação"
   },
   {
    "id": "27-03",
@@ -7500,7 +7500,7 @@ const CONTEUDO = {
   {
    "id": "27-04",
    "item": "27",
-   "texto": "Definir com o aluno momentos do dia dedicados ao interesse, como descanso, e assinalá-los no horário visual",
+   "texto": "Definir com o aluno momentos do dia dedicados ao interesse, como forma de descanso, e assinalá-los no horário visual",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
@@ -7540,12 +7540,12 @@ const CONTEUDO = {
    "bloco": "",
    "area": "emocoes-rotinas",
    "implementacao": "",
-   "eficacia": "Menor desconforto do aluno nas mudanças de atividade, por comparação com o registo inicial, e apreciação do aluno sobre o desconforto sentido"
+   "eficacia": "Mudança de atividade com menos desconforto, segundo a observação e a apreciação do aluno"
   },
   {
    "id": "27-07",
    "item": "27",
-   "texto": "Definir com o aluno, quando há dificuldades concretas em conversas sobre outros temas, formas de apoiar a alternância e a continuidade da conversa, mantendo oportunidades para partilhar os seus interesses",
+   "texto": "Definir com o aluno formas de apoiar a alternância e a continuidade da conversa, mantendo oportunidades para partilhar os seus interesses, quando há dificuldades concretas em conversas sobre outros temas",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
@@ -7585,7 +7585,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "aprendizagem",
    "implementacao": "",
-   "eficacia": "Compreensão dos conceitos trabalhados com menos mediação individual, por comparação com o registo inicial"
+   "eficacia": "Explicação ou aplicação, pelo aluno, dos conceitos trabalhados, com menos mediação individual, por comparação com o registo inicial"
   },
   {
    "id": "ligar-conceitos-interesses",
@@ -7645,7 +7645,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "aprendizagem",
    "implementacao": "",
-   "eficacia": "Compreensão de cada parte antes da passagem à seguinte"
+   "eficacia": "Explicação ou aplicação, pelo aluno, de cada parte trabalhada antes da passagem à seguinte"
   },
   {
    "id": "28-06",
@@ -7695,7 +7695,7 @@ const CONTEUDO = {
   {
    "id": "29-02",
    "item": "29",
-   "texto": "Observar os sinais iniciais de dificuldade (ex.: desistir rapidamente, ficar parado a olhar) e disponibilizar ajuda antes de o aluno abandonar a tarefa",
+   "texto": "Observar os sinais iniciais de dificuldade (ex.: interrupção da tarefa ou ausência de progressão) e oferecer ajuda antes de o aluno abandonar a tarefa",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
@@ -7780,7 +7780,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "aprendizagem",
    "implementacao": "",
-   "eficacia": "Tarefas concluídas, por comparação com o registo inicial, e apreciação do aluno sobre o interesse do reforço"
+   "eficacia": "Tarefas concluídas, por comparação com o registo inicial, e apreciação do aluno sobre se o reforço lhe interessa"
   },
   {
    "id": "instrucoes-passo-a-passo",
@@ -7810,7 +7810,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "aprendizagem",
    "implementacao": "",
-   "eficacia": "Início da tarefa sem necessidade de perguntar o que tem de fazer"
+   "eficacia": "Início da tarefa depois de ver o exemplo, com menos apoio individual"
   },
   {
    "id": "tarefa-dividida",
@@ -7840,7 +7840,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "aprendizagem",
    "implementacao": "",
-   "eficacia": "Início das tarefas com menos ajuda do adulto, por comparação com o registo inicial"
+   "eficacia": "Início das tarefas com menos ajuda dos profissionais, por comparação com o registo inicial"
   },
   {
    "id": "tarefa-dividida",
@@ -7870,7 +7870,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "aprendizagem",
    "implementacao": "",
-   "eficacia": "Regresso à tarefa após cada pausa"
+   "eficacia": "Regresso do aluno à tarefa após cada pausa e apreciação do aluno sobre a utilidade das pausas"
   },
   {
    "id": "ensinar-lista-passos",
@@ -7885,7 +7885,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "aprendizagem",
    "implementacao": "",
-   "eficacia": "Uso da lista com menos ajuda do adulto"
+   "eficacia": "Uso da lista com menos ajuda dos profissionais"
   },
   {
    "id": "31-01",
@@ -7935,7 +7935,7 @@ const CONTEUDO = {
   {
    "id": "32a-01",
    "item": "32a",
-   "texto": "Sinalizar o momento em que decorreu metade do tempo e a aproximação do final",
+   "texto": "Avisar o aluno quando tiver decorrido metade do tempo e quando o final estiver próximo",
    "finalidade": "Adaptação",
    "ambito": "Turma ou individual",
    "depende": "",
@@ -7960,7 +7960,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "aprendizagem",
    "implementacao": "",
-   "eficacia": "Acompanhamento do tempo com o temporizador e com menos avisos do adulto"
+   "eficacia": "Acompanhamento do tempo com o temporizador e com menos avisos dos profissionais"
   },
   {
    "id": "32b-01",
@@ -8055,7 +8055,7 @@ const CONTEUDO = {
   {
    "id": "33a-04",
    "item": "33a",
-   "texto": "Disponibilizar folhas com espaços maiores e linhas guia, e instrumentos de escrita adaptados (ex.: lápis triangulares, grips)",
+   "texto": "Disponibilizar folhas com espaços maiores e linhas de orientação, bem como instrumentos de escrita adaptados (ex.: lápis triangulares, adaptadores de preensão)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
@@ -8220,7 +8220,7 @@ const CONTEUDO = {
   {
    "id": "familia-mesmas-palavras",
    "item": "34a",
-   "texto": "Acordar com a família o uso, na escola, das mesmas palavras, sinais e passos adotados em casa",
+   "texto": "Combinar com a família o uso, na escola, das mesmas palavras, sinais e passos adotados em casa",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo da família",
@@ -8280,7 +8280,7 @@ const CONTEUDO = {
   {
    "id": "familia-mesmas-palavras",
    "item": "34b",
-   "texto": "Acordar com a família o uso, na escola, das mesmas palavras, sinais e passos adotados em casa",
+   "texto": "Combinar com a família o uso, na escola, das mesmas palavras, sinais e passos adotados em casa",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo da família",
@@ -8340,7 +8340,7 @@ const CONTEUDO = {
   {
    "id": "cantina-informar-ajuda",
    "item": "35a",
-   "texto": "Informar os adultos da cantina sobre a ajuda de que o aluno precisa e a forma de a prestar",
+   "texto": "Informar os profissionais da cantina sobre a ajuda de que o aluno precisa e a forma de a prestar",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "",
@@ -8349,7 +8349,7 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "autonomia",
-   "implementacao": "Adultos da cantina informados sobre a ajuda de que o aluno precisa e a forma de a prestar",
+   "implementacao": "Profissionais da cantina informados sobre a ajuda de que o aluno precisa e a forma de a prestar",
    "eficacia": ""
   },
   {
@@ -8385,7 +8385,7 @@ const CONTEUDO = {
   {
    "id": "35b-02",
    "item": "35b",
-   "texto": "Acordar com a família o uso de embalagens mais fáceis de abrir nos alimentos que o aluno traz de casa",
+   "texto": "Combinar com a família o uso de embalagens mais fáceis de abrir nos alimentos que o aluno traz de casa",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo da família",
@@ -8415,7 +8415,7 @@ const CONTEUDO = {
   {
    "id": "cantina-informar-ajuda",
    "item": "35b",
-   "texto": "Informar os adultos da cantina sobre a ajuda de que o aluno precisa e a forma de a prestar",
+   "texto": "Informar os profissionais da cantina sobre a ajuda de que o aluno precisa e a forma de a prestar",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "",
@@ -8424,7 +8424,7 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "autonomia",
-   "implementacao": "Adultos da cantina informados sobre a ajuda de que o aluno precisa e a forma de a prestar",
+   "implementacao": "Profissionais da cantina informados sobre a ajuda de que o aluno precisa e a forma de a prestar",
    "eficacia": ""
   },
   {
@@ -8439,13 +8439,13 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "autonomia",
-   "implementacao": "Item com resposta no momento da revisão",
+   "implementacao": "Registo da informação recolhida junto do aluno e da família sobre as opções alimentares disponíveis",
    "eficacia": ""
   },
   {
    "id": "36-02",
    "item": "36",
-   "texto": "Acordar com a família e com a cozinha alternativas aceitáveis para os dias em que o aluno não come o que é servido",
+   "texto": "Combinar com a família e com a cozinha alternativas aceitáveis para os dias em que o aluno não come o que é servido",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "Recursos da cantina",
@@ -8460,7 +8460,7 @@ const CONTEUDO = {
   {
    "id": "36-03",
    "item": "36",
-   "texto": "Informar os adultos da cantina sobre as alternativas alimentares acordadas",
+   "texto": "Informar os profissionais da cantina sobre as alternativas alimentares acordadas",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "",
@@ -8469,7 +8469,7 @@ const CONTEUDO = {
    "pratica": "",
    "bloco": "",
    "area": "autonomia",
-   "implementacao": "Adultos da cantina informados sobre a alternativa acordada",
+   "implementacao": "Profissionais da cantina informados sobre a alternativa acordada",
    "eficacia": ""
   },
   {
@@ -8500,7 +8500,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "autonomia",
    "implementacao": "",
-   "eficacia": "Refeição feita pelo aluno e apreciação do próprio sobre como se sente nesse ambiente, por comparação com a situação anterior"
+   "eficacia": "Refeição feita pelo aluno e apreciação do próprio sobre como se sente nesse ambiente, por comparação com o registo inicial"
   },
   {
    "id": "36-06",
@@ -8595,7 +8595,7 @@ const CONTEUDO = {
   {
    "id": "38-03",
    "item": "38",
-   "texto": "Acordar com um colega que acompanhe o aluno nas primeiras mudanças de sala",
+   "texto": "Combinar com o aluno e com um colega o acompanhamento nas primeiras mudanças de sala, revendo a necessidade deste apoio de acordo com a evolução do aluno",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo do aluno e do colega",
@@ -8605,7 +8605,7 @@ const CONTEUDO = {
    "bloco": "",
    "area": "autonomia",
    "implementacao": "",
-   "eficacia": "Realização das mudanças de sala com o apoio acordado e apreciação do aluno sobre como se sente. Retirada do apoio do colega se e quando fizer sentido para o aluno"
+   "eficacia": "Realização das mudanças de sala com o apoio acordado e apreciação do aluno sobre como se sente"
   },
   {
    "id": "38-04",

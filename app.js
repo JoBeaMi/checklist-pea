@@ -941,7 +941,7 @@ const rotuloItem = id => CONTEUDO.rotulos[id] || ITENS[id].titulo;
 const NIVEL_APOIO = { 'Ajuda pontual': 'apoio individual pontual', 'Ajuda frequente': 'apoio individual frequente', 'Ajuda sistemática': 'apoio individual sistemático' };
 const BENEFICIO = { pouco: 'benefício reduzido', ajuda: 'algum benefício', muito: 'benefício claro', cedo: 'ainda sem informação suficiente para apreciar o benefício' };
 const ESTADO_TXT = { pratica: 'Implementado', nao: 'Previsto para implementação', impossivel: 'Não implementável nas condições atuais' };
-const MOTIVO_RELATORIO = { recursos: 'faltam materiais ou recursos', tempo: 'falta de tempo', formacao: 'falta de formação ou de apoio', espaco: 'o espaço ou a organização da escola não permitem', naoadequa: 'não se adequa a este aluno', outro: 'outro motivo' };
+const MOTIVO_RELATORIO = { recursos: 'faltam materiais ou recursos', tempo: 'falta tempo', formacao: 'falta formação ou apoio', espaco: 'o espaço ou a organização da escola não o permitem', naoadequa: 'não se adequa a este aluno', outro: 'outro motivo, a especificar' };
 const RISCOS = ['Já aconteceu', 'Existe um risco concreto, sem incidente conhecido'];
 const RISCO_FORMAL = { 'Já aconteceu': 'Registou-se um incidente com risco para o aluno', 'Existe um risco concreto, sem incidente conhecido': 'Foi identificado um risco concreto, sem incidente conhecido' };
 const EFEITO_FORMAL = {
@@ -953,7 +953,7 @@ const EFEITO_FORMAL = {
 };
 const PREF_ALUNO = { 'Sim, mais': 'gostaria de ter mais convívio', 'Sim, outro tipo': 'gostaria de ter outro tipo de convívio', 'Não': 'não refere querer mais convívio' };
 const PREF_FAMILIA = { 'Sim': 'gostaria que o aluno tivesse mais convívio', 'Não': 'não refere querer mais convívio para o aluno' };
-const COMO_INTERESSES = { 'Motivar nas tarefas': 'o envolvimento nas tarefas', 'Ponte para conversar com colegas': 'a interação com os colegas', 'Momento de descanso ou de regulação': 'a autorregulação' };
+const COMO_INTERESSES = { 'Motivar nas tarefas': 'o envolvimento nas tarefas', 'Ponte para conversar com colegas': 'a interação com os colegas', 'Momento de descanso ou de regulação': 'momentos de descanso ou de regulação' };
 const DIFICULTAM = { 'Sim, ao mudar de atividade': 'a mudança de atividade', 'Sim, em conversas sobre outros temas': 'as conversas sobre outros temas' };
 const NUMEROS = ['zero', 'um', 'dois', 'três', 'quatro', 'cinco', 'seis', 'sete', 'oito', 'nove', 'dez', 'onze', 'doze', 'treze', 'catorze', 'quinze', 'dezasseis', 'dezassete', 'dezoito', 'dezanove', 'vinte'];
 const porExtenso = n => (n >= 0 && n <= 20 ? NUMEROS[n] : String(n));
@@ -968,7 +968,7 @@ function anoLetivo(v) {
 
 // Responsável em minúscula quando é uma função («docente titular»), e não um nome próprio
 function formatarResponsavel(v) {
-    if (!v) return 'por indicar';
+    if (!v) return 'a definir';
     const t = v.trim();
     if (t === 'Professores') return 'docentes da turma';
     return PALAVRAS_FUNCAO.includes(t.split(/\s+/)[0].toLowerCase()) ? minuscula(t) : t;
@@ -1070,13 +1070,13 @@ function fraseChegam(v, comBeneficio) {
 }
 
 function apreciacao(s, m) {
-    if (s.L.finalidade === 'Averiguação') return m.info === 'Sim' ? 'realizada, com informação suficiente' : m.info === 'Ainda não' ? 'realizada, com informação ainda insuficiente' : 'realizada';
-    return BENEFICIO[m.ajuda] || 'por indicar';
+    if (s.L.finalidade === 'Averiguação') return m.info === 'Sim' ? 'Realizada. Informação recolhida suficiente.' : m.info === 'Ainda não' ? 'Realizada. Informação ainda insuficiente.' : 'Realizada.';
+    return m.ajuda ? `Apreciação: ${BENEFICIO[m.ajuda]}.` : 'Apreciação: a registar.';
 }
 
 function motivoTexto(m) {
     const ms = (m.motivos || []).map(v => MOTIVO_RELATORIO[v]).filter(Boolean);
-    return `${ms.length ? maiuscula(ms.join(', ')) : 'Por indicar'}. A rever pela equipa.`;
+    return ms.length ? `Motivo: ${ms.join(' e ')}. A rever pela equipa.` : '';
 }
 
 // Todas as estratégias sugeridas, com o item onde aparecem
@@ -1168,16 +1168,25 @@ function campoLivre(chave, rotuloCampo, placeholder, vazio) {
     return g;
 }
 
-// Respostas que parecem contradizer-se (só no ecrã)
+// Combinações de respostas que parecem contraditórias (só no ecrã)
 function avisosCoerencia(r, sug) {
     const av = [];
     const marc = id => estado.marcacoes[id] || {};
-    const cond = (area, i) => estado.escola[`${area}|${i}`];
-    const espacoSim = cond('Processamento sensorial', 0) === 'Sim' || cond('Processamento sensorial', 1) === 'Sim' || cond('Autonomia pessoal', 2) === 'Sim';
-    if (espacoSim) sug.filter(s => marc(s.id).estado === 'impossivel' && (marc(s.id).motivos || []).includes('espaco') && /espaço|lugar|sítio|refeiç|pausa/i.test(s.L.texto)).forEach(s => av.push(`Indicou que a escola tem um espaço adequado para o aluno, mas marcou «${s.L.texto}» como não implementável por causa do espaço ou da organização da escola.`));
-    if (cond('Aprendizagem e organização', 1) === 'Sim') sug.filter(s => ['27-01', 'ligar-conceitos'].includes(s.id) && marc(s.id).estado === 'nao').forEach(s => av.push(`Indicou que as áreas de interesse do aluno já são usadas no ensino, mas marcou «${s.L.texto}» como ainda não implementado.`));
-    if (cond('Aprendizagem e organização', 0) === 'Não') sug.filter(s => ['com-adapt-02', '33a-01', '33a-02'].includes(s.id) && marc(s.id).estado === 'pratica').forEach(s => av.push(`Indicou que o aluno não pode mostrar o que aprendeu de forma ajustada, mas marcou «${s.L.texto}» como já implementado.`));
-    sug.filter(s => s.L.finalidade === 'Averiguação' && marc(s.id).estado === 'pratica' && marc(s.id).info === 'Sim').forEach(s => s.itens.filter(i => semInformacao(i, r)).forEach(i => av.push(`A averiguação «${s.L.texto}» está registada como feita, com informação suficiente, mas o item ${i} continua sem informação. Atualize a resposta ao item.`)));
+    const cond = t => (condicoesEscola().find(x => x.t === t) || {}).v || '';
+    const espacoSim = ['Há na escola espaços de trabalho com menos ruído e distração', 'O aluno tem um sítio para onde se pode retirar quando precisa'].filter(t => cond(t) === 'Sim');
+    const semEspaco = sug.filter(s => marc(s.id).estado === 'impossivel' && (marc(s.id).motivos || []).includes('espaco'));
+    if (espacoSim.length && semEspaco.length) av.push(`Indicou que «${semEspaco[0].L.texto}» não é possível por falta de espaço, mas respondeu «Sim» a «${espacoSim[0]}».`);
+    if (cond('As áreas de interesse do aluno são usadas no ensino') === 'Sim') {
+        const prev = sug.filter(s => ['27-01', 'ligar-conceitos-interesses'].includes(s.id) && marc(s.id).estado === 'nao');
+        if (prev.length) av.push(`Respondeu «Sim» a «As áreas de interesse do aluno são usadas no ensino», mas marcou «${prev[0].L.texto}» como ainda não implementado.`);
+    }
+    if (cond('O aluno pode mostrar o que aprendeu de forma ajustada (ex.: por escrito em vez de oralmente)') === 'Não') {
+        const pr = sug.filter(s => ['com-adapt-02', '33a-01', '33a-02'].includes(s.id) && marc(s.id).estado === 'pratica');
+        if (pr.length) av.push(`Respondeu «Não» a «O aluno pode mostrar o que aprendeu de forma ajustada», mas marcou «${pr[0].L.texto}» como já implementado.`);
+    }
+    sug.filter(s => s.L.finalidade === 'Averiguação' && marc(s.id).estado === 'pratica' && s.itens.some(i => r[i] && SEM_INFO.includes(r[i].v))).forEach(s => {
+        if (marc(s.id).info !== 'Ainda não') av.push(`«${s.L.texto}» está marcado como feito, mas o item ${s.itens[0]} continua sem informação suficiente. Atualize a resposta do item ou indique que a informação é ainda insuficiente.`);
+    });
     return av;
 }
 
@@ -1193,7 +1202,7 @@ function construirRelatorio() {
     const avisos = avisosCoerencia(r, sug);
     if (avisos.length) {
         const a = el('div', 'avisos-coerencia so-ecra');
-        a.appendChild(el('p', null, 'Antes de guardar o PDF, confirme estas respostas, que parecem contraditórias.'));
+        a.appendChild(el('p', 'rotulo-campo', 'Antes de guardar o PDF, confirme estas respostas, que parecem não estar de acordo entre si.'));
         a.appendChild(listaSimples(avisos));
         c.appendChild(a);
     }
@@ -1274,14 +1283,14 @@ function construirRelatorio() {
                 t.appendChild(document.createTextNode(`${minuscula(s.L.texto)}.`));
                 a.appendChild(t);
                 if (m.estado === 'pratica') {
-                    a.appendChild(el('p', 'indicador', `Apreciação: ${apreciacao(s, m)}.`));
-                    if (m.responsavel) a.appendChild(el('p', 'indicador', `Responsável: ${formatarResponsavel(m.responsavel)}.`));
+                    a.appendChild(el('p', 'indicador', apreciacao(s, m)));
+                    a.appendChild(el('p', 'indicador', `Responsável: ${formatarResponsavel(m.responsavel)}.`));
                 } else if (m.estado === 'nao') {
                     a.appendChild(el('p', 'indicador', `Responsável: ${formatarResponsavel(m.responsavel)}.`));
                     if (s.L.implementacao) a.appendChild(el('p', 'indicador', `Indicador de implementação: ${minuscula(s.L.implementacao)}.`));
                     if (s.L.eficacia) a.appendChild(el('p', 'indicador', `Indicador de eficácia: ${minuscula(s.L.eficacia)}.`));
                 } else {
-                    a.appendChild(el('p', 'indicador', `Motivo: ${minuscula(motivoTexto(m))}`));
+                    if (motivoTexto(m)) a.appendChild(el('p', 'indicador', motivoTexto(m)));
                 }
                 bloco.appendChild(a);
             });
@@ -1335,7 +1344,7 @@ function construirRelatorio() {
         p4.appendChild(listaSimples(contributos, 'lista-sintese lista-duas-colunas'));
     }
     const cc = el('div', 'duas-colunas');
-    cc.appendChild(campoLivre('contributo', contributos.length ? 'Outros contributos já recolhidos' : 'Contributos já recolhidos', 'O que o aluno e a família já disseram', 'Ainda não foram recolhidos.'));
+    cc.appendChild(campoLivre('contributo', 'Outros contributos já recolhidos', 'O que o aluno e a família já disseram', 'Não foram registados contributos adicionais nesta secção.'));
     cc.appendChild(campoLivre('contributoPrevisto', 'Recolha prevista', 'O que falta perguntar ao aluno ou à família, e quem o faz', 'Por indicar.'));
     p4.appendChild(cc);
     const dr = el('div', 'campo-relatorio');
@@ -1393,9 +1402,9 @@ function construirRelatorio() {
             const li = el('li');
             li.appendChild(el('p', 'apoio-texto', `${s.L.texto}.`));
             li.appendChild(el('p', 'indicador', `Itens associados: ${itensAssociados(s)}.`));
-            if (e === 'pratica') li.appendChild(el('p', 'indicador', `Apreciação: ${apreciacao(s, m)}.`));
-            if (e === 'nao' || (e === 'pratica' && m.responsavel)) li.appendChild(el('p', 'indicador', `Responsável: ${formatarResponsavel(m.responsavel)}.`));
-            if (e === 'impossivel') li.appendChild(el('p', 'indicador', `Motivo: ${minuscula(motivoTexto(m))}`));
+            if (e === 'pratica') li.appendChild(el('p', 'indicador', apreciacao(s, m)));
+            if (e !== 'impossivel') li.appendChild(el('p', 'indicador', `Responsável: ${formatarResponsavel(m.responsavel)}.`));
+            if (e === 'impossivel' && motivoTexto(m)) li.appendChild(el('p', 'indicador', motivoTexto(m)));
             ul.appendChild(li);
         });
         ap.appendChild(ul);
