@@ -2301,3 +2301,12 @@ h3 {
         display: none !important;
     }
 }
+
+.estado-copia {
+    font-size: 0.85em;
+    margin-left: 8px;
+}
+
+.estado-copia.falhou {
+    color: #8a6100;
+}

@@ -187,29 +187,19 @@
                         <button type="button" class="btn btn-secondary btn-guardar-preenchimento">💾 Guardar o preenchimento</button>
                         <button type="button" class="btn btn-success" id="btnPDF">📄 Guardar como PDF</button>
                     </div>
+                    <span class="estado-copia" id="estadoCopia" aria-live="polite"></span>
                 </div>
                 <p class="dica-pdf">Na janela de impressão, escolha <strong>«Guardar como PDF»</strong> como destino.</p>
                 <div id="relatorioConteudo"></div>
             </section>
 
-            <section class="partilha" id="partilha" hidden aria-labelledby="titulo-partilha">
-                <h3 id="titulo-partilha">Partilhar sem identificação</h3>
-                <p>Pode partilhar com a CAIDI as respostas assinaladas e as decisões sobre as sugestões, para ajudar a melhorar a ferramenta. <strong>Nunca são enviados</strong> o nome, a turma, a data exata, o nome do professor nem nenhum campo de texto livre.</p>
-                <p class="nota-secao">A partilha está coberta pela autorização que a família assina por escrito no início do acompanhamento.</p>
-                <details class="detalhe-envio">
-                    <summary>Ver exatamente o que vai ser enviado</summary>
-                    <pre id="previaEnvio"></pre>
-                </details>
-                <button type="button" class="btn btn-primary" id="btnEnviar">Enviar</button>
-                <p class="estado-envio" id="estadoEnvio" aria-live="polite"></p>
-            </section>
         </main>
 
         <footer class="footer">
             <p>© CAIDI 2025 | Coordenação Científica: <strong>NIDCAIDI</strong></p>
             <p>Para: Agrupamento de Escolas Padre Vítor Melícias</p>
             <p class="aviso">⚠️ Esta é uma ferramenta pedagógica de observação. Não é um instrumento de diagnóstico clínico.</p>
-            <p class="privacidade">🔒 <strong>Privacidade:</strong> Os dados que identificam o aluno (nome, turma, data, nome do professor e campos de texto) nunca saem deste dispositivo. Ficam guardados temporariamente neste separador do navegador e são apagados quando o fecha ou clica em «Limpar Tudo». O professor pode guardar o preenchimento num ficheiro no seu próprio computador, para o continuar mais tarde.<span id="privacidadePartilha"> No fim do relatório, o professor pode escolher partilhar com a CAIDI, sem identificação, as respostas assinaladas e as decisões sobre as sugestões, ao abrigo da autorização escrita da família.</span> A página recolhe ainda estatísticas anónimas de visitas (Google Analytics), que não incluem nenhum dado do formulário.</p>
+            <p class="privacidade">🔒 <strong>Privacidade:</strong> O nome do aluno, a turma, o nome do professor e os campos de texto livre nunca saem deste dispositivo. Ficam guardados temporariamente neste separador do navegador e são apagados quando o fecha ou clica em «Limpar Tudo». O professor pode guardar o preenchimento num ficheiro no seu próprio computador, para o continuar mais tarde.<span id="privacidadeCopia"> Para que nenhum preenchimento se perca, a CAIDI guarda uma cópia de segurança sem o nome do aluno, a turma, o nome do professor nem os campos de texto livre.</span> A página recolhe ainda estatísticas anónimas de visitas (Google Analytics), que não incluem nenhum dado do formulário.</p>
         </footer>
     </div>
 

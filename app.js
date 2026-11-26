@@ -1,7 +1,9 @@
 // Checklist CAIDI v2.13
-// Endereço da aplicação web do Google Apps Script que recebe a partilha (ver README).
-// Vazio = a secção de partilha não aparece e nada é enviado.
-const ENDPOINT_PARTILHA = '';
+// Endereço da aplicação web do Google Apps Script que guarda a cópia de segurança (ver README).
+// Vazio = não é guardada nenhuma cópia fora do computador do professor.
+const ENDPOINT_COPIA = '';
+// Se for false, os campos de texto livre não vão na cópia (podem conter nomes)
+const COPIA_COM_TEXTOS_LIVRES = false;
 
 const CHAVE_ARMAZENAMENTO = 'checklist-caidi-v2.13';
 const CAMPOS_IDENTIFICACAO = ['nomeAluno', 'turma', 'data', 'nivel', 'professor', 'periodo'];
@@ -147,7 +149,7 @@ document.addEventListener('DOMContentLoaded', function () {
     ORDEM_ITENS.forEach(atualizarItem);
     atualizarProgresso();
     atualizarEscola();
-    document.getElementById('privacidadePartilha').hidden = !ENDPOINT_PARTILHA;
+    document.getElementById('privacidadeCopia').hidden = !ENDPOINT_COPIA;
 });
 
 function criarOpcao(tipo, nome, id, valor, texto, aoMudar) {
@@ -914,9 +916,9 @@ function gerarRelatorio() {
     construirRelatorio();
     const rel = document.getElementById('relatorio');
     rel.hidden = false;
-    document.getElementById('partilha').hidden = !ENDPOINT_PARTILHA;
     rel.scrollIntoView({ behavior: 'smooth' });
     guardarEstado();
+    guardarCopia('relatorio');
 }
 
 function criarSecao(titulo, cls) {
@@ -1443,7 +1445,6 @@ function construirRelatorio() {
     nota.appendChild(el('p', null, 'Este documento apoia a observação e o planeamento na escola e não é um instrumento de diagnóstico. Não substitui o relatório técnico-pedagógico nem os procedimentos previstos no Decreto-Lei n.º 54/2018. Pode ser entregue à EMAEI para apoiar a elaboração ou a revisão desse relatório.'));
     nota.appendChild(el('p', null, 'CAIDI · NIDCAIDI'));
     c.appendChild(nota);
-    atualizarPrevia();
 }
 
 // ---------- Eventos e armazenamento ----------
@@ -1453,7 +1454,6 @@ function configurarEventos() {
     document.getElementById('btnGerar').addEventListener('click', gerarRelatorio);
     document.getElementById('btnLimpar').addEventListener('click', limparFormulario);
     document.getElementById('btnPDF').addEventListener('click', exportarPDF);
-    document.getElementById('btnEnviar').addEventListener('click', enviarPartilha);
     OPCOES.forEach(id => document.getElementById(id).addEventListener('change', function () { aplicarModos(); guardarEstado(); }));
     document.getElementById('nivel').addEventListener('change', ajustarAreasAoNivel);
     [...CAMPOS_IDENTIFICACAO, ...CAMPOS_NUMERO, ...CAMPOS_EXTRA].forEach(id => {
@@ -1490,6 +1490,7 @@ function guardarPreenchimento() {
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
     a.download = `checklist-caidi-preenchimento-${dataDeHoje()}-${hora}.json`;
+    guardarCopia('ficheiro');
     document.body.appendChild(a);
     a.click();
     setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
@@ -1583,63 +1584,49 @@ function preencherItem(id, x) {
     });
 }
 
-// ---------- Partilha sem identificação ----------
+// ---------- Cópia de segurança na CAIDI (sem nome do aluno, turma nem nome do professor) ----------
 
-function construirPartilha() {
-    const r = respostasEfetivas();
-    const itens = {};
-    // Só respostas de listas fechadas: os textos livres (interesses, o que ajuda, descrições) nunca saem
-    Object.entries(r).forEach(([id, x]) => {
-        const seg = {};
-        ITENS[id].seg.forEach(s => {
-            const v = x.seg[s.k];
-            if (v == null || s.tipo === 'texto') return;
-            if (s.tipo === 'risco') seg[s.k] = { v: v.v, presente: v.presente };
-            else if (s.tipo === 'outro') seg[s.k] = { fonte: v.fonte, sabe: v.sabe };
-            else seg[s.k] = v;
+const CAMPOS_SEM_COPIA = ['nomeAluno', 'turma', 'professor'];
+
+// Tira os textos livres de uma cópia do estado
+function semTextosLivres(e) {
+    const c = JSON.parse(JSON.stringify(e));
+    Object.entries(c.respostas || {}).forEach(([id, x]) => {
+        const it = ITENS[id];
+        if (!it || !x.seg) return;
+        it.seg.forEach(sg => {
+            const v = x.seg[sg.k];
+            if (v == null) return;
+            if (sg.tipo === 'texto') x.seg[sg.k] = '';
+            else if (sg.tipo === 'risco') { v.oque = ''; v.circunstancia = ''; }
         });
-        itens[`item_${id}`] = { v: ITENS[id].tipo === 'D' ? (x.v === 'Não sei' ? 'Não sei' : 'respondido') : x.v, seg };
     });
-    const estrategias = {};
-    Object.entries(estado.marcacoes).forEach(([k, m]) => {
-        if (!m.estado) return;
-        const e = { estado: m.estado };
-        if (m.ajuda) e.ajuda = m.ajuda;
-        if (m.motivos && m.motivos.length) e.motivos = m.motivos;
-        estrategias[k] = e;
-    });
-    return {
+    Object.values(c.marcacoes || {}).forEach(m => { if (m.responsavel) m.responsavel = ''; });
+    if (c.sintese) { c.sintese.fortesTexto = ''; c.sintese.contributo = ''; c.sintese.contributoPrevisto = ''; }
+    return c;
+}
+
+function guardarCopia(evento) {
+    if (!ENDPOINT_COPIA) return;
+    if (!estado.idRelatorio) { estado.idRelatorio = gerarId(); guardarEstado(); }
+    const d = dadosAtuais();
+    CAMPOS_SEM_COPIA.forEach(k => { d.campos[k] = ''; });
+    const preenchimento = { tipo: MARCA_FICHEIRO, versao: CONTEUDO.versao, guardadoEm: new Date().toISOString(), campos: d.campos, opcoes: d.opcoes, estado: COPIA_COM_TEXTOS_LIVRES ? d.estado : semTextosLivres(d.estado) };
+    const envio = {
         id: estado.idRelatorio,
-        versao_checklist: CONTEUDO.versao,
-        mes_observacao: val('data').slice(0, 7),
-        nivel_ensino: val('nivel'),
-        periodo_observacao: val('periodo'),
-        horas_turma: val('horasTurma'),
-        apoios_escola: estado.contexto.apoiosEscola,
-        apoios_fora: estado.contexto.apoiosFora,
-        medidas: estado.contexto.medidas,
-        rtp: estado.contexto.rtp,
-        diagnostico: estado.contexto.diagnostico,
-        areas_observadas: AREAS.filter(a => areaAberta(a.nome)).map(a => a.nome),
-        itens,
-        condicoes_escola: estado.escola,
-        confirmacoes: estado.confirmacoes,
-        estrategias_marcadas: estrategias
+        evento,
+        guardado_em: preenchimento.guardadoEm,
+        data_preenchimento: d.campos.data,
+        nivel: d.campos.nivel,
+        periodo: d.campos.periodo,
+        funcao: d.campos.funcao,
+        versao: CONTEUDO.versao,
+        preenchimento: JSON.stringify(preenchimento)
     };
-}
-
-function atualizarPrevia() {
-    const pre = document.getElementById('previaEnvio');
-    if (pre) pre.textContent = JSON.stringify(construirPartilha(), null, 2);
-}
-
-function enviarPartilha() {
-    if (!ENDPOINT_PARTILHA) return;
-    const msg = document.getElementById('estadoEnvio');
-    msg.textContent = 'A enviar…';
-    fetch(ENDPOINT_PARTILHA, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(construirPartilha()) })
-        .then(() => { msg.textContent = 'Enviado. Obrigado por contribuir para melhorar a ferramenta.'; msg.className = 'estado-envio enviado'; })
-        .catch(() => { msg.textContent = 'Não foi possível enviar. Verifique a ligação à internet e tente de novo.'; msg.className = 'estado-envio erro'; });
+    const msg = document.getElementById('estadoCopia');
+    fetch(ENDPOINT_COPIA, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(envio) })
+        .then(() => { if (msg) { msg.textContent = '✅ Guardado'; msg.className = 'estado-copia ok'; } })
+        .catch(() => { if (msg) { msg.textContent = 'Sem ligação. Use «Guardar o preenchimento» para não perder o trabalho.'; msg.className = 'estado-copia falhou'; } });
 }
 
 // ---------- Limpar, PDF e utilitários ----------

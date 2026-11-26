@@ -24,10 +24,10 @@ Não é preciso instalar nada nem criar conta.
 
 ## Privacidade
 
-- Os dados que identificam o aluno (nome, turma, data, nome do professor e campos de texto) são processados **apenas no dispositivo** do professor.
+- O nome do aluno, a turma, o nome do professor e os campos de texto livre são processados **apenas no dispositivo** do professor.
 - Enquanto o separador do navegador estiver aberto, o preenchimento fica guardado (`sessionStorage`), para não se perder se a página for atualizada. É apagado quando o separador é fechado ou quando se clica em «Limpar Tudo».
 - O diagnóstico e as terapias e consultas fora da escola são dados de saúde. Só aparecem no PDF se o professor escolher incluí-los.
-- Se a partilha estiver ligada (ver abaixo), o professor pode enviar à CAIDI, sem identificação e só quando a família autorizou, as respostas de listas fechadas e as decisões sobre as sugestões. Nunca são enviados o nome, a turma, a data exata, o nome do professor nem nenhum texto livre. Enquanto a partilha não estiver ligada, esta opção não aparece.
+- Se a cópia de segurança estiver ligada (ver abaixo), a app guarda na CAIDI uma cópia de cada preenchimento, sem o nome do aluno, a turma, o nome do professor nem (por omissão) os campos de texto livre.
 - A página recolhe estatísticas anónimas de visitas (Google Analytics), que não incluem nenhum dado do formulário.
 
 ## Como usar
@@ -50,9 +50,9 @@ Não é preciso instalar nada nem criar conta.
 | `dados.js` | **Conteúdo da checklist**: áreas, itens, seguimentos, condições da escola, princípios e estratégias |
 | `estrategias.js` | **Quando aparece cada estratégia**: uma condição por par «estratégia\|item» |
 | `condicoes.js` | As funções que as condições usam (`R.is`, `R.ajuda`, `R.ef`, `R.sit`, `R.tem`…) |
-| `app.js` | Funcionamento da aplicação (itens, seguimentos, sugestões, relatório, partilha, PDF) |
+| `app.js` | Funcionamento da aplicação (itens, seguimentos, sugestões, relatório, cópia de segurança, PDF) |
 | `style.css` | Aspeto visual, versão para telemóvel e versão para impressão |
-| `partilha-google-sheets.gs` | Script do Google Sheets que recebe a partilha sem identificação |
+| `copia-google-sheets.gs` | Script do Google Sheets que guarda a cópia de segurança |
 | `logo-caidi.png` | Logótipo |
 
 ### Tipos de item
@@ -79,22 +79,29 @@ O conteúdo vem dos documentos de trabalho da checklist (itens v2.12, as sete ma
 }
 ```
 
-Se mudar os números ou a ordem dos itens, convém mudar também a versão (`versao`), porque a partilha usa os números dos itens.
+Se mudar os números ou a ordem dos itens, convém mudar também a versão (`versao`), porque as cópias guardadas usam os números dos itens.
 
-## Ligar a partilha sem identificação
+## Cópia de segurança na CAIDI
 
-A partilha envia cada relatório autorizado para uma linha de uma folha de Google Sheets. Demora cerca de 10 minutos e deve ser feita com a conta institucional da CAIDI.
+Para que nenhum preenchimento se perca, a app pode guardar uma cópia numa folha de Google Sheets da CAIDI, sempre que o professor faz o relatório ou guarda o preenchimento. A cópia não leva o nome do aluno, a turma nem o nome do professor. Com `COPIA_COM_TEXTOS_LIVRES = false` (no início de `app.js`), também não leva os campos de texto livre.
 
-1. Criar uma folha de cálculo nova e partilhá-la só com quem vai analisar os dados.
-2. Na folha, abrir **Extensões → Apps Script**, apagar o conteúdo de `Código.gs`, colar o conteúdo de `partilha-google-sheets.gs` e guardar.
+### Ligar a cópia (cerca de 10 minutos, com a conta da CAIDI)
+
+1. Criar uma folha de cálculo nova e partilhá-la só com quem a gere.
+2. Na folha, abrir **Extensões → Apps Script**, apagar o conteúdo de `Código.gs`, colar o conteúdo de `copia-google-sheets.gs` e guardar.
 3. Carregar em **Implementar → Nova implementação**, escolher **Aplicação Web**, com «Executar como» a conta da CAIDI e «Quem tem acesso» **Qualquer pessoa**. Autorizar quando o Google pedir.
 4. Copiar o URL da aplicação Web, que termina em `/exec`.
-5. Em `app.js`, pôr esse URL na primeira linha de código: `const ENDPOINT_PARTILHA = 'https://script.google.com/macros/s/.../exec';`.
-6. Fazer um envio de teste com um aluno fictício e confirmar que aparece uma linha na folha.
+5. Em `app.js`, pôr esse URL em `const ENDPOINT_COPIA = '…';`.
+6. Fazer um relatório de teste e confirmar que aparece uma linha na folha `Copias`.
 
-«Qualquer pessoa» quer dizer que qualquer pessoa pode enviar uma linha para a folha. Não quer dizer que pode ler a folha, que continua reservada a quem tem acesso a ela.
+«Qualquer pessoa» quer dizer que qualquer pessoa pode acrescentar uma linha à folha. Não quer dizer que a pode ler.
 
-Na folha, cada linha é um relatório. As colunas `item_1a` a `item_38` têm a resposta de cada item, e as áreas fechadas ficam em branco. As colunas `item_…_seg` têm as respostas aos seguimentos de listas fechadas (os textos livres nunca são enviados). A coluna `estrategias_marcadas` tem o estado de cada estratégia marcada (`pratica`, `nao` ou `impossivel`), com o grau de ajuda ou os motivos. As colunas `condicoes_escola` e `confirmacoes` têm as respostas às condições da escola e às confirmações. Se o mesmo relatório for enviado duas vezes, aparece com o mesmo `id`, e na análise fica-se com a linha mais recente.
+### Recuperar o preenchimento de um professor
+
+1. Perguntar ao professor o dia (e, se souber, a hora) em que fez o relatório, o nível de ensino e o período.
+2. Na folha `Copias`, encontrar a linha pela `data_preenchimento` ou pelo `guardado_em`. O mesmo preenchimento pode ter várias linhas com o mesmo `id`. A mais recente é a última.
+3. Copiar o conteúdo da célula `preenchimento` para um ficheiro de texto com a extensão `.json` (por exemplo, `preenchimento.json`) e enviá-lo ao professor.
+4. O professor abre a app, carrega em **Continuar um preenchimento**, escolhe o ficheiro e volta a escrever o nome do aluno, a turma e o seu nome (e os textos livres, se a cópia não os tiver).
 
 ## Publicação
 
