@@ -1455,7 +1455,6 @@ function configurarEventos() {
     document.getElementById('btnPDF').addEventListener('click', exportarPDF);
     document.getElementById('btnEnviar').addEventListener('click', enviarPartilha);
     OPCOES.forEach(id => document.getElementById(id).addEventListener('change', function () { aplicarModos(); guardarEstado(); }));
-    document.getElementById('confirmarAutorizacao').addEventListener('change', function () { document.getElementById('btnEnviar').disabled = !this.checked; });
     document.getElementById('nivel').addEventListener('change', ajustarAreasAoNivel);
     [...CAMPOS_IDENTIFICACAO, ...CAMPOS_NUMERO, ...CAMPOS_EXTRA].forEach(id => {
         const campo = document.getElementById(id);
@@ -1635,7 +1634,7 @@ function atualizarPrevia() {
 }
 
 function enviarPartilha() {
-    if (!document.getElementById('confirmarAutorizacao').checked || !ENDPOINT_PARTILHA) return;
+    if (!ENDPOINT_PARTILHA) return;
     const msg = document.getElementById('estadoEnvio');
     msg.textContent = 'A enviar…';
     fetch(ENDPOINT_PARTILHA, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(construirPartilha()) })
