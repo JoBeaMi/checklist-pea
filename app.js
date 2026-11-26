@@ -871,7 +871,7 @@ function descreverResposta(id) {
     partes.push(x.v);
     const seg = respostasEfetivas()[id] ? respostasEfetivas()[id].seg : {};
     if (seg.efeito) partes.push(seg.efeito.toLowerCase());
-    if (seg.sit && seg.sit.length) partes.push(`em ${seg.sit.join(', ').toLowerCase()}`);
+    if (seg.sit && seg.sit.length) partes.push(listaE(seg.sit.map(x => CONTEUDO.situacoes[x] || minuscula(x))));
     if (seg.risco && seg.risco.v) partes.push(`risco, ${seg.risco.v.toLowerCase()}`);
     return partes.filter(Boolean).join(' · ');
 }
