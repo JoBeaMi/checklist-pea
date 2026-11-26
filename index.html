@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Checklist CAIDI - Observação e Apoio PEA</title>
+    <title>Checklist CAIDI - Observação e Apoio</title>
     <meta name="description" content="Checklist de observação e apoio para planear o apoio a alunos autistas, com ou sem diagnóstico, com relatório e estratégias pedagógicas.">
     <meta name="theme-color" content="#2D6A63">
     <link rel="icon" href="logo-caidi.png">
@@ -69,16 +69,30 @@
                         <input type="text" id="professor" placeholder="Nome do professor" required>
                     </div>
                     <div class="form-group">
-                        <label for="periodo">Período indicado</label>
+                        <label for="funcao">Função</label>
+                        <select id="funcao">
+                            <option value="">Escolher</option>
+                            <option>Educador(a) de infância</option>
+                            <option>Professor(a) titular de turma</option>
+                            <option>Diretor(a) de turma</option>
+                            <option>Docente de educação especial</option>
+                            <option>Outra função</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="periodo">Período considerado</label>
                         <select id="periodo" required>
                             <option value="">Escolher</option>
-                            <option>Último mês</option>
-                            <option>Este período letivo</option>
-                            <option>Desde o início do ano letivo</option>
+                            <option>1.º período</option>
+                            <option>2.º período</option>
+                            <option>3.º período</option>
+                            <option>1.º semestre</option>
+                            <option>2.º semestre</option>
+                            <option>Ano letivo</option>
                         </select>
                     </div>
                 </div>
-                <p class="nota-secao">Todas as perguntas falam deste período.</p>
+                <p class="nota-secao">Todas as perguntas falam deste período. O ano letivo é calculado a partir da data.</p>
             </section>
 
             <!-- Contexto -->

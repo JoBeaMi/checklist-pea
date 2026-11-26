@@ -1,7 +1,7 @@
-// Conteúdo da checklist CAIDI (versão 2.12), gerado a partir dos documentos de trabalho.
+// Conteúdo da checklist CAIDI (versão 2.13), gerado a partir dos documentos de trabalho.
 // Ver no README como editar.
 const CONTEUDO = {
- "versao": "v2.12",
+ "versao": "v2.13",
  "areas": [
   {
    "nome": "Comunicação",
@@ -165,166 +165,6 @@ const CONTEUDO = {
   "O progresso do aluno é revisto e registado com regularidade"
  ],
  "itens": {
-  "1a": {
-   "id": "1a",
-   "n": "1a",
-   "tipo": "N",
-   "titulo": "Segue instruções orais com dois ou mais passos",
-   "pergunta": "Segue instruções orais com dois ou mais passos (ex.: «Abram o livro na página 20 e façam o exercício 3»).",
-   "opcoes": [
-    "Sem ajuda individual",
-    "Ajuda pontual",
-    "Ajuda frequente",
-    "Ajuda sistemática",
-    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
-    "Não foi possível observar",
-    "Não se aplica"
-   ],
-   "criterios": {
-    "Ajuda pontual": "De vez em quando é preciso repetir-lhe ou clarificar-lhe uma instrução, sobretudo as mais longas",
-    "Ajuda frequente": "Na maior parte das instruções é preciso repetir-lhe, mostrar-lhe ou dar-lhe os passos um a um, individualmente",
-    "Ajuda sistemática": "Em quase todas as instruções precisa que um adulto o acompanhe passo a passo"
-   },
-   "criteriosGerais": false,
-   "seg": [
-    {
-     "k": "adapt",
-     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
-     "o": [
-      "Apoios visuais ou escritos",
-      "Ferramentas digitais ou tecnologia de apoio",
-      "Material ou tarefa adaptados",
-      "Tempo adicional",
-      "Ajustes do ambiente",
-      "Outros",
-      "Nenhum"
-     ],
-     "multi": true,
-     "se": "naoNPO_NA"
-    },
-    {
-     "k": "tipoAjuda",
-     "p": "Que tipo de ajuda individual recebe?",
-     "o": [
-      "Pistas ou lembretes",
-      "Reformulação de instruções",
-      "Demonstração individual",
-      "Acompanhamento durante a atividade",
-      "Ajuda física",
-      "Outra"
-     ],
-     "multi": true,
-     "se": "comAjuda"
-    },
-    {
-     "k": "circ",
-     "p": "Em que circunstâncias?",
-     "o": [
-      "Não conseguiu fazer",
-      "Escolheu não fazer",
-      "A atividade ou o espaço não estavam acessíveis",
-      "A tarefa não era adequada para ele",
-      "Não sei"
-     ],
-     "se": "nr"
-    },
-    {
-     "k": "persp",
-     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
-     "o": [
-      "Sim",
-      "Ainda não",
-      "Não foi possível"
-     ],
-     "se": "ajudaOuNR"
-    },
-    {
-     "k": "outro",
-     "tipo": "outro",
-     "se": "naoNPO_NA"
-    }
-   ]
-  },
-  "1b": {
-   "id": "1b",
-   "n": "1b",
-   "tipo": "N",
-   "titulo": "Compreende as ideias principais das explicações orais da aula",
-   "pergunta": "Compreende as ideias principais das explicações orais da aula.",
-   "opcoes": [
-    "Sem ajuda individual",
-    "Ajuda pontual",
-    "Ajuda frequente",
-    "Ajuda sistemática",
-    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
-    "Não foi possível observar",
-    "Não se aplica"
-   ],
-   "criterios": {
-    "Ajuda pontual": "De vez em quando precisa que lhe expliquem de novo, individualmente",
-    "Ajuda frequente": "Na maior parte das explicações precisa de uma explicação ou orientação individual a mais, mesmo com os apoios habituais",
-    "Ajuda sistemática": "Em quase todas as explicações precisa de acompanhamento individual"
-   },
-   "criteriosGerais": false,
-   "seg": [
-    {
-     "k": "adapt",
-     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
-     "o": [
-      "Apoios visuais ou escritos",
-      "Ferramentas digitais ou tecnologia de apoio",
-      "Material ou tarefa adaptados",
-      "Tempo adicional",
-      "Ajustes do ambiente",
-      "Outros",
-      "Nenhum"
-     ],
-     "multi": true,
-     "se": "naoNPO_NA"
-    },
-    {
-     "k": "tipoAjuda",
-     "p": "Que tipo de ajuda individual recebe?",
-     "o": [
-      "Pistas ou lembretes",
-      "Reformulação de instruções",
-      "Demonstração individual",
-      "Acompanhamento durante a atividade",
-      "Ajuda física",
-      "Outra"
-     ],
-     "multi": true,
-     "se": "comAjuda"
-    },
-    {
-     "k": "circ",
-     "p": "Em que circunstâncias?",
-     "o": [
-      "Não conseguiu fazer",
-      "Escolheu não fazer",
-      "A atividade ou o espaço não estavam acessíveis",
-      "A tarefa não era adequada para ele",
-      "Não sei"
-     ],
-     "se": "nr"
-    },
-    {
-     "k": "persp",
-     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
-     "o": [
-      "Sim",
-      "Ainda não",
-      "Não foi possível"
-     ],
-     "se": "ajudaOuNR"
-    },
-    {
-     "k": "outro",
-     "tipo": "outro",
-     "se": "naoNPO_NA"
-    }
-   ]
-  },
   "2": {
    "id": "2",
    "n": "2",
@@ -485,246 +325,6 @@ const CONTEUDO = {
     }
    ]
   },
-  "4a": {
-   "id": "4a",
-   "n": "4a",
-   "tipo": "N",
-   "titulo": "Numa conversa, alterna a vez de comunicar com o interlocutor, pela fala ou por outro meio",
-   "pergunta": "Numa conversa, alterna a vez de comunicar com o interlocutor, pela fala ou por outro meio.",
-   "opcoes": [
-    "Sem ajuda individual",
-    "Ajuda pontual",
-    "Ajuda frequente",
-    "Ajuda sistemática",
-    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
-    "Não foi possível observar",
-    "Não se aplica"
-   ],
-   "criterios": {
-    "Ajuda pontual": "De vez em quando precisa de um sinal para esperar ou para responder",
-    "Ajuda frequente": "Na maior parte das conversas precisa de um adulto a orientar a alternância",
-    "Ajuda sistemática": "Em quase todas as conversas precisa de um adulto a orientar a vez do princípio ao fim"
-   },
-   "criteriosGerais": false,
-   "seg": [
-    {
-     "k": "adapt",
-     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
-     "o": [
-      "Apoios visuais ou escritos",
-      "Ferramentas digitais ou tecnologia de apoio",
-      "Material ou tarefa adaptados",
-      "Tempo adicional",
-      "Ajustes do ambiente",
-      "Outros",
-      "Nenhum"
-     ],
-     "multi": true,
-     "se": "naoNPO_NA"
-    },
-    {
-     "k": "tipoAjuda",
-     "p": "Que tipo de ajuda individual recebe?",
-     "o": [
-      "Pistas ou lembretes",
-      "Reformulação de instruções",
-      "Demonstração individual",
-      "Acompanhamento durante a atividade",
-      "Ajuda física",
-      "Outra"
-     ],
-     "multi": true,
-     "se": "comAjuda"
-    },
-    {
-     "k": "circ",
-     "p": "Em que circunstâncias?",
-     "o": [
-      "Não conseguiu fazer",
-      "Escolheu não fazer",
-      "A atividade ou o espaço não estavam acessíveis",
-      "A tarefa não era adequada para ele",
-      "Não sei"
-     ],
-     "se": "nr"
-    },
-    {
-     "k": "persp",
-     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
-     "o": [
-      "Sim",
-      "Ainda não",
-      "Não foi possível"
-     ],
-     "se": "ajudaOuNR"
-    },
-    {
-     "k": "outro",
-     "tipo": "outro",
-     "se": "naoNPO_NA"
-    }
-   ]
-  },
-  "4b": {
-   "id": "4b",
-   "n": "4b",
-   "tipo": "N",
-   "titulo": "Numa conversa, responde de forma relacionada com o que o interlocutor comunicou",
-   "pergunta": "Numa conversa, responde de forma relacionada com o que o interlocutor comunicou.",
-   "opcoes": [
-    "Sem ajuda individual",
-    "Ajuda pontual",
-    "Ajuda frequente",
-    "Ajuda sistemática",
-    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
-    "Não foi possível observar",
-    "Não se aplica"
-   ],
-   "criterios": {
-    "Ajuda pontual": "De vez em quando precisa que lhe repitam ou reformulem o que foi comunicado",
-    "Ajuda frequente": "Na maior parte das respostas precisa de reformulação ou de pistas individuais",
-    "Ajuda sistemática": "Em quase todas as respostas precisa da mediação de um adulto"
-   },
-   "criteriosGerais": false,
-   "seg": [
-    {
-     "k": "adapt",
-     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
-     "o": [
-      "Apoios visuais ou escritos",
-      "Ferramentas digitais ou tecnologia de apoio",
-      "Material ou tarefa adaptados",
-      "Tempo adicional",
-      "Ajustes do ambiente",
-      "Outros",
-      "Nenhum"
-     ],
-     "multi": true,
-     "se": "naoNPO_NA"
-    },
-    {
-     "k": "tipoAjuda",
-     "p": "Que tipo de ajuda individual recebe?",
-     "o": [
-      "Pistas ou lembretes",
-      "Reformulação de instruções",
-      "Demonstração individual",
-      "Acompanhamento durante a atividade",
-      "Ajuda física",
-      "Outra"
-     ],
-     "multi": true,
-     "se": "comAjuda"
-    },
-    {
-     "k": "circ",
-     "p": "Em que circunstâncias?",
-     "o": [
-      "Não conseguiu fazer",
-      "Escolheu não fazer",
-      "A atividade ou o espaço não estavam acessíveis",
-      "A tarefa não era adequada para ele",
-      "Não sei"
-     ],
-     "se": "nr"
-    },
-    {
-     "k": "persp",
-     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
-     "o": [
-      "Sim",
-      "Ainda não",
-      "Não foi possível"
-     ],
-     "se": "ajudaOuNR"
-    },
-    {
-     "k": "outro",
-     "tipo": "outro",
-     "se": "naoNPO_NA"
-    }
-   ]
-  },
-  "4c": {
-   "id": "4c",
-   "n": "4c",
-   "tipo": "N",
-   "titulo": "Numa conversa, contribui para continuar o tema de que se está a falar",
-   "pergunta": "Numa conversa, contribui para continuar o tema de que se está a falar.",
-   "opcoes": [
-    "Sem ajuda individual",
-    "Ajuda pontual",
-    "Ajuda frequente",
-    "Ajuda sistemática",
-    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
-    "Não foi possível observar",
-    "Não se aplica"
-   ],
-   "criterios": {
-    "Ajuda pontual": "De vez em quando precisa de uma pista para contribuir para o tema",
-    "Ajuda frequente": "Na maior parte das conversas precisa de pistas ou de perguntas individuais para contribuir",
-    "Ajuda sistemática": "Em quase todas as conversas precisa de um adulto a apoiar a contribuição"
-   },
-   "criteriosGerais": false,
-   "seg": [
-    {
-     "k": "adapt",
-     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
-     "o": [
-      "Apoios visuais ou escritos",
-      "Ferramentas digitais ou tecnologia de apoio",
-      "Material ou tarefa adaptados",
-      "Tempo adicional",
-      "Ajustes do ambiente",
-      "Outros",
-      "Nenhum"
-     ],
-     "multi": true,
-     "se": "naoNPO_NA"
-    },
-    {
-     "k": "tipoAjuda",
-     "p": "Que tipo de ajuda individual recebe?",
-     "o": [
-      "Pistas ou lembretes",
-      "Reformulação de instruções",
-      "Demonstração individual",
-      "Acompanhamento durante a atividade",
-      "Ajuda física",
-      "Outra"
-     ],
-     "multi": true,
-     "se": "comAjuda"
-    },
-    {
-     "k": "circ",
-     "p": "Em que circunstâncias?",
-     "o": [
-      "Não conseguiu fazer",
-      "Escolheu não fazer",
-      "A atividade ou o espaço não estavam acessíveis",
-      "A tarefa não era adequada para ele",
-      "Não sei"
-     ],
-     "se": "nr"
-    },
-    {
-     "k": "persp",
-     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
-     "o": [
-      "Sim",
-      "Ainda não",
-      "Não foi possível"
-     ],
-     "se": "ajudaOuNR"
-    },
-    {
-     "k": "outro",
-     "tipo": "outro",
-     "se": "naoNPO_NA"
-    }
-   ]
-  },
   "5": {
    "id": "5",
    "n": "5",
@@ -744,166 +344,6 @@ const CONTEUDO = {
     "Ajuda pontual": "De vez em quando precisa de ser lembrado de que pode pedir",
     "Ajuda frequente": "Na maior parte das vezes só pede quando um adulto se aproxima e pergunta",
     "Ajuda sistemática": "Em quase todas as situações só pede quando um adulto lhe pergunta diretamente se precisa de ajuda"
-   },
-   "criteriosGerais": false,
-   "seg": [
-    {
-     "k": "adapt",
-     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
-     "o": [
-      "Apoios visuais ou escritos",
-      "Ferramentas digitais ou tecnologia de apoio",
-      "Material ou tarefa adaptados",
-      "Tempo adicional",
-      "Ajustes do ambiente",
-      "Outros",
-      "Nenhum"
-     ],
-     "multi": true,
-     "se": "naoNPO_NA"
-    },
-    {
-     "k": "tipoAjuda",
-     "p": "Que tipo de ajuda individual recebe?",
-     "o": [
-      "Pistas ou lembretes",
-      "Reformulação de instruções",
-      "Demonstração individual",
-      "Acompanhamento durante a atividade",
-      "Ajuda física",
-      "Outra"
-     ],
-     "multi": true,
-     "se": "comAjuda"
-    },
-    {
-     "k": "circ",
-     "p": "Em que circunstâncias?",
-     "o": [
-      "Não conseguiu fazer",
-      "Escolheu não fazer",
-      "A atividade ou o espaço não estavam acessíveis",
-      "A tarefa não era adequada para ele",
-      "Não sei"
-     ],
-     "se": "nr"
-    },
-    {
-     "k": "persp",
-     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
-     "o": [
-      "Sim",
-      "Ainda não",
-      "Não foi possível"
-     ],
-     "se": "ajudaOuNR"
-    },
-    {
-     "k": "outro",
-     "tipo": "outro",
-     "se": "naoNPO_NA"
-    }
-   ]
-  },
-  "6a": {
-   "id": "6a",
-   "n": "6a",
-   "tipo": "N",
-   "titulo": "Comunica necessidades do dia a dia (ex.: pedir água, ir à casa de banho, fazer uma pausa), pela fala ou por outro meio",
-   "pergunta": "Comunica necessidades do dia a dia (ex.: pedir água, ir à casa de banho, fazer uma pausa), pela fala ou por outro meio.",
-   "opcoes": [
-    "Sem ajuda individual",
-    "Ajuda pontual",
-    "Ajuda frequente",
-    "Ajuda sistemática",
-    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
-    "Não foi possível observar",
-    "Não se aplica"
-   ],
-   "criterios": {
-    "Ajuda pontual": "De vez em quando precisa que lhe perguntem",
-    "Ajuda frequente": "Na maior parte das vezes só comunica quando lhe perguntam em momentos combinados",
-    "Ajuda sistemática": "Em quase todas as situações só comunica quando um adulto lhe pergunta diretamente"
-   },
-   "criteriosGerais": false,
-   "seg": [
-    {
-     "k": "adapt",
-     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
-     "o": [
-      "Apoios visuais ou escritos",
-      "Ferramentas digitais ou tecnologia de apoio",
-      "Material ou tarefa adaptados",
-      "Tempo adicional",
-      "Ajustes do ambiente",
-      "Outros",
-      "Nenhum"
-     ],
-     "multi": true,
-     "se": "naoNPO_NA"
-    },
-    {
-     "k": "tipoAjuda",
-     "p": "Que tipo de ajuda individual recebe?",
-     "o": [
-      "Pistas ou lembretes",
-      "Reformulação de instruções",
-      "Demonstração individual",
-      "Acompanhamento durante a atividade",
-      "Ajuda física",
-      "Outra"
-     ],
-     "multi": true,
-     "se": "comAjuda"
-    },
-    {
-     "k": "circ",
-     "p": "Em que circunstâncias?",
-     "o": [
-      "Não conseguiu fazer",
-      "Escolheu não fazer",
-      "A atividade ou o espaço não estavam acessíveis",
-      "A tarefa não era adequada para ele",
-      "Não sei"
-     ],
-     "se": "nr"
-    },
-    {
-     "k": "persp",
-     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
-     "o": [
-      "Sim",
-      "Ainda não",
-      "Não foi possível"
-     ],
-     "se": "ajudaOuNR"
-    },
-    {
-     "k": "outro",
-     "tipo": "outro",
-     "se": "naoNPO_NA"
-    }
-   ]
-  },
-  "6b": {
-   "id": "6b",
-   "n": "6b",
-   "tipo": "N",
-   "titulo": "Quando tem dor ou se sente mal, comunica-o ou pede ajuda, pela fala ou por outro meio",
-   "pergunta": "Quando tem dor ou se sente mal, comunica-o ou pede ajuda, pela fala ou por outro meio.",
-   "opcoes": [
-    "Sem ajuda individual",
-    "Ajuda pontual",
-    "Ajuda frequente",
-    "Ajuda sistemática",
-    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
-    "Não foi possível observar",
-    "Não se aplica"
-   ],
-   "criterios": {
-    "Ajuda pontual": "De vez em quando só comunica quando lhe perguntam",
-    "Ajuda frequente": "Na maior parte das vezes só comunica quando um adulto pergunta ou repara",
-    "Ajuda sistemática": "Em quase todas as situações conhecidas, só comunicou quando um adulto perguntou diretamente"
    },
    "criteriosGerais": false,
    "seg": [
@@ -2128,252 +1568,6 @@ const CONTEUDO = {
     }
    ]
   },
-  "23a": {
-   "id": "23a",
-   "n": "23a",
-   "tipo": "C",
-   "titulo": "Perante contrariedades (ex.: erros, esperas, perder um jogo), mostra desconforto",
-   "pergunta": "No período indicado, observou ou foi-lhe referido que, perante contrariedades (ex.: erros, esperas, perder um jogo), mostra desconforto?",
-   "opcoes": [
-    "Sim",
-    "Não",
-    "Não tenho informação suficiente"
-   ],
-   "criterios": {
-    "Dificulta a participação": "demora a voltar à tarefa depois de errar",
-    "Interrompe ou impede a participação": "abandona o jogo ou a tarefa"
-   },
-   "criteriosGerais": true,
-   "seg": [
-    {
-     "k": "efeito",
-     "p": "De que forma isto afeta a participação do aluno?",
-     "o": [
-      "Mantém a participação",
-      "Dificulta a participação",
-      "Interrompe ou impede a participação",
-      "Não foi possível determinar"
-     ],
-     "se": "sim"
-    },
-    {
-     "k": "quem",
-     "p": "Quem observou ou referiu?",
-     "o": [
-      "O próprio professor",
-      "O aluno",
-      "A família",
-      "Outro adulto"
-     ],
-     "multi": true,
-     "se": "sim"
-    },
-    {
-     "k": "sit",
-     "p": "Em que situações?",
-     "o": [
-      "Quando erra ou é corrigido",
-      "Quando perde",
-      "Quando tem de esperar",
-      "Quando tem de mudar de atividade",
-      "Outra"
-     ],
-     "multi": true,
-     "se": "sim"
-    },
-    {
-     "k": "persp",
-     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
-     "o": [
-      "Sim",
-      "Ainda não",
-      "Não foi possível"
-     ],
-     "se": "sim"
-    },
-    {
-     "k": "oQueAjuda",
-     "p": "O que ajuda o aluno nestas situações?",
-     "tipo": "texto",
-     "se": "sim"
-    }
-   ]
-  },
-  "23b": {
-   "id": "23b",
-   "n": "23b",
-   "tipo": "P",
-   "titulo": "No período indicado, houve episódios de mal-estar intenso, agitação ou resposta muito reduzida que obrigaram a interromper uma atividade ou a apoiar o aluno para recuperar",
-   "pergunta": "No período indicado, houve episódios de mal-estar intenso, agitação ou resposta muito reduzida que obrigaram a interromper uma atividade ou a apoiar o aluno para recuperar?",
-   "opcoes": [
-    "Sim",
-    "Não",
-    "Não sei"
-   ],
-   "criterios": {
-    "Sim": "Houve pelo menos um episódio, observado ou referido",
-    "Não": "Não houve episódios no período",
-    "Não sei": "Não tem informação"
-   },
-   "criteriosGerais": false,
-   "seg": [
-    {
-     "k": "episodios",
-     "p": "Quantos episódios conhece no período indicado?",
-     "tipo": "episodios",
-     "se": "sim",
-     "nota": "Um episódio que observou e que também lhe contaram conta só uma vez, nos observados."
-    },
-    {
-     "k": "como",
-     "p": "Como foram?",
-     "o": [
-      "Chorou",
-      "Gritou",
-      "Afastou-se ou saiu do local",
-      "Ficou muito parado ou sem responder",
-      "Magoou-se",
-      "Magoou outra pessoa",
-      "Atirou ou estragou objetos",
-      "Outro"
-     ],
-     "multi": true,
-     "se": "sim"
-    },
-    {
-     "k": "duracao",
-     "p": "Quanto tempo duraram, em geral?",
-     "o": [
-      "Menos de 10 minutos",
-      "10 a 30 minutos",
-      "Mais de 30 minutos",
-      "Não sei"
-     ],
-     "opcional": true,
-     "se": "sim"
-    },
-    {
-     "k": "sit",
-     "p": "Em que situações aconteceram?",
-     "o": [
-      "Quando erra ou é corrigido",
-      "Quando perde",
-      "Quando tem de esperar",
-      "Quando tem de mudar de atividade",
-      "Outra",
-      "Sem relação evidente"
-     ],
-     "multi": true,
-     "se": "sim"
-    },
-    {
-     "k": "persp",
-     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
-     "o": [
-      "Sim",
-      "Ainda não",
-      "Não foi possível"
-     ],
-     "se": "naoNao"
-    }
-   ]
-  },
-  "24a": {
-   "id": "24a",
-   "n": "24a",
-   "tipo": "P",
-   "titulo": "Em comparação com o habitual, notou-se uma mudança que se mantém no cansaço, no bem-estar ou na participação do aluno",
-   "pergunta": "Em comparação com o habitual, notou-se uma mudança que se mantém no cansaço, no bem-estar ou na participação do aluno?",
-   "opcoes": [
-    "Sim",
-    "Não",
-    "Não sei"
-   ],
-   "criterios": {
-    "Sim": "Foi identificada, no período indicado, uma mudança em relação ao habitual do aluno, observada ou referida, com informação suficiente para comparar. A duração regista-se em «Desde quando?»",
-    "Não": "Não se notou uma mudança destas",
-    "Não sei": "Não conhece o aluno há tempo suficiente para comparar. Gera uma averiguação com a família"
-   },
-   "criteriosGerais": false,
-   "seg": [
-    {
-     "k": "quem",
-     "p": "Quem observou ou referiu?",
-     "o": [
-      "O próprio professor",
-      "O aluno",
-      "A família",
-      "Outro adulto"
-     ],
-     "multi": true,
-     "se": "sim"
-    },
-    {
-     "k": "desde",
-     "p": "Desde quando?",
-     "tipo": "texto",
-     "se": "sim"
-    },
-    {
-     "k": "persp",
-     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
-     "o": [
-      "Sim",
-      "Ainda não",
-      "Não foi possível"
-     ],
-     "se": "naoNao"
-    }
-   ]
-  },
-  "24b": {
-   "id": "24b",
-   "n": "24b",
-   "tipo": "P",
-   "titulo": "Deixou de fazer coisas que já fazia em condições semelhantes",
-   "pergunta": "Deixou de fazer coisas que já fazia em condições semelhantes (ex.: deixou de falar em situações em que falava)?",
-   "opcoes": [
-    "Sim",
-    "Não",
-    "Não sei"
-   ],
-   "criterios": {
-    "Sim": "Há pelo menos uma coisa que fazia e deixou de fazer, nas mesmas condições",
-    "Não": "Não se notou",
-    "Não sei": "Não tem informação. Gera uma averiguação com a família"
-   },
-   "criteriosGerais": false,
-   "seg": [
-    {
-     "k": "quem",
-     "p": "Quem observou ou referiu?",
-     "o": [
-      "O próprio professor",
-      "O aluno",
-      "A família",
-      "Outro adulto"
-     ],
-     "multi": true,
-     "se": "sim"
-    },
-    {
-     "k": "deixou",
-     "p": "O que deixou de fazer, e desde quando?",
-     "tipo": "texto",
-     "se": "sim"
-    },
-    {
-     "k": "persp",
-     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
-     "o": [
-      "Sim",
-      "Ainda não",
-      "Não foi possível"
-     ],
-     "se": "naoNao"
-    }
-   ]
-  },
   "25": {
    "id": "25",
    "n": "25",
@@ -2736,6 +1930,1094 @@ const CONTEUDO = {
     }
    ]
   },
+  "31": {
+   "id": "31",
+   "n": "31",
+   "tipo": "N",
+   "titulo": "Encontra e prepara o material de que precisa para as atividades",
+   "pergunta": "Encontra e prepara o material de que precisa para as atividades.",
+   "opcoes": [
+    "Sem ajuda individual",
+    "Ajuda pontual",
+    "Ajuda frequente",
+    "Ajuda sistemática",
+    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
+    "Não foi possível observar",
+    "Não se aplica"
+   ],
+   "criterios": {
+    "Ajuda pontual": "De vez em quando precisa de um lembrete individual",
+    "Ajuda frequente": "Precisa frequentemente de ajuda individual para encontrar ou preparar o material, mesmo com os recursos habituais",
+    "Ajuda sistemática": "Precisa de ajuda individual em quase todos os dias"
+   },
+   "criteriosGerais": false,
+   "seg": [
+    {
+     "k": "adapt",
+     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
+     "o": [
+      "Apoios visuais ou escritos",
+      "Ferramentas digitais ou tecnologia de apoio",
+      "Material ou tarefa adaptados",
+      "Tempo adicional",
+      "Ajustes do ambiente",
+      "Outros",
+      "Nenhum"
+     ],
+     "multi": true,
+     "se": "naoNPO_NA"
+    },
+    {
+     "k": "tipoAjuda",
+     "p": "Que tipo de ajuda individual recebe?",
+     "o": [
+      "Pistas ou lembretes",
+      "Reformulação de instruções",
+      "Demonstração individual",
+      "Acompanhamento durante a atividade",
+      "Ajuda física",
+      "Outra"
+     ],
+     "multi": true,
+     "se": "comAjuda"
+    },
+    {
+     "k": "circ",
+     "p": "Em que circunstâncias?",
+     "o": [
+      "Não conseguiu fazer",
+      "Escolheu não fazer",
+      "A atividade ou o espaço não estavam acessíveis",
+      "A tarefa não era adequada para ele",
+      "Não sei"
+     ],
+     "se": "nr"
+    },
+    {
+     "k": "persp",
+     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
+     "o": [
+      "Sim",
+      "Ainda não",
+      "Não foi possível"
+     ],
+     "se": "ajudaOuNR"
+    },
+    {
+     "k": "outro",
+     "tipo": "outro",
+     "se": "naoNPO_NA"
+    }
+   ]
+  },
+  "36": {
+   "id": "36",
+   "n": "36",
+   "tipo": "P",
+   "titulo": "A escola disponibiliza opções alimentares que o aluno consegue e aceita comer nas refeições",
+   "pergunta": "A escola disponibiliza opções alimentares que o aluno consegue e aceita comer nas refeições?",
+   "opcoes": [
+    "Sim",
+    "Em parte",
+    "Não",
+    "Não sei"
+   ],
+   "criterios": {
+    "Sim": "Há opções adequadas nas refeições habituais",
+    "Em parte": "Há opções adequadas só em algumas situações (ex.: em alguns dias, só no lanche)",
+    "Não": "Não há opções adequadas nas situações consideradas",
+    "Não sei": "Falta informação"
+   },
+   "criteriosGerais": false,
+   "seg": [
+    {
+     "k": "variedade",
+     "p": "A família refere que o aluno come uma variedade muito limitada de alimentos?",
+     "o": [
+      "Sim",
+      "Não",
+      "Não sei"
+     ],
+     "se": "emParteOuNao"
+    },
+    {
+     "k": "persp",
+     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
+     "o": [
+      "Sim",
+      "Ainda não",
+      "Não foi possível"
+     ],
+     "se": "naoSim"
+    }
+   ]
+  },
+  "37": {
+   "id": "37",
+   "n": "37",
+   "tipo": "N",
+   "titulo": "Veste e despe o que precisa nas rotinas da escola",
+   "pergunta": "Veste e despe o que precisa nas rotinas da escola (ex.: casaco, calçado, bata).",
+   "opcoes": [
+    "Sem ajuda individual",
+    "Ajuda pontual",
+    "Ajuda frequente",
+    "Ajuda sistemática",
+    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
+    "Não foi possível observar",
+    "Não se aplica"
+   ],
+   "criterios": {
+    "Ajuda pontual": "De vez em quando precisa de ajuda com uma peça (ex.: o fecho)",
+    "Ajuda frequente": "Na maior parte das vezes precisa de ajuda individual",
+    "Ajuda sistemática": "Em quase todos os passos precisa de ajuda de um adulto"
+   },
+   "criteriosGerais": false,
+   "seg": [
+    {
+     "k": "adapt",
+     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
+     "o": [
+      "Apoios visuais ou escritos",
+      "Ferramentas digitais ou tecnologia de apoio",
+      "Material ou tarefa adaptados",
+      "Tempo adicional",
+      "Ajustes do ambiente",
+      "Outros",
+      "Nenhum"
+     ],
+     "multi": true,
+     "se": "naoNPO_NA"
+    },
+    {
+     "k": "tipoAjuda",
+     "p": "Que tipo de ajuda individual recebe?",
+     "o": [
+      "Pistas ou lembretes",
+      "Reformulação de instruções",
+      "Demonstração individual",
+      "Acompanhamento durante a atividade",
+      "Ajuda física",
+      "Outra"
+     ],
+     "multi": true,
+     "se": "comAjuda"
+    },
+    {
+     "k": "circ",
+     "p": "Em que circunstâncias?",
+     "o": [
+      "Não conseguiu fazer",
+      "Escolheu não fazer",
+      "A atividade ou o espaço não estavam acessíveis",
+      "A tarefa não era adequada para ele",
+      "Não sei"
+     ],
+     "se": "nr"
+    },
+    {
+     "k": "persp",
+     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
+     "o": [
+      "Sim",
+      "Ainda não",
+      "Não foi possível"
+     ],
+     "se": "ajudaOuNR"
+    },
+    {
+     "k": "outro",
+     "tipo": "outro",
+     "se": "naoNPO_NA"
+    }
+   ]
+  },
+  "38": {
+   "id": "38",
+   "n": "38",
+   "tipo": "N",
+   "titulo": "Orienta-se nos percursos habituais da escola",
+   "pergunta": "Orienta-se nos percursos habituais da escola (ex.: entre a sala, o recreio, a casa de banho e o refeitório).",
+   "opcoes": [
+    "Sem ajuda individual",
+    "Ajuda pontual",
+    "Ajuda frequente",
+    "Ajuda sistemática",
+    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
+    "Não foi possível observar",
+    "Não se aplica"
+   ],
+   "criterios": {
+    "Ajuda pontual": "De vez em quando precisa de indicação num percurso menos habitual",
+    "Ajuda frequente": "Na maior parte dos percursos precisa de indicações individuais ou de um colega",
+    "Ajuda sistemática": "Em quase todos os percursos precisa de um adulto que o acompanhe"
+   },
+   "criteriosGerais": false,
+   "seg": [
+    {
+     "k": "adapt",
+     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
+     "o": [
+      "Apoios visuais ou escritos",
+      "Ferramentas digitais ou tecnologia de apoio",
+      "Material ou tarefa adaptados",
+      "Tempo adicional",
+      "Ajustes do ambiente",
+      "Outros",
+      "Nenhum"
+     ],
+     "multi": true,
+     "se": "naoNPO_NA"
+    },
+    {
+     "k": "tipoAjuda",
+     "p": "Que tipo de ajuda individual recebe?",
+     "o": [
+      "Pistas ou lembretes",
+      "Reformulação de instruções",
+      "Demonstração individual",
+      "Acompanhamento durante a atividade",
+      "Ajuda física",
+      "Outra"
+     ],
+     "multi": true,
+     "se": "comAjuda"
+    },
+    {
+     "k": "circ",
+     "p": "Em que circunstâncias?",
+     "o": [
+      "Não conseguiu fazer",
+      "Escolheu não fazer",
+      "A atividade ou o espaço não estavam acessíveis",
+      "A tarefa não era adequada para ele",
+      "Não sei"
+     ],
+     "se": "nr"
+    },
+    {
+     "k": "persp",
+     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
+     "o": [
+      "Sim",
+      "Ainda não",
+      "Não foi possível"
+     ],
+     "se": "ajudaOuNR"
+    },
+    {
+     "k": "outro",
+     "tipo": "outro",
+     "se": "naoNPO_NA"
+    }
+   ]
+  },
+  "1a": {
+   "id": "1a",
+   "n": "1a",
+   "tipo": "N",
+   "titulo": "Segue instruções orais com dois ou mais passos",
+   "pergunta": "Segue instruções orais com dois ou mais passos (ex.: «Abram o livro na página 20 e façam o exercício 3»).",
+   "opcoes": [
+    "Sem ajuda individual",
+    "Ajuda pontual",
+    "Ajuda frequente",
+    "Ajuda sistemática",
+    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
+    "Não foi possível observar",
+    "Não se aplica"
+   ],
+   "criterios": {
+    "Ajuda pontual": "De vez em quando é preciso repetir-lhe ou clarificar-lhe uma instrução, sobretudo as mais longas",
+    "Ajuda frequente": "Na maior parte das instruções é preciso repetir-lhe, mostrar-lhe ou dar-lhe os passos um a um, individualmente",
+    "Ajuda sistemática": "Em quase todas as instruções precisa que um adulto o acompanhe passo a passo"
+   },
+   "criteriosGerais": false,
+   "seg": [
+    {
+     "k": "adapt",
+     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
+     "o": [
+      "Apoios visuais ou escritos",
+      "Ferramentas digitais ou tecnologia de apoio",
+      "Material ou tarefa adaptados",
+      "Tempo adicional",
+      "Ajustes do ambiente",
+      "Outros",
+      "Nenhum"
+     ],
+     "multi": true,
+     "se": "naoNPO_NA"
+    },
+    {
+     "k": "tipoAjuda",
+     "p": "Que tipo de ajuda individual recebe?",
+     "o": [
+      "Pistas ou lembretes",
+      "Reformulação de instruções",
+      "Demonstração individual",
+      "Acompanhamento durante a atividade",
+      "Ajuda física",
+      "Outra"
+     ],
+     "multi": true,
+     "se": "comAjuda"
+    },
+    {
+     "k": "circ",
+     "p": "Em que circunstâncias?",
+     "o": [
+      "Não conseguiu fazer",
+      "Escolheu não fazer",
+      "A atividade ou o espaço não estavam acessíveis",
+      "A tarefa não era adequada para ele",
+      "Não sei"
+     ],
+     "se": "nr"
+    },
+    {
+     "k": "persp",
+     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
+     "o": [
+      "Sim",
+      "Ainda não",
+      "Não foi possível"
+     ],
+     "se": "ajudaOuNR"
+    },
+    {
+     "k": "outro",
+     "tipo": "outro",
+     "se": "naoNPO_NA"
+    }
+   ]
+  },
+  "1b": {
+   "id": "1b",
+   "n": "1b",
+   "tipo": "N",
+   "titulo": "Compreende as ideias principais das explicações orais da aula",
+   "pergunta": "Compreende as ideias principais das explicações orais da aula.",
+   "opcoes": [
+    "Sem ajuda individual",
+    "Ajuda pontual",
+    "Ajuda frequente",
+    "Ajuda sistemática",
+    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
+    "Não foi possível observar",
+    "Não se aplica"
+   ],
+   "criterios": {
+    "Ajuda pontual": "De vez em quando precisa que lhe expliquem de novo, individualmente",
+    "Ajuda frequente": "Na maior parte das explicações precisa de uma explicação ou orientação individual a mais, mesmo com os apoios habituais",
+    "Ajuda sistemática": "Em quase todas as explicações precisa de acompanhamento individual"
+   },
+   "criteriosGerais": false,
+   "seg": [
+    {
+     "k": "adapt",
+     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
+     "o": [
+      "Apoios visuais ou escritos",
+      "Ferramentas digitais ou tecnologia de apoio",
+      "Material ou tarefa adaptados",
+      "Tempo adicional",
+      "Ajustes do ambiente",
+      "Outros",
+      "Nenhum"
+     ],
+     "multi": true,
+     "se": "naoNPO_NA"
+    },
+    {
+     "k": "tipoAjuda",
+     "p": "Que tipo de ajuda individual recebe?",
+     "o": [
+      "Pistas ou lembretes",
+      "Reformulação de instruções",
+      "Demonstração individual",
+      "Acompanhamento durante a atividade",
+      "Ajuda física",
+      "Outra"
+     ],
+     "multi": true,
+     "se": "comAjuda"
+    },
+    {
+     "k": "circ",
+     "p": "Em que circunstâncias?",
+     "o": [
+      "Não conseguiu fazer",
+      "Escolheu não fazer",
+      "A atividade ou o espaço não estavam acessíveis",
+      "A tarefa não era adequada para ele",
+      "Não sei"
+     ],
+     "se": "nr"
+    },
+    {
+     "k": "persp",
+     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
+     "o": [
+      "Sim",
+      "Ainda não",
+      "Não foi possível"
+     ],
+     "se": "ajudaOuNR"
+    },
+    {
+     "k": "outro",
+     "tipo": "outro",
+     "se": "naoNPO_NA"
+    }
+   ]
+  },
+  "4a": {
+   "id": "4a",
+   "n": "4a",
+   "tipo": "N",
+   "titulo": "Numa conversa, alterna a vez de comunicar com o interlocutor, pela fala ou por outro meio",
+   "pergunta": "Numa conversa, alterna a vez de comunicar com o interlocutor, pela fala ou por outro meio.",
+   "opcoes": [
+    "Sem ajuda individual",
+    "Ajuda pontual",
+    "Ajuda frequente",
+    "Ajuda sistemática",
+    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
+    "Não foi possível observar",
+    "Não se aplica"
+   ],
+   "criterios": {
+    "Ajuda pontual": "De vez em quando precisa de um sinal para esperar ou para responder",
+    "Ajuda frequente": "Na maior parte das conversas precisa de um adulto a orientar a alternância",
+    "Ajuda sistemática": "Em quase todas as conversas precisa de um adulto a orientar a vez do princípio ao fim"
+   },
+   "criteriosGerais": false,
+   "seg": [
+    {
+     "k": "adapt",
+     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
+     "o": [
+      "Apoios visuais ou escritos",
+      "Ferramentas digitais ou tecnologia de apoio",
+      "Material ou tarefa adaptados",
+      "Tempo adicional",
+      "Ajustes do ambiente",
+      "Outros",
+      "Nenhum"
+     ],
+     "multi": true,
+     "se": "naoNPO_NA"
+    },
+    {
+     "k": "tipoAjuda",
+     "p": "Que tipo de ajuda individual recebe?",
+     "o": [
+      "Pistas ou lembretes",
+      "Reformulação de instruções",
+      "Demonstração individual",
+      "Acompanhamento durante a atividade",
+      "Ajuda física",
+      "Outra"
+     ],
+     "multi": true,
+     "se": "comAjuda"
+    },
+    {
+     "k": "circ",
+     "p": "Em que circunstâncias?",
+     "o": [
+      "Não conseguiu fazer",
+      "Escolheu não fazer",
+      "A atividade ou o espaço não estavam acessíveis",
+      "A tarefa não era adequada para ele",
+      "Não sei"
+     ],
+     "se": "nr"
+    },
+    {
+     "k": "persp",
+     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
+     "o": [
+      "Sim",
+      "Ainda não",
+      "Não foi possível"
+     ],
+     "se": "ajudaOuNR"
+    },
+    {
+     "k": "outro",
+     "tipo": "outro",
+     "se": "naoNPO_NA"
+    }
+   ]
+  },
+  "4b": {
+   "id": "4b",
+   "n": "4b",
+   "tipo": "N",
+   "titulo": "Numa conversa, responde de forma relacionada com o que o interlocutor comunicou",
+   "pergunta": "Numa conversa, responde de forma relacionada com o que o interlocutor comunicou.",
+   "opcoes": [
+    "Sem ajuda individual",
+    "Ajuda pontual",
+    "Ajuda frequente",
+    "Ajuda sistemática",
+    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
+    "Não foi possível observar",
+    "Não se aplica"
+   ],
+   "criterios": {
+    "Ajuda pontual": "De vez em quando precisa que lhe repitam ou reformulem o que foi comunicado",
+    "Ajuda frequente": "Na maior parte das respostas precisa de reformulação ou de pistas individuais",
+    "Ajuda sistemática": "Em quase todas as respostas precisa da mediação de um adulto"
+   },
+   "criteriosGerais": false,
+   "seg": [
+    {
+     "k": "adapt",
+     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
+     "o": [
+      "Apoios visuais ou escritos",
+      "Ferramentas digitais ou tecnologia de apoio",
+      "Material ou tarefa adaptados",
+      "Tempo adicional",
+      "Ajustes do ambiente",
+      "Outros",
+      "Nenhum"
+     ],
+     "multi": true,
+     "se": "naoNPO_NA"
+    },
+    {
+     "k": "tipoAjuda",
+     "p": "Que tipo de ajuda individual recebe?",
+     "o": [
+      "Pistas ou lembretes",
+      "Reformulação de instruções",
+      "Demonstração individual",
+      "Acompanhamento durante a atividade",
+      "Ajuda física",
+      "Outra"
+     ],
+     "multi": true,
+     "se": "comAjuda"
+    },
+    {
+     "k": "circ",
+     "p": "Em que circunstâncias?",
+     "o": [
+      "Não conseguiu fazer",
+      "Escolheu não fazer",
+      "A atividade ou o espaço não estavam acessíveis",
+      "A tarefa não era adequada para ele",
+      "Não sei"
+     ],
+     "se": "nr"
+    },
+    {
+     "k": "persp",
+     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
+     "o": [
+      "Sim",
+      "Ainda não",
+      "Não foi possível"
+     ],
+     "se": "ajudaOuNR"
+    },
+    {
+     "k": "outro",
+     "tipo": "outro",
+     "se": "naoNPO_NA"
+    }
+   ]
+  },
+  "4c": {
+   "id": "4c",
+   "n": "4c",
+   "tipo": "N",
+   "titulo": "Numa conversa, contribui para continuar o tema de que se está a falar",
+   "pergunta": "Numa conversa, contribui para continuar o tema de que se está a falar.",
+   "opcoes": [
+    "Sem ajuda individual",
+    "Ajuda pontual",
+    "Ajuda frequente",
+    "Ajuda sistemática",
+    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
+    "Não foi possível observar",
+    "Não se aplica"
+   ],
+   "criterios": {
+    "Ajuda pontual": "De vez em quando precisa de uma pista para contribuir para o tema",
+    "Ajuda frequente": "Na maior parte das conversas precisa de pistas ou de perguntas individuais para contribuir",
+    "Ajuda sistemática": "Em quase todas as conversas precisa de um adulto a apoiar a contribuição"
+   },
+   "criteriosGerais": false,
+   "seg": [
+    {
+     "k": "adapt",
+     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
+     "o": [
+      "Apoios visuais ou escritos",
+      "Ferramentas digitais ou tecnologia de apoio",
+      "Material ou tarefa adaptados",
+      "Tempo adicional",
+      "Ajustes do ambiente",
+      "Outros",
+      "Nenhum"
+     ],
+     "multi": true,
+     "se": "naoNPO_NA"
+    },
+    {
+     "k": "tipoAjuda",
+     "p": "Que tipo de ajuda individual recebe?",
+     "o": [
+      "Pistas ou lembretes",
+      "Reformulação de instruções",
+      "Demonstração individual",
+      "Acompanhamento durante a atividade",
+      "Ajuda física",
+      "Outra"
+     ],
+     "multi": true,
+     "se": "comAjuda"
+    },
+    {
+     "k": "circ",
+     "p": "Em que circunstâncias?",
+     "o": [
+      "Não conseguiu fazer",
+      "Escolheu não fazer",
+      "A atividade ou o espaço não estavam acessíveis",
+      "A tarefa não era adequada para ele",
+      "Não sei"
+     ],
+     "se": "nr"
+    },
+    {
+     "k": "persp",
+     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
+     "o": [
+      "Sim",
+      "Ainda não",
+      "Não foi possível"
+     ],
+     "se": "ajudaOuNR"
+    },
+    {
+     "k": "outro",
+     "tipo": "outro",
+     "se": "naoNPO_NA"
+    }
+   ]
+  },
+  "6a": {
+   "id": "6a",
+   "n": "6a",
+   "tipo": "N",
+   "titulo": "Comunica necessidades do dia a dia (ex.: pedir água, ir à casa de banho, fazer uma pausa), pela fala ou por outro meio",
+   "pergunta": "Comunica necessidades do dia a dia (ex.: pedir água, ir à casa de banho, fazer uma pausa), pela fala ou por outro meio.",
+   "opcoes": [
+    "Sem ajuda individual",
+    "Ajuda pontual",
+    "Ajuda frequente",
+    "Ajuda sistemática",
+    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
+    "Não foi possível observar",
+    "Não se aplica"
+   ],
+   "criterios": {
+    "Ajuda pontual": "De vez em quando precisa que lhe perguntem",
+    "Ajuda frequente": "Na maior parte das vezes só comunica quando lhe perguntam em momentos combinados",
+    "Ajuda sistemática": "Em quase todas as situações só comunica quando um adulto lhe pergunta diretamente"
+   },
+   "criteriosGerais": false,
+   "seg": [
+    {
+     "k": "adapt",
+     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
+     "o": [
+      "Apoios visuais ou escritos",
+      "Ferramentas digitais ou tecnologia de apoio",
+      "Material ou tarefa adaptados",
+      "Tempo adicional",
+      "Ajustes do ambiente",
+      "Outros",
+      "Nenhum"
+     ],
+     "multi": true,
+     "se": "naoNPO_NA"
+    },
+    {
+     "k": "tipoAjuda",
+     "p": "Que tipo de ajuda individual recebe?",
+     "o": [
+      "Pistas ou lembretes",
+      "Reformulação de instruções",
+      "Demonstração individual",
+      "Acompanhamento durante a atividade",
+      "Ajuda física",
+      "Outra"
+     ],
+     "multi": true,
+     "se": "comAjuda"
+    },
+    {
+     "k": "circ",
+     "p": "Em que circunstâncias?",
+     "o": [
+      "Não conseguiu fazer",
+      "Escolheu não fazer",
+      "A atividade ou o espaço não estavam acessíveis",
+      "A tarefa não era adequada para ele",
+      "Não sei"
+     ],
+     "se": "nr"
+    },
+    {
+     "k": "persp",
+     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
+     "o": [
+      "Sim",
+      "Ainda não",
+      "Não foi possível"
+     ],
+     "se": "ajudaOuNR"
+    },
+    {
+     "k": "outro",
+     "tipo": "outro",
+     "se": "naoNPO_NA"
+    }
+   ]
+  },
+  "6b": {
+   "id": "6b",
+   "n": "6b",
+   "tipo": "N",
+   "titulo": "Quando tem dor ou se sente mal, comunica-o ou pede ajuda, pela fala ou por outro meio",
+   "pergunta": "Quando tem dor ou se sente mal, comunica-o ou pede ajuda, pela fala ou por outro meio.",
+   "opcoes": [
+    "Sem ajuda individual",
+    "Ajuda pontual",
+    "Ajuda frequente",
+    "Ajuda sistemática",
+    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
+    "Não foi possível observar",
+    "Não se aplica"
+   ],
+   "criterios": {
+    "Ajuda pontual": "De vez em quando só comunica quando lhe perguntam",
+    "Ajuda frequente": "Na maior parte das vezes só comunica quando um adulto pergunta ou repara",
+    "Ajuda sistemática": "Em quase todas as situações conhecidas, só comunicou quando um adulto perguntou diretamente"
+   },
+   "criteriosGerais": false,
+   "seg": [
+    {
+     "k": "adapt",
+     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
+     "o": [
+      "Apoios visuais ou escritos",
+      "Ferramentas digitais ou tecnologia de apoio",
+      "Material ou tarefa adaptados",
+      "Tempo adicional",
+      "Ajustes do ambiente",
+      "Outros",
+      "Nenhum"
+     ],
+     "multi": true,
+     "se": "naoNPO_NA"
+    },
+    {
+     "k": "tipoAjuda",
+     "p": "Que tipo de ajuda individual recebe?",
+     "o": [
+      "Pistas ou lembretes",
+      "Reformulação de instruções",
+      "Demonstração individual",
+      "Acompanhamento durante a atividade",
+      "Ajuda física",
+      "Outra"
+     ],
+     "multi": true,
+     "se": "comAjuda"
+    },
+    {
+     "k": "circ",
+     "p": "Em que circunstâncias?",
+     "o": [
+      "Não conseguiu fazer",
+      "Escolheu não fazer",
+      "A atividade ou o espaço não estavam acessíveis",
+      "A tarefa não era adequada para ele",
+      "Não sei"
+     ],
+     "se": "nr"
+    },
+    {
+     "k": "persp",
+     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
+     "o": [
+      "Sim",
+      "Ainda não",
+      "Não foi possível"
+     ],
+     "se": "ajudaOuNR"
+    },
+    {
+     "k": "outro",
+     "tipo": "outro",
+     "se": "naoNPO_NA"
+    }
+   ]
+  },
+  "23a": {
+   "id": "23a",
+   "n": "23a",
+   "tipo": "C",
+   "titulo": "Perante contrariedades (ex.: erros, esperas, perder um jogo), mostra desconforto",
+   "pergunta": "No período indicado, observou ou foi-lhe referido que, perante contrariedades (ex.: erros, esperas, perder um jogo), mostra desconforto?",
+   "opcoes": [
+    "Sim",
+    "Não",
+    "Não tenho informação suficiente"
+   ],
+   "criterios": {
+    "Dificulta a participação": "demora a voltar à tarefa depois de errar",
+    "Interrompe ou impede a participação": "abandona o jogo ou a tarefa"
+   },
+   "criteriosGerais": true,
+   "seg": [
+    {
+     "k": "efeito",
+     "p": "De que forma isto afeta a participação do aluno?",
+     "o": [
+      "Mantém a participação",
+      "Dificulta a participação",
+      "Interrompe ou impede a participação",
+      "Não foi possível determinar"
+     ],
+     "se": "sim"
+    },
+    {
+     "k": "quem",
+     "p": "Quem observou ou referiu?",
+     "o": [
+      "O próprio professor",
+      "O aluno",
+      "A família",
+      "Outro adulto"
+     ],
+     "multi": true,
+     "se": "sim"
+    },
+    {
+     "k": "sit",
+     "p": "Em que situações?",
+     "o": [
+      "Quando erra ou é corrigido",
+      "Quando perde",
+      "Quando tem de esperar",
+      "Quando tem de mudar de atividade",
+      "Outra"
+     ],
+     "multi": true,
+     "se": "sim"
+    },
+    {
+     "k": "persp",
+     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
+     "o": [
+      "Sim",
+      "Ainda não",
+      "Não foi possível"
+     ],
+     "se": "sim"
+    },
+    {
+     "k": "oQueAjuda",
+     "p": "O que ajuda o aluno nestas situações?",
+     "tipo": "texto",
+     "se": "sim"
+    }
+   ]
+  },
+  "23b": {
+   "id": "23b",
+   "n": "23b",
+   "tipo": "P",
+   "titulo": "No período indicado, houve episódios de mal-estar intenso, agitação ou resposta muito reduzida que obrigaram a interromper uma atividade ou a apoiar o aluno para recuperar",
+   "pergunta": "No período indicado, houve episódios de mal-estar intenso, agitação ou resposta muito reduzida que obrigaram a interromper uma atividade ou a apoiar o aluno para recuperar?",
+   "opcoes": [
+    "Sim",
+    "Não",
+    "Não sei"
+   ],
+   "criterios": {
+    "Sim": "Houve pelo menos um episódio, observado ou referido",
+    "Não": "Não houve episódios no período",
+    "Não sei": "Não tem informação"
+   },
+   "criteriosGerais": false,
+   "seg": [
+    {
+     "k": "episodios",
+     "p": "Quantos episódios conhece no período indicado?",
+     "tipo": "episodios",
+     "se": "sim",
+     "nota": "Um episódio que observou e que também lhe contaram conta só uma vez, nos observados."
+    },
+    {
+     "k": "como",
+     "p": "Como foram?",
+     "o": [
+      "Chorou",
+      "Gritou",
+      "Afastou-se ou saiu do local",
+      "Ficou muito parado ou sem responder",
+      "Magoou-se",
+      "Magoou outra pessoa",
+      "Atirou ou estragou objetos",
+      "Outro"
+     ],
+     "multi": true,
+     "se": "sim"
+    },
+    {
+     "k": "duracao",
+     "p": "Quanto tempo duraram, em geral?",
+     "o": [
+      "Menos de 10 minutos",
+      "10 a 30 minutos",
+      "Mais de 30 minutos",
+      "Não sei"
+     ],
+     "opcional": true,
+     "se": "sim"
+    },
+    {
+     "k": "sit",
+     "p": "Em que situações aconteceram?",
+     "o": [
+      "Quando erra ou é corrigido",
+      "Quando perde",
+      "Quando tem de esperar",
+      "Quando tem de mudar de atividade",
+      "Outra",
+      "Sem relação evidente"
+     ],
+     "multi": true,
+     "se": "sim"
+    },
+    {
+     "k": "persp",
+     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
+     "o": [
+      "Sim",
+      "Ainda não",
+      "Não foi possível"
+     ],
+     "se": "naoNao"
+    }
+   ]
+  },
+  "24a": {
+   "id": "24a",
+   "n": "24a",
+   "tipo": "P",
+   "titulo": "Em comparação com o habitual, notou-se uma mudança que se mantém no cansaço, no bem-estar ou na participação do aluno",
+   "pergunta": "Em comparação com o habitual, notou-se uma mudança que se mantém no cansaço, no bem-estar ou na participação do aluno?",
+   "opcoes": [
+    "Sim",
+    "Não",
+    "Não sei"
+   ],
+   "criterios": {
+    "Sim": "Foi identificada, no período indicado, uma mudança em relação ao habitual do aluno, observada ou referida, com informação suficiente para comparar. A duração regista-se em «Desde quando?»",
+    "Não": "Não se notou uma mudança destas",
+    "Não sei": "Não conhece o aluno há tempo suficiente para comparar. Gera uma averiguação com a família"
+   },
+   "criteriosGerais": false,
+   "seg": [
+    {
+     "k": "quem",
+     "p": "Quem observou ou referiu?",
+     "o": [
+      "O próprio professor",
+      "O aluno",
+      "A família",
+      "Outro adulto"
+     ],
+     "multi": true,
+     "se": "sim"
+    },
+    {
+     "k": "desde",
+     "p": "Desde quando?",
+     "tipo": "texto",
+     "se": "sim"
+    },
+    {
+     "k": "persp",
+     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
+     "o": [
+      "Sim",
+      "Ainda não",
+      "Não foi possível"
+     ],
+     "se": "naoNao"
+    }
+   ]
+  },
+  "24b": {
+   "id": "24b",
+   "n": "24b",
+   "tipo": "P",
+   "titulo": "Deixou de fazer coisas que já fazia em condições semelhantes",
+   "pergunta": "Deixou de fazer coisas que já fazia em condições semelhantes (ex.: deixou de falar em situações em que falava)?",
+   "opcoes": [
+    "Sim",
+    "Não",
+    "Não sei"
+   ],
+   "criterios": {
+    "Sim": "Há pelo menos uma coisa que fazia e deixou de fazer, nas mesmas condições",
+    "Não": "Não se notou",
+    "Não sei": "Não tem informação. Gera uma averiguação com a família"
+   },
+   "criteriosGerais": false,
+   "seg": [
+    {
+     "k": "quem",
+     "p": "Quem observou ou referiu?",
+     "o": [
+      "O próprio professor",
+      "O aluno",
+      "A família",
+      "Outro adulto"
+     ],
+     "multi": true,
+     "se": "sim"
+    },
+    {
+     "k": "deixou",
+     "p": "O que deixou de fazer, e desde quando?",
+     "tipo": "texto",
+     "se": "sim"
+    },
+    {
+     "k": "persp",
+     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
+     "o": [
+      "Sim",
+      "Ainda não",
+      "Não foi possível"
+     ],
+     "se": "naoNao"
+    }
+   ]
+  },
   "30a": {
    "id": "30a",
    "n": "30a",
@@ -2835,86 +3117,6 @@ const CONTEUDO = {
     "Ajuda pontual": "De vez em quando precisa de um lembrete ou de um incentivo para continuar",
     "Ajuda frequente": "Na maior parte das tarefas precisa de orientação individual para continuar",
     "Ajuda sistemática": "Em quase todas as tarefas precisa de acompanhamento individual até ao fim"
-   },
-   "criteriosGerais": false,
-   "seg": [
-    {
-     "k": "adapt",
-     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
-     "o": [
-      "Apoios visuais ou escritos",
-      "Ferramentas digitais ou tecnologia de apoio",
-      "Material ou tarefa adaptados",
-      "Tempo adicional",
-      "Ajustes do ambiente",
-      "Outros",
-      "Nenhum"
-     ],
-     "multi": true,
-     "se": "naoNPO_NA"
-    },
-    {
-     "k": "tipoAjuda",
-     "p": "Que tipo de ajuda individual recebe?",
-     "o": [
-      "Pistas ou lembretes",
-      "Reformulação de instruções",
-      "Demonstração individual",
-      "Acompanhamento durante a atividade",
-      "Ajuda física",
-      "Outra"
-     ],
-     "multi": true,
-     "se": "comAjuda"
-    },
-    {
-     "k": "circ",
-     "p": "Em que circunstâncias?",
-     "o": [
-      "Não conseguiu fazer",
-      "Escolheu não fazer",
-      "A atividade ou o espaço não estavam acessíveis",
-      "A tarefa não era adequada para ele",
-      "Não sei"
-     ],
-     "se": "nr"
-    },
-    {
-     "k": "persp",
-     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
-     "o": [
-      "Sim",
-      "Ainda não",
-      "Não foi possível"
-     ],
-     "se": "ajudaOuNR"
-    },
-    {
-     "k": "outro",
-     "tipo": "outro",
-     "se": "naoNPO_NA"
-    }
-   ]
-  },
-  "31": {
-   "id": "31",
-   "n": "31",
-   "tipo": "N",
-   "titulo": "Encontra e prepara o material de que precisa para as atividades",
-   "pergunta": "Encontra e prepara o material de que precisa para as atividades.",
-   "opcoes": [
-    "Sem ajuda individual",
-    "Ajuda pontual",
-    "Ajuda frequente",
-    "Ajuda sistemática",
-    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
-    "Não foi possível observar",
-    "Não se aplica"
-   ],
-   "criterios": {
-    "Ajuda pontual": "De vez em quando precisa de um lembrete individual",
-    "Ajuda frequente": "Precisa frequentemente de ajuda individual para encontrar ou preparar o material, mesmo com os recursos habituais",
-    "Ajuda sistemática": "Precisa de ajuda individual em quase todos os dias"
    },
    "criteriosGerais": false,
    "seg": [
@@ -3681,216 +3883,14 @@ const CONTEUDO = {
      "se": "naoNPO_NA"
     }
    ]
-  },
-  "36": {
-   "id": "36",
-   "n": "36",
-   "tipo": "P",
-   "titulo": "A escola disponibiliza opções alimentares que o aluno consegue e aceita comer nas refeições",
-   "pergunta": "A escola disponibiliza opções alimentares que o aluno consegue e aceita comer nas refeições?",
-   "opcoes": [
-    "Sim",
-    "Em parte",
-    "Não",
-    "Não sei"
-   ],
-   "criterios": {
-    "Sim": "Há opções adequadas nas refeições habituais",
-    "Em parte": "Há opções adequadas só em algumas situações (ex.: em alguns dias, só no lanche)",
-    "Não": "Não há opções adequadas nas situações consideradas",
-    "Não sei": "Falta informação"
-   },
-   "criteriosGerais": false,
-   "seg": [
-    {
-     "k": "variedade",
-     "p": "A família refere que o aluno come uma variedade muito limitada de alimentos?",
-     "o": [
-      "Sim",
-      "Não",
-      "Não sei"
-     ],
-     "se": "emParteOuNao"
-    },
-    {
-     "k": "persp",
-     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
-     "o": [
-      "Sim",
-      "Ainda não",
-      "Não foi possível"
-     ],
-     "se": "naoSim"
-    }
-   ]
-  },
-  "37": {
-   "id": "37",
-   "n": "37",
-   "tipo": "N",
-   "titulo": "Veste e despe o que precisa nas rotinas da escola",
-   "pergunta": "Veste e despe o que precisa nas rotinas da escola (ex.: casaco, calçado, bata).",
-   "opcoes": [
-    "Sem ajuda individual",
-    "Ajuda pontual",
-    "Ajuda frequente",
-    "Ajuda sistemática",
-    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
-    "Não foi possível observar",
-    "Não se aplica"
-   ],
-   "criterios": {
-    "Ajuda pontual": "De vez em quando precisa de ajuda com uma peça (ex.: o fecho)",
-    "Ajuda frequente": "Na maior parte das vezes precisa de ajuda individual",
-    "Ajuda sistemática": "Em quase todos os passos precisa de ajuda de um adulto"
-   },
-   "criteriosGerais": false,
-   "seg": [
-    {
-     "k": "adapt",
-     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
-     "o": [
-      "Apoios visuais ou escritos",
-      "Ferramentas digitais ou tecnologia de apoio",
-      "Material ou tarefa adaptados",
-      "Tempo adicional",
-      "Ajustes do ambiente",
-      "Outros",
-      "Nenhum"
-     ],
-     "multi": true,
-     "se": "naoNPO_NA"
-    },
-    {
-     "k": "tipoAjuda",
-     "p": "Que tipo de ajuda individual recebe?",
-     "o": [
-      "Pistas ou lembretes",
-      "Reformulação de instruções",
-      "Demonstração individual",
-      "Acompanhamento durante a atividade",
-      "Ajuda física",
-      "Outra"
-     ],
-     "multi": true,
-     "se": "comAjuda"
-    },
-    {
-     "k": "circ",
-     "p": "Em que circunstâncias?",
-     "o": [
-      "Não conseguiu fazer",
-      "Escolheu não fazer",
-      "A atividade ou o espaço não estavam acessíveis",
-      "A tarefa não era adequada para ele",
-      "Não sei"
-     ],
-     "se": "nr"
-    },
-    {
-     "k": "persp",
-     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
-     "o": [
-      "Sim",
-      "Ainda não",
-      "Não foi possível"
-     ],
-     "se": "ajudaOuNR"
-    },
-    {
-     "k": "outro",
-     "tipo": "outro",
-     "se": "naoNPO_NA"
-    }
-   ]
-  },
-  "38": {
-   "id": "38",
-   "n": "38",
-   "tipo": "N",
-   "titulo": "Orienta-se nos percursos habituais da escola",
-   "pergunta": "Orienta-se nos percursos habituais da escola (ex.: entre a sala, o recreio, a casa de banho e o refeitório).",
-   "opcoes": [
-    "Sem ajuda individual",
-    "Ajuda pontual",
-    "Ajuda frequente",
-    "Ajuda sistemática",
-    "Não realizou a atividade nas oportunidades observadas, apesar dos apoios disponíveis",
-    "Não foi possível observar",
-    "Não se aplica"
-   ],
-   "criterios": {
-    "Ajuda pontual": "De vez em quando precisa de indicação num percurso menos habitual",
-    "Ajuda frequente": "Na maior parte dos percursos precisa de indicações individuais ou de um colega",
-    "Ajuda sistemática": "Em quase todos os percursos precisa de um adulto que o acompanhe"
-   },
-   "criteriosGerais": false,
-   "seg": [
-    {
-     "k": "adapt",
-     "p": "Que adaptações ou recursos usa habitualmente nesta atividade?",
-     "o": [
-      "Apoios visuais ou escritos",
-      "Ferramentas digitais ou tecnologia de apoio",
-      "Material ou tarefa adaptados",
-      "Tempo adicional",
-      "Ajustes do ambiente",
-      "Outros",
-      "Nenhum"
-     ],
-     "multi": true,
-     "se": "naoNPO_NA"
-    },
-    {
-     "k": "tipoAjuda",
-     "p": "Que tipo de ajuda individual recebe?",
-     "o": [
-      "Pistas ou lembretes",
-      "Reformulação de instruções",
-      "Demonstração individual",
-      "Acompanhamento durante a atividade",
-      "Ajuda física",
-      "Outra"
-     ],
-     "multi": true,
-     "se": "comAjuda"
-    },
-    {
-     "k": "circ",
-     "p": "Em que circunstâncias?",
-     "o": [
-      "Não conseguiu fazer",
-      "Escolheu não fazer",
-      "A atividade ou o espaço não estavam acessíveis",
-      "A tarefa não era adequada para ele",
-      "Não sei"
-     ],
-     "se": "nr"
-    },
-    {
-     "k": "persp",
-     "p": "A perspetiva do aluno sobre esta situação ou sobre os apoios foi recolhida?",
-     "o": [
-      "Sim",
-      "Ainda não",
-      "Não foi possível"
-     ],
-     "se": "ajudaOuNR"
-    },
-    {
-     "k": "outro",
-     "tipo": "outro",
-     "se": "naoNPO_NA"
-    }
-   ]
   }
  },
  "principiosItem": {
-  "4c": [
-   "Mudar de tema não é, por si, uma dificuldade."
-  ],
   "11": [
    "Reconhecer o desconforto do aluno sem lhe pedir que o esconda."
+  ],
+  "12": [
+   "Proteger o aluno sem o expor perante os colegas."
   ],
   "13": [
    "O desconforto conta mesmo quando o aluno participa."
@@ -3904,20 +3904,26 @@ const CONTEUDO = {
   "17": [
    "Não punir nem obrigar o aluno a deixar de fazer os movimentos."
   ],
-  "19": [
-   "Sem desconforto, sem dificuldade e sem risco, não se sugerem apoios."
-  ],
-  "6b": [
-   "Aceitar todas as formas de comunicação, incluindo apontar, escrever ou usar imagens."
-  ],
-  "12": [
-   "Proteger o aluno sem o expor perante os colegas."
-  ],
   "18": [
    "Não concluir que o aluno sente menos dor, frio ou calor."
   ],
+  "19": [
+   "Sem desconforto, sem dificuldade e sem risco, não se sugerem apoios."
+  ],
   "22": [
    "Não pedir ao aluno que esconda comportamentos que o ajudam a sentir-se bem."
+  ],
+  "27": [
+   "Os interesses entram primeiro como recurso (na primeira página, em «O que o aluno faz bem e o que facilita a sua participação»). As estratégias para as dificuldades só aparecem quando o seguimento as indica."
+  ],
+  "36": [
+   "Não forçar o aluno a provar alimentos."
+  ],
+  "4c": [
+   "Mudar de tema não é, por si, uma dificuldade."
+  ],
+  "6b": [
+   "Aceitar todas as formas de comunicação, incluindo apontar, escrever ou usar imagens."
   ],
   "23a": [
    "O desconforto conta mesmo quando o aluno continua a atividade."
@@ -3931,450 +3937,475 @@ const CONTEUDO = {
   "24b": [
    "Pede averiguação com a família e a saúde. Reduzir as exigências não é a primeira resposta."
   ],
-  "27": [
-   "Os interesses entram primeiro como recurso (na primeira página, em «O que o aluno faz bem e o que facilita a sua participação»). As estratégias para as dificuldades só aparecem quando o seguimento as indica."
-  ],
   "33a": [
    "Não penalizar as dificuldades motoras. Avaliar o conteúdo sem avaliar a caligrafia, quando o que se avalia é o conteúdo."
-  ],
-  "36": [
-   "Não forçar o aluno a provar alimentos."
   ]
  },
  "linhas": [
   {
    "id": "com-adapt-01",
    "item": "*comunicacao",
-   "texto": "Não exigir contacto visual para o aluno mostrar que está atento",
+   "texto": "Não exigir contacto visual como sinal de que o aluno está atento",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Implementação. Os professores da turma sabem",
    "responsavel": "Docente titular",
    "consultar": "Professores",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "Docentes da turma informados de que o contacto visual não é exigido como sinal de atenção",
+   "eficacia": ""
   },
   {
    "id": "com-adapt-02",
    "item": "*comunicacao",
-   "texto": "Aceitar respostas na forma que o aluno prefere (falar, escrever, apontar, gesticular)",
+   "texto": "Aceitar as respostas do aluno na forma que este preferir (ex.: falar, escrever, apontar, gesticular)",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Resultado. O aluno consegue responder, na forma que escolhe, quando quer ou precisa",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Respostas do aluno, na forma por si escolhida, nas situações em que quer ou precisa de responder"
   },
   {
    "id": "com-adapt-03",
    "item": "*comunicacao",
-   "texto": "Dar tempo para o aluno pensar antes de responder, sem o apressar",
+   "texto": "Dar ao aluno tempo para pensar antes de responder, sem o pressionar",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Resultado. O aluno consegue responder quando lhe é dado tempo",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Respostas do aluno quando lhe é dado tempo para pensar"
   },
   {
    "id": "instrucoes-passo-a-passo",
    "item": "1a",
-   "texto": "Dar as instruções um passo de cada vez e confirmar o primeiro antes de dar o seguinte",
+   "texto": "Apresentar as instruções um passo de cada vez e verificar que o aluno realizou o primeiro passo antes de apresentar o seguinte",
    "finalidade": "Adaptação",
    "ambito": "Turma ou individual",
    "depende": "",
-   "comoSaber": "Resultado. Começa as tarefas com menos repetições individuais",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Início das tarefas com menos repetições individuais das instruções, por comparação com o registo inicial"
   },
   {
    "id": "1a-02",
    "item": "1a",
-   "texto": "Acompanhar as instruções orais com apoio visual (escritas no quadro, imagens, demonstração)",
+   "texto": "Acompanhar as instruções orais de apoio visual (ex.: instruções escritas no quadro, imagens, demonstração)",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Resultado. Segue as instruções com menos ajuda individual",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Cumprimento das instruções com menos ajuda individual"
   },
   {
    "id": "1a-03",
    "item": "1a",
-   "texto": "Antes de dar uma instrução, confirmar que o aluno está disponível para a receber, com uma forma de chamar a atenção combinada com ele",
+   "texto": "Confirmar que o aluno está disponível para receber a instrução antes de a dar, com uma forma de chamar a atenção combinada com ele",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Combinar a forma com o aluno",
-   "comoSaber": "Implementação. A forma está combinada. Resultado. Precisa de menos repetições",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "Forma de chamar a atenção combinada com o aluno",
+   "eficacia": "Necessidade de menos repetições das instruções"
   },
   {
    "id": "1a-04",
    "item": "1a",
-   "texto": "Verificar a compreensão, pedindo ao aluno que explique, indique ou mostre o que vai fazer",
+   "texto": "Verificar a compreensão das instruções, pedindo ao aluno que explique, indique ou mostre o que vai fazer",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Diminuem os erros por instrução mal compreendida",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Diminuição dos erros resultantes de instruções mal compreendidas"
   },
   {
    "id": "frases-curtas",
    "item": "1a",
-   "texto": "Usar frases curtas e palavras simples nas instruções e nas explicações",
+   "texto": "Usar frases curtas e vocabulário simples nas instruções e nas explicações",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Resultado. Segue as instruções sem precisar que lhas repitam",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Cumprimento das instruções sem necessidade de repetição"
   },
   {
    "id": "1a-06",
    "item": "1a",
-   "texto": "Dar as instruções também por escrito, para o aluno as ler quando precisar",
+   "texto": "Fornecer as instruções também por escrito, para o aluno as consultar quando precisar",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Consulta as instruções escritas e pede menos ajuda",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Consulta das instruções escritas pelo aluno e diminuição dos pedidos de ajuda"
   },
   {
    "id": "1a-07",
    "item": "1a",
-   "texto": "Dar ao aluno uma lista dos passos das tarefas longas, que ele vai marcando",
+   "texto": "Disponibilizar ao aluno uma lista dos passos das tarefas mais extensas, para assinalar à medida que os conclui",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Implementação. A lista existe. Resultado. Conclui os passos com menos ajuda",
    "responsavel": "Professores, docente de educação especial",
    "consultar": "",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "Lista dos passos elaborada e disponibilizada ao aluno",
+   "eficacia": "Passos concluídos com menos ajuda"
   },
   {
    "id": "ensinar-lista-passos",
    "item": "1a",
-   "texto": "Ensinar o aluno a usar a lista dos passos, retirando a ajuda aos poucos",
+   "texto": "Ensinar o aluno a usar a lista dos passos, retirando a ajuda de forma gradual",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "O aluno já tem a lista",
-   "comoSaber": "Resultado. Usa a lista com menos ajuda do adulto",
    "responsavel": "Docente de educação especial",
    "consultar": "Aluno",
    "pratica": "Autogestão",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Uso da lista pelo aluno com menos ajuda do adulto"
   },
   {
    "id": "1a-09",
    "item": "1a",
-   "texto": "Dar tempo para o aluno processar a instrução antes de a repetir",
+   "texto": "Dar ao aluno tempo para processar a instrução antes de a repetir",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Precisa de menos repetições",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Necessidade de menos repetições das instruções"
   },
   {
    "id": "1a-10",
    "item": "1a",
-   "texto": "Reduzir o ruído de fundo quando se dão instruções",
+   "texto": "Reduzir o ruído de fundo nos momentos em que se dão instruções",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Resultado. Segue as instruções com menos repetições",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Cumprimento das instruções com menos repetições"
   },
   {
    "id": "1b-01",
    "item": "1b",
-   "texto": "Resumir no fim, no quadro ou por escrito, as ideias principais da explicação",
+   "texto": "Resumir no final, no quadro ou por escrito, as ideias principais da explicação",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Resultado. O aluno consegue dizer ou mostrar as ideias principais",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Identificação das ideias principais pelo aluno, dizendo-as ou mostrando-as"
   },
   {
    "id": "1b-02",
    "item": "1b",
-   "texto": "Acompanhar as explicações com apoio visual (imagens, esquemas, demonstração)",
+   "texto": "Acompanhar as explicações de apoio visual (ex.: imagens, esquemas, demonstração)",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Resultado. Acompanha as explicações com menos explicação individual",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Acompanhamento das explicações pelo aluno com menos explicação individual"
   },
   {
    "id": "1b-03",
    "item": "1b",
-   "texto": "Verificar se o aluno conhece o vocabulário novo antes e durante a explicação",
+   "texto": "Verificar se o aluno conhece o vocabulário novo, antes e durante a explicação",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa ou reconhece o vocabulário novo",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Uso ou reconhecimento do vocabulário novo pelo aluno"
   },
   {
    "id": "1b-04",
    "item": "1b",
-   "texto": "Dar um esquema ou um resumo escrito da explicação",
+   "texto": "Fornecer um esquema ou um resumo escrito da explicação",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa o esquema nas tarefas a seguir",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Uso do esquema pelo aluno nas tarefas seguintes"
   },
   {
    "id": "frases-curtas",
    "item": "1b",
-   "texto": "Usar frases curtas e palavras simples nas instruções e nas explicações",
+   "texto": "Usar frases curtas e vocabulário simples nas instruções e nas explicações",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Resultado. Precisa de menos explicação individual",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Necessidade de menos explicação individual"
   },
   {
    "id": "1b-06",
    "item": "1b",
-   "texto": "Dar tempo para o aluno processar antes de passar à parte seguinte",
+   "texto": "Dar ao aluno tempo para processar a informação antes de passar à parte seguinte da explicação",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Acompanha a explicação até ao fim",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Acompanhamento da explicação até ao fim"
   },
   {
    "id": "2-01",
    "item": "2",
-   "texto": "Explicar o sentido das expressões e das ironias quando aparecem na aula",
+   "texto": "Explicar o significado das expressões não literais e das ironias quando surgem na aula",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Resultado. Compreende as expressões que aparecem na aula, ou sabe a quem perguntar",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Compreensão das expressões que surgem na aula, ou conhecimento pelo aluno de a quem pode perguntar"
   },
   {
    "id": "2-02",
    "item": "2",
-   "texto": "Confirmar com o aluno como interpretou uma frase ambígua",
+   "texto": "Confirmar com o aluno a interpretação que fez de uma frase ambígua",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Diminuem os mal-entendidos",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Diminuição dos mal-entendidos"
   },
   {
    "id": "2-03",
    "item": "2",
-   "texto": "Ensinar as expressões mais comuns, com exemplos e apoio visual (ex.: um dicionário de expressões da turma)",
+   "texto": "Ensinar as expressões não literais mais comuns, com exemplos e apoio visual (ex.: um dicionário de expressões da turma)",
    "finalidade": "Ensino",
    "ambito": "Turma ou individual",
    "depende": "",
-   "comoSaber": "Resultado. Compreende as expressões trabalhadas quando aparecem",
    "responsavel": "Professores, docente de educação especial",
    "consultar": "",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Compreensão das expressões trabalhadas quando surgem"
   },
   {
    "id": "2-04",
    "item": "2",
-   "texto": "Usar linguagem concreta e, quando se usar uma expressão figurada ou uma ironia, explicá-la",
+   "texto": "Usar linguagem concreta e explicar as expressões figuradas ou as ironias sempre que forem usadas",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Resultado. Diminuem os mal-entendidos",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Diminuição dos mal-entendidos"
   },
   {
    "id": "3-01",
    "item": "3",
-   "texto": "Criar momentos previsíveis para conversar, por exemplo sobre um tema de interesse do aluno",
+   "texto": "Criar momentos previsíveis de conversa com o aluno (ex.: sobre um tema do seu interesse)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Inicia a conversa nesses momentos",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Início de conversas pelo aluno nesses momentos"
   },
   {
    "id": "pares-interesses",
    "item": "3",
-   "texto": "Organizar trabalho a pares à volta de interesses em comum",
+   "texto": "Organizar trabalho a pares a partir de interesses comuns",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Inicia interações com o par",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Interações iniciadas pelo aluno com o par"
   },
   {
    "id": "3-03",
    "item": "3",
-   "texto": "Ensinar formas de iniciar uma interação (cumprimentar, fazer uma pergunta, comentar), com um guião escrito ou visual",
+   "texto": "Ensinar formas de iniciar uma interação (ex.: cumprimentar, fazer uma pergunta, comentar), com o apoio de um guião escrito ou visual",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa uma das formas ensinadas numa situação real",
    "responsavel": "Docente de educação especial, terapeuta da fala",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Uso de uma das formas ensinadas numa situação real"
   },
   {
    "id": "3-04",
    "item": "3",
-   "texto": "Criar formas de comunicar com menos pressão (por escrito, por mensagens gravadas)",
+   "texto": "Criar formas de comunicar com menos pressão para o aluno (ex.: por escrito, por mensagens gravadas)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa a forma criada quando quer comunicar",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Uso da forma criada quando o aluno quer comunicar"
   },
   {
    "id": "avaliacao-caa",
    "item": "3",
-   "texto": "Quando os meios de comunicação que o aluno tem não lhe permitem comunicar o que quer ou precisa, pedir à equipa especializada a avaliação das suas necessidades de comunicação aumentativa e alternativa",
+   "texto": "Pedir à equipa especializada a avaliação das necessidades de comunicação aumentativa e alternativa do aluno, quando os meios de comunicação de que dispõe não lhe permitem comunicar o que quer ou precisa",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Implementação. O pedido foi feito",
    "responsavel": "EMAEI",
    "consultar": "Família, terapeuta da fala",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "Pedido de avaliação feito à equipa especializada",
+   "eficacia": ""
   },
   {
    "id": "4a-01",
    "item": "4a",
-   "texto": "Usar um sinal verbal ou visual combinado para apoiar a alternância de vez, quando for preciso",
+   "texto": "Usar um sinal verbal ou visual, combinado com o aluno, para apoiar a alternância de vez, quando necessário",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Combinar o sinal com o aluno",
-   "comoSaber": "Resultado. Alterna a vez com o sinal e precisa de menos lembretes",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Alternância de vez com o apoio do sinal e necessidade de menos lembretes"
   },
   {
    "id": "4a-02",
    "item": "4a",
-   "texto": "Usar um objeto ou um sinal visual que mostre de quem é a vez",
+   "texto": "Usar um objeto ou um sinal visual que indique de quem é a vez",
    "finalidade": "Adaptação",
    "ambito": "Turma ou individual",
    "depende": "",
-   "comoSaber": "Resultado. Alterna a vez com menos orientação do adulto",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Alternância de vez com menos orientação do adulto"
   },
   {
    "id": "4a-03",
    "item": "4a",
-   "texto": "Praticar a alternância em jogos e atividades com regras de vez (ex.: jogos de tabuleiro, conversas com guião)",
+   "texto": "Praticar a alternância de vez em jogos e atividades com regras de alternância (ex.: jogos de tabuleiro, conversas com guião)",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Alterna a vez no jogo e depois noutras conversas",
    "responsavel": "Docente de educação especial, terapeuta da fala",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Alternância de vez no jogo e, posteriormente, noutras conversas"
   },
   {
    "id": "apoio-visual-conversa",
@@ -4383,40 +4414,43 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Participa na conversa com o apoio",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Participação na conversa com o apoio visual"
   },
   {
    "id": "4b-01",
    "item": "4b",
-   "texto": "Fazer também perguntas fechadas ou de escolha, além das abertas",
+   "texto": "Fazer também perguntas fechadas ou de escolha, além das perguntas abertas",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Responde de forma relacionada com o que lhe perguntam",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Respostas relacionadas com o que é perguntado"
   },
   {
    "id": "4b-02",
    "item": "4b",
-   "texto": "Reformular o que foi dito por outras palavras, quando o aluno não responde ou responde a outra coisa",
+   "texto": "Reformular por outras palavras o que foi dito, quando o aluno não responde ou dá uma resposta não relacionada",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Responde depois da reformulação",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Respostas do aluno depois da reformulação"
   },
   {
    "id": "apoio-visual-conversa",
@@ -4425,26 +4459,28 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Responde com o apoio",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Respostas do aluno na conversa com o apoio visual"
   },
   {
    "id": "4c-01",
    "item": "4c",
-   "texto": "Retomar o tema com uma pergunta ou uma pista ligada ao que o outro disse",
+   "texto": "Retomar o tema com uma pergunta ou uma pista relacionada com o que o interlocutor disse",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Volta ao tema depois da pista",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Regresso ao tema depois da pista"
   },
   {
    "id": "apoio-visual-conversa",
@@ -4453,180 +4489,193 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Contribui para o tema com o apoio",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Contribuições para o tema da conversa com o apoio visual"
   },
   {
    "id": "4c-03",
    "item": "4c",
-   "texto": "Praticar conversas sobre um tema, começando por temas de interesse do aluno",
+   "texto": "Praticar conversas sobre um tema, começando por temas do interesse do aluno",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Contribui para o tema e depois para outros temas",
    "responsavel": "Docente de educação especial, terapeuta da fala",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Contribuições para o tema da conversa, primeiro nos temas de interesse do aluno e depois noutros temas"
   },
   {
    "id": "verificacoes-discretas",
    "item": "5",
-   "texto": "Fazer verificações regulares e discretas de como está a correr a tarefa, sem expor o aluno",
+   "texto": "Acompanhar regularmente e de forma discreta a realização da tarefa, sem expor o aluno",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. As dificuldades são vistas mais cedo",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Identificação mais precoce das dificuldades"
   },
   {
    "id": "5-02",
    "item": "5",
-   "texto": "Mostrar a toda a turma que pedir ajuda é normal e bem-vindo",
+   "texto": "Deixar claro a toda a turma que pedir ajuda é normal e bem-vindo",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Resultado. O aluno pede ajuda quando precisa, sem se sentir exposto",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Pedidos de ajuda feitos pelo aluno quando precisa e apreciação do aluno sobre se se sentiu exposto"
   },
   {
    "id": "5-03",
    "item": "5",
-   "texto": "Combinar com o aluno uma forma discreta de pedir ajuda (cartão, sinal de mão, quadro com «preciso de ajuda», «não percebi», «pausa»)",
+   "texto": "Combinar com o aluno uma forma discreta de pedir ajuda (ex.: cartão, sinal de mão, quadro com «preciso de ajuda», «não percebi», «pausa»)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Implementação. A forma está combinada. Resultado. O aluno usa-a quando precisa",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "Forma de pedir ajuda combinada com o aluno",
+   "eficacia": "Uso dessa forma pelo aluno quando precisa"
   },
   {
    "id": "5-04",
    "item": "5",
-   "texto": "Ensinar como pedir ajuda e praticar em situações fáceis",
+   "texto": "Ensinar o aluno a pedir ajuda, com prática em situações fáceis",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Pede ajuda numa situação real",
    "responsavel": "Docente de educação especial",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Pedido de ajuda numa situação real"
   },
   {
    "id": "5-05",
    "item": "5",
-   "texto": "Permitir que o aluno diga as dificuldades por escrito",
+   "texto": "Permitir que o aluno comunique as dificuldades por escrito",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Comunica dificuldades por escrito",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Comunicação das dificuldades por escrito"
   },
   {
    "id": "pessoa-referencia",
    "item": "5",
-   "texto": "Definir com o aluno uma pessoa de referência a quem pode recorrer",
+   "texto": "Definir, com a participação do aluno, uma pessoa de referência a quem possa recorrer",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Implementação. O aluno sabe quem é. Resultado. Recorre a ela quando precisa",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "Pessoa de referência definida e conhecida pelo aluno",
+   "eficacia": "Recurso do aluno à pessoa de referência quando precisa"
   },
   {
    "id": "reconhecer-dificuldade",
    "item": "5",
-   "texto": "Reconhecer a dificuldade quando o aluno a mostra («Esta tarefa é difícil. Vamos ver juntos»)",
+   "texto": "Reconhecer a dificuldade quando o aluno a manifesta (ex.: «Esta tarefa é difícil. Vamos ver juntos»)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno aceita a ajuda e continua",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Aceitação da ajuda pelo aluno e continuação da tarefa"
   },
   {
    "id": "6a-01",
    "item": "6a",
-   "texto": "Perguntar de forma direta e fechada em momentos previsíveis («Precisas de ir à casa de banho?», «Queres água?»)",
+   "texto": "Perguntar ao aluno de forma direta e fechada, em momentos previsíveis, sobre as suas necessidades (ex.: «Precisas de ir à casa de banho?», «Queres água?»)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno responde e as necessidades são satisfeitas a tempo",
    "responsavel": "Professores, assistentes operacionais",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Respostas do aluno e satisfação atempada das suas necessidades"
   },
   {
    "id": "6a-02",
    "item": "6a",
-   "texto": "Combinar com o aluno uma forma simples de mostrar as necessidades (cartão, gesto, palavra-chave)",
+   "texto": "Combinar com o aluno uma forma simples de comunicar as suas necessidades (ex.: cartão, gesto, palavra-chave)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Implementação. A forma está combinada. Resultado. O aluno usa-a sem que lhe perguntem",
    "responsavel": "Docente titular",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "Forma de comunicar as necessidades combinada com o aluno",
+   "eficacia": "Uso dessa forma pelo aluno por iniciativa própria, sem que lhe perguntem"
   },
   {
    "id": "6a-03",
    "item": "6a",
-   "texto": "Ter à mão apoios visuais para as necessidades mais comuns («preciso de ajuda», «quero parar», «casa de banho»)",
+   "texto": "Ter disponíveis apoios visuais para as necessidades mais comuns (ex.: «preciso de ajuda», «quero parar», «casa de banho»)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno usa-os nas situações reais",
    "responsavel": "Docente de educação especial",
    "consultar": "Aluno",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Uso dos apoios visuais pelo aluno em situações reais"
   },
   {
    "id": "6a-04",
    "item": "6a",
-   "texto": "Ensinar a pedir pausa, a pedir ajuda e a recusar, com apoio visual",
+   "texto": "Ensinar o aluno a pedir uma pausa, a pedir ajuda e a recusar, com apoio visual",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Pede pausa, ajuda ou recusa numa situação real",
    "responsavel": "Docente de educação especial, terapeuta da fala",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "",
+   "eficacia": "Pedidos de pausa ou de ajuda, ou recusas, feitos pelo aluno numa situação real"
   },
   {
    "id": "6a-05",
@@ -4635,12 +4684,13 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "",
-   "comoSaber": "Implementação. Esses adultos conhecem a forma de comunicação",
    "responsavel": "Docente titular",
    "consultar": "Assistentes operacionais",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "Forma de comunicação do aluno conhecida pelos adultos do recreio, da cantina e dos transportes",
+   "eficacia": ""
   },
   {
    "id": "6a-06",
@@ -4649,138 +4699,148 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo da família",
-   "comoSaber": "Implementação. O sistema está disponível nos espaços da escola",
    "responsavel": "Docente de educação especial",
    "consultar": "Família, terapeuta da fala",
    "pratica": "Comunicação aumentativa e alternativa",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "Sistema de comunicação disponível nos espaços da escola",
+   "eficacia": ""
   },
   {
    "id": "avaliacao-caa",
    "item": "6a",
-   "texto": "Quando os meios de comunicação que o aluno tem não lhe permitem comunicar o que quer ou precisa, pedir à equipa especializada a avaliação das suas necessidades de comunicação aumentativa e alternativa",
+   "texto": "Pedir à equipa especializada a avaliação das necessidades de comunicação aumentativa e alternativa do aluno, quando os meios de comunicação de que dispõe não lhe permitem comunicar o que quer ou precisa",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Implementação. O pedido foi feito",
    "responsavel": "EMAEI",
    "consultar": "Família, terapeuta da fala",
    "pratica": "",
    "bloco": "",
-   "area": "comunicacao"
+   "area": "comunicacao",
+   "implementacao": "Pedido de avaliação feito à equipa especializada",
+   "eficacia": ""
   },
   {
    "id": "7-01",
    "item": "7",
-   "texto": "Reconhecer as tentativas do aluno de se juntar aos colegas, mesmo quando não resultam",
+   "texto": "Reconhecer as tentativas do aluno de se juntar aos colegas, incluindo as que não resultam",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Junta-se às atividades que quer, com menos dificuldade e de uma forma que considera confortável (o que diz e observação)",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Participação do aluno nas atividades em que quer entrar, com menos dificuldade e de uma forma que considera confortável, segundo a apreciação do aluno e a observação dos profissionais"
   },
   {
    "id": "7-02",
    "item": "7",
-   "texto": "Perceber com o aluno onde está a dificuldade (saber como entrar, encontrar colegas disponíveis, aceder à atividade)",
+   "texto": "Identificar, com a participação do aluno, onde se situa a dificuldade (saber como entrar, encontrar colegas disponíveis ou aceder à atividade)",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Na revisão, o seguimento já tem resposta",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "Seguimento do item respondido na revisão",
+   "eficacia": ""
   },
   {
    "id": "7-03",
    "item": "7",
-   "texto": "Criar oportunidades organizadas de interação com colegas disponíveis",
+   "texto": "Criar oportunidades organizadas de interação do aluno com colegas disponíveis",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Junta-se aos colegas nas oportunidades criadas",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Participação do aluno com os colegas nas oportunidades criadas e apreciação do aluno sobre essas oportunidades"
   },
   {
    "id": "7-04",
    "item": "7",
-   "texto": "Dividir a entrada numa atividade em passos simples (ex.: aproximar-se, perguntar se pode jogar, esperar a resposta)",
+   "texto": "Decompor a entrada numa atividade em passos simples (ex.: aproximar-se, perguntar se pode jogar, esperar a resposta)",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Faz os passos com menos ajuda do adulto",
    "responsavel": "Docente de educação especial",
    "consultar": "Aluno",
    "pratica": "Análise de tarefas",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Realização dos passos pelo aluno com menos ajuda do adulto, por comparação com o registo inicial"
   },
   {
    "id": "7-05",
    "item": "7",
-   "texto": "Ensinar como se juntar a uma atividade, mostrando exatamente como se faz",
+   "texto": "Ensinar o aluno a juntar-se a uma atividade, com demonstração exata de como se faz",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa o que aprendeu numa situação real",
    "responsavel": "Docente de educação especial, psicólogo",
    "consultar": "Aluno",
    "pratica": "Treino de competências sociais",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Aplicação do que aprendeu numa situação real"
   },
   {
    "id": "7-06",
    "item": "7",
-   "texto": "Rever com o professor da atividade o espaço, as regras ou os materiais, para que o aluno possa entrar",
+   "texto": "Rever, com o docente responsável pela atividade, o espaço, as regras ou os materiais, para permitir a entrada do aluno",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "",
-   "comoSaber": "Implementação. A atividade foi ajustada. Resultado. O aluno entra na atividade",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "Atividade ajustada",
+   "eficacia": "Entrada do aluno na atividade ajustada"
   },
   {
    "id": "7-07",
    "item": "7",
-   "texto": "Organizar um sistema de colegas preparados para facilitar a entrada nas atividades",
+   "texto": "Organizar um sistema de colegas preparados para facilitar a entrada do aluno nas atividades",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "Acordo do aluno, preparação dos colegas",
-   "comoSaber": "Implementação. O sistema existe. Resultado. O aluno junta-se às atividades com os colegas e diz como se sente",
    "responsavel": "Docente titular",
    "consultar": "Aluno, família",
    "pratica": "Intervenção mediada por pares",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "Sistema de colegas preparados organizado",
+   "eficacia": "Participação do aluno nas atividades com os colegas e apreciação do aluno sobre como se sente"
   },
   {
    "id": "7-08",
    "item": "7",
-   "texto": "Usar vídeos curtos de situações parecidas para mostrar como se pode entrar numa atividade",
+   "texto": "Usar vídeos curtos de situações semelhantes para mostrar formas de entrar numa atividade",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "Recursos para gravar ou escolher os vídeos",
-   "comoSaber": "Resultado. Usa o que viu numa situação real",
    "responsavel": "Docente de educação especial",
    "consultar": "Aluno, família",
    "pratica": "Modelação por vídeo",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Aplicação do que observou nos vídeos numa situação real"
   },
   {
    "id": "8-01",
@@ -4789,110 +4849,118 @@ const CONTEUDO = {
    "finalidade": "Ensino",
    "ambito": "Turma ou individual",
    "depende": "",
-   "comoSaber": "Resultado. Segue as regras com menos lembretes",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Cumprimento das regras com menos lembretes, por comparação com o registo inicial"
   },
   {
    "id": "8-02",
    "item": "8",
-   "texto": "Ter disponíveis formas acessíveis de o aluno pedir esclarecimentos sobre as regras, pela fala ou por outros meios",
+   "texto": "Disponibilizar formas acessíveis de o aluno pedir esclarecimentos sobre as regras, oralmente ou por outros meios",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Pede esclarecimentos quando não percebe uma regra",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Pedidos de esclarecimento do aluno quando não compreende uma regra"
   },
   {
    "id": "guioes-visuais",
    "item": "8",
-   "texto": "Usar guiões visuais com a sequência da atividade, da interação ou da situação",
+   "texto": "Usar guiões visuais que apresentem a sequência da atividade, da interação ou da situação",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Segue a sequência com menos orientação",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Cumprimento da sequência com menos orientação do adulto"
   },
   {
    "id": "8-04",
    "item": "8",
-   "texto": "Praticar em pequeno grupo, como num ensaio, situações habituais (juntar-se a um jogo, esperar a vez, perder)",
+   "texto": "Praticar em pequeno grupo, em forma de ensaio, situações habituais (ex.: juntar-se a um jogo, esperar a vez, perder)",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa o que praticou numa situação real",
    "responsavel": "Docente de educação especial, psicólogo",
    "consultar": "Aluno",
    "pratica": "Treino de competências sociais",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Aplicação do que praticou numa situação real"
   },
   {
    "id": "historia-curta",
    "item": "8",
-   "texto": "Preparar com uma história curta, escrita para o aluno, uma situação concreta que lhe causa dificuldade",
+   "texto": "Preparar o aluno, através de uma história curta escrita para ele, para uma situação concreta que lhe causa dificuldade",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Participa nessa situação com menos ajuda",
    "responsavel": "Docente de educação especial",
    "consultar": "Aluno",
    "pratica": "Narrativas sociais",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Participação do aluno nessa situação com menos ajuda"
   },
   {
    "id": "8-06",
    "item": "8",
-   "texto": "Antecipar as atividades novas (o que vai acontecer, onde, com quem) com apoio visual",
+   "texto": "Antecipar, com apoio visual, as atividades novas (o que vai acontecer, onde e com quem)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Participa nas atividades novas com menos ajuda",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Participação do aluno nas atividades novas com menos ajuda"
   },
   {
    "id": "9-01",
    "item": "9",
-   "texto": "Procurar outra forma de perguntar ao aluno se gostaria de ter mais momentos com colegas, ou outros, e com quem (com imagens, por escrito, numa escala)",
+   "texto": "Recolher por outro meio a preferência do aluno sobre ter mais momentos de convívio com colegas, ou momentos de outro tipo, e com quem (ex.: imagens, escrita, escala)",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Fica registada a preferência do aluno",
    "responsavel": "Docente titular",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "Preferência do aluno registada",
+   "eficacia": ""
   },
   {
    "id": "9-02",
    "item": "9",
-   "texto": "Criar na escola oportunidades organizadas e acessíveis de convívio à volta de interesses (ex.: clubes, jogos no intervalo)",
+   "texto": "Criar na escola oportunidades de convívio organizadas e acessíveis, a partir de interesses (ex.: clubes, jogos no intervalo)",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "Recursos da escola",
-   "comoSaber": "Implementação. Existem oportunidades acessíveis",
    "responsavel": "Direção",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "Oportunidades de convívio acessíveis disponíveis na escola",
+   "eficacia": ""
   },
   {
    "id": "9-03",
@@ -4901,26 +4969,28 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno participa como desejava e diz como correu",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Participação do aluno da forma que desejava e apreciação do aluno sobre como correu"
   },
   {
    "id": "pares-interesses",
    "item": "9",
-   "texto": "Organizar trabalho a pares à volta de interesses em comum",
+   "texto": "Organizar trabalho a pares a partir de interesses comuns",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno diz como correu, e observa-se se a interação é recíproca",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Apreciação do aluno sobre como correu e observação da reciprocidade da interação"
   },
   {
    "id": "interesses-atividades-colegas",
@@ -4929,26 +4999,28 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Participa nas atividades ligadas aos interesses",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Participação do aluno nas atividades ligadas aos seus interesses e apreciação do aluno sobre essas atividades"
   },
   {
    "id": "9-06",
    "item": "9",
-   "texto": "Criar ocasiões para o aluno mostrar aos colegas aquilo em que é bom",
+   "texto": "Criar ocasiões para o aluno mostrar aos colegas os seus pontos fortes",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo do aluno",
-   "comoSaber": "Resultado. O aluno participou como desejava, a experiência foi positiva para ele e houve ocasiões de interação recíproca",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Participação do aluno da forma que desejava, apreciação positiva do aluno sobre a experiência e ocorrência de interações recíprocas"
   },
   {
    "id": "9-07",
@@ -4957,26 +5029,28 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Turma ou individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno participa nas atividades que quer e diz, pelos meios que tem, como correram",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Participação do aluno nas atividades que escolhe e apreciação do aluno, pelos meios de que dispõe, sobre como correram"
   },
   {
    "id": "9-08",
    "item": "9",
-   "texto": "Quando o aluno o desejar, registar com ele experiências partilhadas com colegas, em fotografias, texto, desenhos ou outros formatos adequados à sua idade e preferências",
+   "texto": "Registar com o aluno, se este o desejar, experiências partilhadas com colegas, em fotografias, texto, desenhos ou outros formatos adequados à sua idade e preferências",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Formato aceite pelo aluno, acordo da família para fotografias",
-   "comoSaber": "Resultado. O aluno usa o registo como pretende e diz se lhe é útil ou agradável",
    "responsavel": "Docente titular",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Uso do registo pelo aluno da forma que pretende e apreciação do aluno sobre a utilidade ou o agrado do registo"
   },
   {
    "id": "9-09",
@@ -4985,460 +5059,493 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno diz como se sente com os colegas",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Apreciação do aluno sobre como se sente com os colegas"
   },
   {
    "id": "turma-diferencas",
    "item": "9",
-   "texto": "Trabalhar com a turma o respeito pelas diferenças e as formas de incluir colegas, sem expor o aluno",
+   "texto": "Trabalhar com a turma o respeito pelas diferenças e as formas de incluir os colegas, sem expor o aluno",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "Acordo do aluno e da família, quando ligada a ele",
-   "comoSaber": "Implementação. A atividade foi feita",
    "responsavel": "Docente titular",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "Atividade realizada com a turma",
+   "eficacia": ""
   },
   {
    "id": "9-11",
    "item": "9",
-   "texto": "Ensinar, de forma explícita, o que pode ser uma amizade, como começa e como se mantém",
+   "texto": "Ensinar explicitamente o que pode ser uma amizade, como começa e como se mantém",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno fala ou mostra o que aprendeu numa situação real",
    "responsavel": "Docente de educação especial, psicólogo",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Relato ou demonstração, pelo aluno, do que aprendeu, numa situação real"
   },
   {
    "id": "9-12",
    "item": "9",
-   "texto": "Quando o aluno quer desenvolver relações com colegas e precisa de apoio estruturado para o conseguir, considerar a organização de um grupo de apoio entre pares, com participação voluntária, preparação e acompanhamento de um adulto responsável («círculo de amigos»)",
+   "texto": "Considerar, quando o aluno quer desenvolver relações com colegas e precisa de apoio estruturado para o conseguir, a organização de um grupo de apoio entre pares, com participação voluntária, preparação e acompanhamento por um adulto responsável («círculo de amigos»)",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "Acordo informado do aluno, participação voluntária dos colegas, recursos da escola, acompanhamento por profissionais preparados. Não pressupõe divulgar informação pessoal do aluno à turma",
-   "comoSaber": "Resultado. O aluno diz que as relações ou as oportunidades melhoraram, e há exemplos observáveis de interações recíprocas que correspondem aos seus objetivos",
    "responsavel": "Docente de educação especial, psicólogo",
    "consultar": "Aluno, família",
    "pratica": "Intervenção mediada por pares",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Indicação do aluno de que as relações ou as oportunidades de interação melhoraram e exemplos observáveis de interações recíprocas que correspondam aos seus objetivos"
   },
   {
    "id": "10-01",
    "item": "10",
-   "texto": "Explicar de forma explícita, a toda a turma, o que se espera em cada situação indicada (trabalho de grupo, recreio, cantina)",
+   "texto": "Explicitar a toda a turma o que se espera em cada uma das situações identificadas (ex.: trabalho de grupo, recreio, cantina)",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Resultado. O aluno participa nessas situações com menos ajuda",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Participação do aluno nessas situações com menos ajuda"
   },
   {
    "id": "10-02",
    "item": "10",
-   "texto": "Dar ao aluno um papel claro nos trabalhos de grupo (ex.: tomar notas, controlar o tempo)",
+   "texto": "Atribuir ao aluno um papel definido nos trabalhos de grupo (ex.: tomar notas, controlar o tempo)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Participa no trabalho de grupo no papel combinado",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Participação do aluno no trabalho de grupo, no papel acordado"
   },
   {
    "id": "guioes-visuais",
    "item": "10",
-   "texto": "Usar guiões visuais com a sequência da atividade, da interação ou da situação",
+   "texto": "Usar guiões visuais que apresentem a sequência da atividade, da interação ou da situação",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Participa com o guião",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Participação do aluno na situação com o apoio do guião"
   },
   {
    "id": "historia-curta",
    "item": "10",
-   "texto": "Preparar com uma história curta, escrita para o aluno, uma situação concreta que lhe causa dificuldade",
+   "texto": "Preparar o aluno, através de uma história curta escrita para ele, para uma situação concreta que lhe causa dificuldade",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Participa nessa situação com menos ajuda",
    "responsavel": "Docente de educação especial",
    "consultar": "Aluno",
    "pratica": "Narrativas sociais",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Participação do aluno nessa situação com menos ajuda"
   },
   {
    "id": "10-05",
    "item": "10",
-   "texto": "Rever depois com o aluno, com desenhos ou banda desenhada, as situações que o confundiram",
+   "texto": "Analisar posteriormente com o aluno, com desenhos ou banda desenhada, as situações que o confundiram",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno explica ou mostra o que aconteceu na situação",
    "responsavel": "Docente de educação especial, psicólogo",
    "consultar": "Aluno",
    "pratica": "Narrativas sociais",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "",
+   "eficacia": "Explicação ou representação, pelo aluno, do que aconteceu na situação"
   },
   {
    "id": "10-06",
    "item": "10",
-   "texto": "Observar o aluno num trabalho de grupo ou no recreio, para perceber se as regras por dizer lhe dificultam a participação",
+   "texto": "Observar o aluno num trabalho de grupo ou no recreio, para perceber se as regras implícitas lhe dificultam a participação",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Na revisão, o item já tem resposta",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "interacao"
+   "area": "interacao",
+   "implementacao": "Item respondido na revisão",
+   "eficacia": ""
   },
   {
    "id": "11-01",
    "item": "11",
-   "texto": "Combinar com o aluno um sinal discreto para dizer que precisa de sair, e um sítio calmo para onde pode ir sem pedir autorização em voz alta",
+   "texto": "Combinar com o aluno um sinal discreto para indicar que precisa de sair e um espaço calmo para onde pode ir sem pedir autorização em voz alta",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Haver um sítio calmo disponível",
-   "comoSaber": "Implementação. O sinal e o sítio estão combinados. Resultado. O aluno usa-os quando precisa e diz como se sente",
    "responsavel": "Docente titular",
    "consultar": "Aluno, assistentes operacionais",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "Sinal e espaço calmo combinados com o aluno",
+   "eficacia": "Uso do sinal e do espaço pelo aluno quando precisa e apreciação do aluno sobre como se sente"
   },
   {
    "id": "cantina-ambiente",
    "item": "11",
-   "texto": "Identificar com o aluno uma forma de fazer a refeição num ambiente mais calmo (um lugar fixo e mais calmo, ou outro horário)",
+   "texto": "Definir, com a participação do aluno, condições para a realização das refeições num ambiente com menos ruído e menos pessoas (ex.: um lugar fixo e mais calmo, ou outro horário)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Haver na cantina um lugar ou um horário mais calmo",
-   "comoSaber": "Resultado. O aluno diz que se sente melhor e faz a refeição nas condições combinadas",
    "responsavel": "Docente titular",
    "consultar": "Aluno, serviço de refeições, assistentes operacionais",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Refeições realizadas nas condições acordadas e apreciação do aluno sobre o seu bem-estar durante a refeição"
   },
   {
    "id": "11-03",
    "item": "11",
-   "texto": "Preparar com o aluno, antes das festas, das visitas e dos eventos, o que vai acontecer, onde pode estar e como pode sair",
+   "texto": "Preparar com o aluno a participação em festas, visitas e eventos, antecipando o que vai acontecer, onde pode permanecer e como pode sair",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Participa na parte do evento que quer e diz como correu",
    "responsavel": "Docente titular",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Participação do aluno na parte do evento que escolheu e apreciação do aluno sobre o modo como decorreu"
   },
   {
    "id": "11-04",
    "item": "11",
-   "texto": "Deixar o aluno escolher onde fica nos grupos grandes (por exemplo, na periferia)",
+   "texto": "Permitir que o aluno escolha a sua posição nas atividades em grupo grande (ex.: na periferia)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Participa a partir do lugar que escolheu",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Participação do aluno a partir do lugar que escolheu"
   },
   {
    "id": "11-05",
    "item": "11",
-   "texto": "Combinar que o aluno sai um pouco antes ou um pouco depois do grupo nas mudanças de sala",
+   "texto": "Combinar a saída do aluno um pouco antes ou um pouco depois do grupo nas mudanças de sala",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Horário e organização da escola",
-   "comoSaber": "Resultado. Faz as mudanças de sala e diz como se sente",
    "responsavel": "Docente titular",
    "consultar": "Aluno, professores",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Realização das mudanças de sala e apreciação do aluno sobre como se sente"
   },
   {
    "id": "11-06",
    "item": "11",
-   "texto": "Formar grupos mais pequenos ou dar mais espaço entre os alunos, quando possível",
+   "texto": "Organizar grupos mais pequenos ou aumentar o espaço entre os alunos, sempre que possível",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "Organização da atividade",
-   "comoSaber": "Resultado. Participa mais tempo nas atividades em grupo",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Tempo de participação do aluno nas atividades em grupo, por comparação com o registo inicial"
   },
   {
    "id": "11-07",
    "item": "11",
-   "texto": "Ensinar, num momento calmo, formas de se acalmar em lugares com muita gente, escolhidas pelo aluno",
+   "texto": "Ensinar, num momento calmo, estratégias para se acalmar em locais com muitas pessoas, escolhidas pelo aluno",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa uma das formas escolhidas numa situação real",
    "responsavel": "Docente de educação especial, psicólogo",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Uso de uma das estratégias escolhidas numa situação real"
   },
   {
    "id": "cantina-ambiente",
    "item": "13",
-   "texto": "Identificar com o aluno uma forma de fazer a refeição num ambiente mais calmo (um lugar fixo e mais calmo, ou outro horário)",
+   "texto": "Definir, com a participação do aluno, condições para a realização das refeições num ambiente com menos ruído e menos pessoas (ex.: um lugar fixo e mais calmo, ou outro horário)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Haver na cantina um lugar ou um horário com menos ruído",
-   "comoSaber": "Resultado. O aluno diz que se sente melhor e faz a refeição nas condições combinadas",
    "responsavel": "Docente titular",
    "consultar": "Aluno, serviço de refeições",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Refeições realizadas nas condições acordadas e apreciação do aluno sobre o seu bem-estar durante a refeição"
   },
   {
    "id": "13-02",
    "item": "13",
-   "texto": "Antecipar o toque da campainha e combinar com o aluno uma adaptação (ex.: ser avisado, sair um pouco antes)",
+   "texto": "Antecipar o toque da campainha e combinar com o aluno uma adaptação (ex.: aviso prévio, saída um pouco antes)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "A adaptação concreta depende do horário e da escola",
-   "comoSaber": "Resultado. O aluno diz que se sente melhor e faz as mudanças de sala previstas",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Realização das mudanças de sala previstas e apreciação do aluno sobre o desconforto sentido"
   },
   {
    "id": "13-03",
    "item": "13",
-   "texto": "Reduzir o ruído de fundo na sala sempre que possível (fechar a porta, baixar a voz, reduzir o eco)",
+   "texto": "Reduzir o ruído de fundo na sala sempre que possível (ex.: fechar a porta, baixar o tom de voz, reduzir o eco)",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Resultado. Mantém-se na tarefa nas aulas em que isto se faz (observação)",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Permanência do aluno na tarefa nas aulas em que o ruído de fundo é reduzido, registada por observação"
   },
   {
    "id": "13-04",
    "item": "13",
-   "texto": "Escolher com o aluno um lugar longe das fontes de ruído (porta, janela para a rua)",
+   "texto": "Escolher, com a participação do aluno, um lugar afastado das fontes de ruído (ex.: porta, janela para a rua)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Mantém-se na tarefa sem pedir para mudar de lugar",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Permanência do aluno na tarefa sem pedidos de mudança de lugar"
   },
   {
    "id": "13-05",
    "item": "13",
-   "texto": "Avisar antes das atividades que vão ter mais ruído",
+   "texto": "Informar antecipadamente o aluno sobre atividades que envolvam níveis mais elevados de ruído",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Resultado. Entra nas atividades avisadas e diz como se sentiu",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Participação nas atividades previamente sinalizadas e apreciação do aluno sobre o desconforto sentido e a utilidade da antecipação"
   },
   {
    "id": "13-06",
    "item": "13",
-   "texto": "Usar sinais visuais em vez de sinais sonoros, quando possível",
+   "texto": "Usar sinais visuais em vez de sinais sonoros, sempre que possível",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Implementação. Os sinais visuais estão em uso na turma",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "Sinais visuais em uso na turma",
+   "eficacia": ""
   },
   {
    "id": "13-07",
    "item": "13",
-   "texto": "Avaliar com o aluno a utilidade de proteção auditiva em situações concretas",
+   "texto": "Avaliar, com o aluno, a utilidade da proteção auditiva em situações concretas",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Quando for indicado, a orientação de um terapeuta ocupacional",
-   "comoSaber": "Resultado. O aluno diz se a proteção ajuda, e observa-se a participação nas atividades em que a usa",
    "responsavel": "Professores, docente de educação especial",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Apreciação do aluno sobre a utilidade da proteção auditiva e participação nas atividades em que a usa"
   },
   {
    "id": "13-08",
    "item": "13",
-   "texto": "Ter um espaço com menos ruído onde o aluno pode trabalhar ou recuperar",
+   "texto": "Disponibilizar um espaço com menos ruído onde o aluno possa trabalhar ou recuperar",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "Haver um espaço disponível",
-   "comoSaber": "Implementação. O espaço existe e o aluno sabe quando o pode usar. Resultado. Volta à atividade depois de o usar",
    "responsavel": "Direção, docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "Espaço disponível e conhecido pelo aluno, que sabe quando o pode usar",
+   "eficacia": "Regresso do aluno à atividade após o uso do espaço"
   },
   {
    "id": "13-09",
    "item": "13",
-   "texto": "Prever pausas num sítio mais calmo, nos dias ou nas atividades com mais ruído",
+   "texto": "Prever pausas num espaço mais calmo nos dias ou nas atividades com mais ruído",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Volta à atividade depois da pausa",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Regresso do aluno à atividade após a pausa"
   },
   {
    "id": "13-10",
    "item": "13",
-   "texto": "Ensinar, num momento calmo, formas de se acalmar quando há muito ruído, escolhidas pelo aluno (ex.: respirar, um objeto calmante)",
+   "texto": "Ensinar, num momento calmo, estratégias para se acalmar em situações de muito ruído, escolhidas pelo aluno (ex.: respirar, um objeto calmante)",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa uma das formas escolhidas numa situação real",
    "responsavel": "Docente de educação especial, psicólogo",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Uso de uma das estratégias escolhidas numa situação real"
   },
   {
    "id": "14-01",
    "item": "14",
-   "texto": "Escolher com o aluno um lugar longe de janelas com sol direto e de luzes que piscam",
+   "texto": "Escolher, com a participação do aluno, um lugar afastado de janelas com sol direto e de luzes intermitentes",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Mantém-se na tarefa sem pedir para mudar de lugar",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Permanência do aluno na tarefa sem pedidos de mudança de lugar"
   },
   {
    "id": "14-02",
    "item": "14",
-   "texto": "Atenuar as luzes quando possível e, se as lâmpadas piscam, pedir a sua substituição",
+   "texto": "Atenuar a iluminação sempre que possível e, se as lâmpadas piscarem, pedir a sua substituição",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "Para a substituição, decisão da direção",
-   "comoSaber": "Implementação. As luzes foram ajustadas ou o pedido foi feito",
    "responsavel": "Professores, direção",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "Iluminação ajustada ou pedido de substituição apresentado",
+   "eficacia": ""
   },
   {
    "id": "14-03",
    "item": "14",
-   "texto": "Dar ao aluno uma versão em papel do que está projetado, sem brilho, e evitar animações rápidas ou luzes intermitentes nas apresentações",
+   "texto": "Disponibilizar ao aluno uma versão em papel, sem brilho, dos conteúdos projetados e evitar animações rápidas ou luzes intermitentes nas apresentações",
    "finalidade": "Adaptação",
    "ambito": "Turma ou individual",
    "depende": "",
-   "comoSaber": "Resultado. Acompanha a aula sem desviar os olhos da projeção",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Acompanhamento da aula pelo aluno sem necessidade de desviar o olhar da projeção"
   },
   {
    "id": "14-04",
    "item": "14",
-   "texto": "Reduzir os estímulos visuais perto do lugar de trabalho do aluno (quadros limpos, poucas decorações brilhantes)",
+   "texto": "Reduzir os estímulos visuais perto do lugar de trabalho do aluno (ex.: quadros limpos, poucas decorações brilhantes)",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Implementação. O espaço foi ajustado",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "Espaço próximo do lugar de trabalho do aluno ajustado",
+   "eficacia": ""
   },
   {
    "id": "14-05",
    "item": "14",
-   "texto": "Permitir boné ou viseira, se o aluno quiser",
+   "texto": "Permitir o uso de boné ou viseira, se o aluno quiser",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Regras da escola",
-   "comoSaber": "Resultado. O aluno diz se ajuda",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Apreciação do aluno sobre a utilidade do boné ou da viseira"
   },
   {
    "id": "14-06",
    "item": "14",
-   "texto": "Pôr filtros ou películas nas janelas",
+   "texto": "Colocar filtros ou películas nas janelas",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "Decisão e recursos da direção",
-   "comoSaber": "Implementação. Os filtros foram postos",
    "responsavel": "Direção",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "Filtros ou películas colocados",
+   "eficacia": ""
   },
   {
    "id": "14-07",
@@ -5447,82 +5554,88 @@ const CONTEUDO = {
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "Acordo da família",
-   "comoSaber": "Implementação. O pedido foi feito",
    "responsavel": "Docente de educação especial, EMAEI",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "Pedido de avaliação apresentado",
+   "eficacia": ""
   },
   {
    "id": "15-01",
    "item": "15",
-   "texto": "Avisar antes de qualquer contacto necessário e pedir o acordo do aluno (ex.: «Posso ajudar-te a fechar o casaco?»)",
+   "texto": "Informar o aluno antes de qualquer contacto necessário e pedir o seu acordo (ex.: «Posso ajudar-te a fechar o casaco?»)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno aceita ou recusa a ajuda sem desconforto",
    "responsavel": "Professores, assistentes operacionais",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Aceitação ou recusa da ajuda pelo aluno, sem sinais de desconforto"
   },
   {
    "id": "15-02",
    "item": "15",
-   "texto": "Dar ao aluno um lugar na fila com menos contacto (ex.: no princípio ou no fim, marcas no chão)",
+   "texto": "Atribuir ao aluno um lugar na fila com menos contacto (ex.: no início ou no fim, marcas no chão)",
    "finalidade": "Adaptação",
    "ambito": "Turma ou individual",
    "depende": "",
-   "comoSaber": "Resultado. Faz as filas sem sinais de desconforto",
    "responsavel": "Professores, assistentes operacionais",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Participação do aluno nas filas sem sinais de desconforto"
   },
   {
    "id": "15-03",
    "item": "15",
-   "texto": "Nos jogos e na educação física, oferecer variantes com menos contacto e deixar o aluno escolher",
+   "texto": "Oferecer, nos jogos e na educação física, variantes com menos contacto e permitir que o aluno escolha",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Participa na variante que escolheu e diz como se sentiu",
    "responsavel": "Docente de educação física",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Participação na variante escolhida e apreciação do aluno sobre como se sentiu"
   },
   {
    "id": "15-04",
    "item": "15",
-   "texto": "Respeitar a distância pessoal que o aluno prefere e, com o acordo dele, explicá-lo aos colegas",
+   "texto": "Respeitar a distância pessoal preferida pelo aluno e, com o seu acordo, explicar essa preferência aos colegas",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "Acordo do aluno",
-   "comoSaber": "Resultado. Os colegas respeitam a distância e o aluno diz como se sente",
    "responsavel": "Docente titular",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Respeito dos colegas pela distância pessoal do aluno e apreciação do aluno sobre como se sente"
   },
   {
    "id": "16-01",
    "item": "16",
-   "texto": "Combinar com o aluno quando e como se pode levantar ou mexer, sem pedir autorização",
+   "texto": "Combinar com o aluno quando e como se pode levantar ou movimentar, sem pedir autorização",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Implementação. Está combinado. Resultado. Termina as tarefas e diz como se sente",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "Momentos e formas de movimento combinados com o aluno",
+   "eficacia": "Conclusão das tarefas e apreciação do aluno sobre como se sente"
   },
   {
    "id": "16-02",
@@ -5531,82 +5644,88 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Resultado. Acompanha a aula com menos saídas do lugar",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Acompanhamento da aula com menos saídas do lugar, por comparação com o registo inicial"
   },
   {
    "id": "16-03",
    "item": "16",
-   "texto": "Prever pausas curtas de movimento (ex.: levar um recado, buscar material)",
+   "texto": "Prever pausas curtas de movimento (ex.: levar um recado, ir buscar material)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Volta à tarefa depois da pausa",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Regresso do aluno à tarefa após a pausa"
   },
   {
    "id": "16-04",
    "item": "16",
-   "texto": "Permitir trabalhar de pé ou noutra posição",
+   "texto": "Permitir que o aluno trabalhe de pé ou noutra posição",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Espaço na sala",
-   "comoSaber": "Resultado. Termina as tarefas na posição escolhida",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Conclusão das tarefas na posição escolhida"
   },
   {
    "id": "16-05",
    "item": "16",
-   "texto": "Ter à disposição objetos para as mãos, escolhidos pelo aluno",
+   "texto": "Disponibilizar objetos de manipulação, escolhidos pelo aluno",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno diz se ajuda, e observa-se se se mantém na tarefa",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Apreciação do aluno sobre a utilidade dos objetos e permanência na tarefa, registada por observação"
   },
   {
    "id": "16-06",
    "item": "16",
-   "texto": "Ponderar com a escola a possibilidade de o aluno fazer os testes com pausas, ou num espaço onde se possa mexer sem incomodar",
+   "texto": "Ponderar com a escola a realização dos testes com pausas ou num espaço onde o aluno se possa movimentar sem incomodar",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Decisão da escola sobre as adaptações na avaliação",
-   "comoSaber": "Resultado. Termina o teste",
    "responsavel": "Docente titular, conselho de turma",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Conclusão do teste"
   },
   {
    "id": "16-07",
    "item": "16",
-   "texto": "Usar uma cadeira ou almofada que permite movimento, ou uma banda elástica nas pernas da cadeira",
+   "texto": "Usar uma cadeira ou almofada que permita movimento, ou uma banda elástica nas pernas da cadeira",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "A orientação de um terapeuta ocupacional",
-   "comoSaber": "Resultado. O aluno diz se ajuda, e observa-se se se mantém na tarefa",
    "responsavel": "Docente de educação especial",
    "consultar": "Aluno, terapeuta ocupacional",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Apreciação do aluno sobre a utilidade do material e permanência na tarefa, registada por observação"
   },
   {
    "id": "17-01",
@@ -5615,82 +5734,88 @@ const CONTEUDO = {
    "finalidade": "Segurança",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Implementação. As medidas estão definidas. Resultado. Regista-se na revisão se houve novos incidentes",
    "responsavel": "Docente titular, docente de educação especial",
    "consultar": "Família e, quando indicado, terapeuta ocupacional",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "Medidas de proteção definidas",
+   "eficacia": "Registo, na revisão, da ocorrência ou não de novos incidentes"
   },
   {
    "id": "17-02",
    "item": "17",
-   "texto": "Analisar a circunstância identificada e prevenir o risco",
+   "texto": "Analisar a circunstância identificada e tomar medidas para prevenir o risco",
    "finalidade": "Segurança",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Implementação. A circunstância foi analisada e há medidas de prevenção",
    "responsavel": "Docente titular",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "Circunstância analisada e medidas de prevenção definidas",
+   "eficacia": ""
   },
   {
    "id": "17-03",
    "item": "17",
-   "texto": "Observar em que momentos os movimentos aumentam (cansaço, tensão, entusiasmo)",
+   "texto": "Observar em que momentos os movimentos aumentam (ex.: cansaço, tensão, entusiasmo)",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Na revisão, as situações já se conseguem indicar",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "Situações em que os movimentos aumentam identificadas na revisão",
+   "eficacia": ""
   },
   {
    "id": "17-04",
    "item": "17",
-   "texto": "Identificar o que acontece concretamente na aula quando os movimentos ou os sons aparecem, e se a organização da atividade ou do espaço pode resolver",
+   "texto": "Identificar o que acontece concretamente na aula quando surgem os movimentos ou os sons e se a organização da atividade ou do espaço pode resolver a dificuldade",
    "finalidade": "Averiguação",
    "ambito": "Contexto",
    "depende": "",
-   "comoSaber": "Fica identificada a dificuldade concreta",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "Dificuldade concreta identificada",
+   "eficacia": ""
   },
   {
    "id": "17-05",
    "item": "17",
-   "texto": "Quando o aluno concordar, promover na turma a compreensão e o respeito por diferentes formas de movimento e expressão, sem atribuir aos movimentos uma função que não foi confirmada",
+   "texto": "Promover na turma, com o acordo do aluno, a compreensão e o respeito por diferentes formas de movimento e expressão, sem atribuir aos movimentos uma função que não foi confirmada",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "Acordo do aluno e da família",
-   "comoSaber": "Resultado. Os colegas comentam ou queixam-se menos, e o aluno diz como se sente",
    "responsavel": "Docente titular",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Menos comentários ou queixas dos colegas, por comparação com o registo inicial, e apreciação do aluno sobre como se sente"
   },
   {
    "id": "17-06",
    "item": "17",
-   "texto": "Quando há uma dificuldade concreta de participação, procurar com o aluno formas de a resolver, mantendo tanto quanto possível os movimentos ou as experiências sensoriais que ele considera importantes, sem pressupor a sua função",
+   "texto": "Procurar com o aluno, perante uma dificuldade concreta de participação, formas de a resolver, mantendo tanto quanto possível os movimentos ou as experiências sensoriais que ele considera importantes, sem pressupor a sua função",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Ter-se percebido de onde vem a dificuldade",
-   "comoSaber": "Resultado. Termina a tarefa sem deixar de se mexer como precisa",
    "responsavel": "Professores, docente de educação especial",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Conclusão da tarefa sem que o aluno deixe de se movimentar como precisa"
   },
   {
    "id": "17-07",
@@ -5699,40 +5824,43 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Turma ou individual",
    "depende": "",
-   "comoSaber": "Resultado. Esses momentos passam sem a tarefa ser interrompida",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Decurso desses momentos sem interrupção da tarefa"
   },
   {
    "id": "17-08",
    "item": "17",
-   "texto": "Combinar com o aluno um sinal discreto para quando for preciso interromper",
+   "texto": "Combinar com o aluno um sinal discreto para quando for necessário interromper",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo do aluno",
-   "comoSaber": "Resultado. O aluno continua a atividade com o sinal combinado, sem mais desconforto",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Continuação da atividade pelo aluno com o sinal combinado, sem aumento do desconforto"
   },
   {
    "id": "19-01",
    "item": "19",
-   "texto": "Supervisionar com mais atenção os momentos de risco e retirar do alcance os objetos envolvidos",
+   "texto": "Reforçar a supervisão nos momentos de risco e retirar do alcance os objetos envolvidos",
    "finalidade": "Segurança",
    "ambito": "Contexto",
    "depende": "",
-   "comoSaber": "Implementação. Os adultos sabem quais são os momentos e os objetos. Resultado. Regista-se na revisão se houve novos incidentes",
    "responsavel": "Professores, assistentes operacionais",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "Momentos de risco e objetos envolvidos conhecidos pelos profissionais envolvidos",
+   "eficacia": "Registo, na revisão, da ocorrência ou não de novos incidentes"
   },
   {
    "id": "19-02",
@@ -5741,236 +5869,253 @@ const CONTEUDO = {
    "finalidade": "Segurança",
    "ambito": "Contexto",
    "depende": "",
-   "comoSaber": "Implementação. A circunstância foi analisada e há medidas de prevenção",
    "responsavel": "Professores, assistentes operacionais",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "Circunstância analisada e medidas de prevenção definidas",
+   "eficacia": ""
   },
   {
    "id": "19-03",
    "item": "19",
-   "texto": "Oferecer alternativas seguras para levar à boca ou mastigar, escolhidas com o aluno e a família",
+   "texto": "Disponibilizar alternativas seguras para levar à boca ou mastigar, escolhidas com o aluno e a família",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo da família",
-   "comoSaber": "Implementação. A alternativa está disponível. Resultado. O aluno usa-a nos momentos combinados",
    "responsavel": "Docente de educação especial",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "Alternativa disponível",
+   "eficacia": "Uso da alternativa pelo aluno nos momentos acordados"
   },
   {
    "id": "19-04",
    "item": "19",
-   "texto": "Ter à disposição materiais com texturas que o aluno possa usar sem interromper a tarefa",
+   "texto": "Disponibilizar materiais com texturas que o aluno possa usar sem interromper a tarefa",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Mantém-se na tarefa com o material",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Permanência do aluno na tarefa com o material"
   },
   {
    "id": "19-05",
    "item": "19",
-   "texto": "Incluir na rotina tarefas com movimento (ex.: carregar materiais, arrumar cadeiras)",
+   "texto": "Incluir na rotina tarefas com movimento (ex.: transportar materiais, arrumar cadeiras)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Volta à tarefa depois da atividade com movimento",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "",
+   "eficacia": "Regresso do aluno à tarefa após a atividade com movimento"
   },
   {
    "id": "19-06",
    "item": "19",
-   "texto": "Registar as situações, para perceber o que o aluno procura e em que momentos",
+   "texto": "Registar as situações para perceber o que o aluno procura e em que momentos",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Na revisão, as situações já se conseguem indicar",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "Situações identificadas na revisão, a partir do registo",
+   "eficacia": ""
   },
   {
    "id": "19-07",
    "item": "19",
-   "texto": "Combinar com a família e o terapeuta ocupacional um plano para as situações de procura sensorial",
+   "texto": "Definir com a família e o terapeuta ocupacional um plano para as situações de procura sensorial",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "Acordo da família",
-   "comoSaber": "Implementação. O plano existe",
    "responsavel": "Docente de educação especial, EMAEI",
    "consultar": "Família, terapeuta ocupacional",
    "pratica": "",
    "bloco": "",
-   "area": "sensorial"
+   "area": "sensorial",
+   "implementacao": "Plano elaborado",
+   "eficacia": ""
   },
   {
    "id": "6b-01",
    "item": "6b",
-   "texto": "Perguntar de forma direta e fechada quando há sinais de mal-estar («Dói-te alguma coisa?»)",
+   "texto": "Colocar ao aluno perguntas diretas e fechadas quando surgem sinais de mal-estar (ex.: «Dói-te alguma coisa?»)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno responde e diz onde sente (observação)",
    "responsavel": "Docente titular, professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Resposta do aluno, com indicação do local onde sente dor ou mal-estar (observação)"
   },
   {
    "id": "6b-02",
    "item": "6b",
-   "texto": "Ter à mão, nos espaços onde o aluno está, um apoio visual para indicar dor e a parte do corpo",
+   "texto": "Disponibilizar, nos espaços frequentados pelo aluno, um apoio visual para indicar a dor e a parte do corpo afetada",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Implementação. O apoio está nos espaços. Resultado. O aluno usa-o quando se sente mal",
    "responsavel": "Docente de educação especial",
    "consultar": "Aluno, família",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Apoio visual disponível nos espaços frequentados pelo aluno",
+   "eficacia": "Uso do apoio visual pelo aluno quando se sente mal"
   },
   {
    "id": "6b-03",
    "item": "6b",
-   "texto": "Combinar com a família como o aluno costuma mostrar dor ou mal-estar, e informar os adultos que estão com ele",
+   "texto": "Identificar, com a família, a forma como o aluno costuma manifestar dor ou mal-estar e informar os profissionais que o acompanham",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "Acordo da família",
-   "comoSaber": "Implementação. Os adultos do recreio, da cantina e da educação física conhecem os sinais",
    "responsavel": "Docente titular",
    "consultar": "Família, assistentes operacionais",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Sinais conhecidos pelos profissionais que acompanham o aluno no recreio, na cantina e na educação física",
+   "eficacia": ""
   },
   {
    "id": "6b-04",
    "item": "6b",
-   "texto": "Perante uma mudança súbita no comportamento, considerar a possibilidade de dor ou mal-estar e verificar",
+   "texto": "Considerar, perante uma mudança súbita no comportamento, a possibilidade de dor ou mal-estar e verificá-la",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Fica registado o que se verificou",
    "responsavel": "Professores, assistentes operacionais",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Registo do que se verificou",
+   "eficacia": ""
   },
   {
    "id": "6b-05",
    "item": "6b",
-   "texto": "Ensinar o aluno a mostrar ou a dizer que tem dor, ou outros sinais do corpo (fome, cansaço), com o meio de comunicação que usa",
+   "texto": "Ensinar o aluno a mostrar ou a dizer que tem dor, ou a indicar outros sinais do corpo (ex.: fome, cansaço), com o meio de comunicação que usa",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "Articulação com quem acompanha a comunicação do aluno",
-   "comoSaber": "Resultado. Usa o meio ensinado numa situação real",
    "responsavel": "Docente de educação especial",
    "consultar": "Terapeuta da fala, família",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Uso do meio ensinado pelo aluno numa situação real"
   },
   {
    "id": "avaliacao-caa",
    "item": "6b",
-   "texto": "Quando os meios de comunicação que o aluno tem não lhe permitem comunicar o que quer ou precisa, pedir à equipa especializada a avaliação das suas necessidades de comunicação aumentativa e alternativa",
+   "texto": "Pedir à equipa especializada a avaliação das necessidades de comunicação aumentativa e alternativa do aluno, quando os meios de comunicação de que dispõe não lhe permitem comunicar o que quer ou precisa",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Implementação. O pedido foi feito",
    "responsavel": "EMAEI",
    "consultar": "Família, terapeuta da fala",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Pedido de avaliação apresentado à equipa especializada",
+   "eficacia": ""
   },
   {
    "id": "12-01",
    "item": "12",
-   "texto": "Registar e analisar o episódio observado ou referido, assegurar as medidas de proteção necessárias e acionar os procedimentos da escola adequados à situação, incluindo os de bullying quando se aplicam",
+   "texto": "Registar e analisar o episódio observado ou referido, assegurar as medidas de proteção necessárias e acionar os procedimentos da escola adequados à situação, incluindo os relativos ao bullying, quando aplicáveis",
    "finalidade": "Segurança",
    "ambito": "Contexto",
    "depende": "Procedimentos da escola",
-   "comoSaber": "Implementação. O episódio está registado e o procedimento adequado foi acionado",
    "responsavel": "Diretor de turma ou docente titular, direção",
    "consultar": "Aluno, família (segundo os procedimentos)",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Episódio registado e procedimento adequado acionado",
+   "eficacia": ""
   },
   {
    "id": "12-02",
    "item": "12",
-   "texto": "Garantir a supervisão de adultos nos espaços e momentos onde os episódios aconteceram",
+   "texto": "Assegurar a supervisão de adultos nos espaços e momentos em que os episódios ocorreram",
    "finalidade": "Segurança",
    "ambito": "Contexto",
    "depende": "Organização dos assistentes operacionais",
-   "comoSaber": "Resultado. O aluno diz como se sente nesses espaços, e regista-se se há novos episódios até à revisão",
    "responsavel": "Direção",
    "consultar": "Assistentes operacionais",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Apreciação do aluno sobre o modo como se sente nesses espaços e registo de novos episódios até à revisão"
   },
   {
    "id": "pessoa-referencia",
    "item": "12",
-   "texto": "Definir com o aluno uma pessoa de referência a quem pode recorrer",
+   "texto": "Definir, com a participação do aluno, uma pessoa de referência a quem possa recorrer",
    "finalidade": "Segurança",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Implementação. O aluno sabe quem é. Resultado. Recorre a ela quando precisa",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Pessoa de referência identificada e conhecida pelo aluno",
+   "eficacia": "Recurso do aluno à pessoa de referência quando precisa"
   },
   {
    "id": "12-04",
    "item": "12",
-   "texto": "Perguntar ao aluno, em privado e de forma direta, como correm os intervalos e com quem está",
+   "texto": "Recolher, individualmente e com privacidade, a perspetiva do aluno sobre as interações com os pares e o seu bem-estar nos intervalos",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Fica registado o que o aluno diz",
    "responsavel": "Docente titular",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Registo da perspetiva do aluno",
+   "eficacia": ""
   },
   {
    "id": "12-05",
    "item": "12",
-   "texto": "Observar com atenção os intervalos, a cantina e os corredores",
+   "texto": "Observar com atenção o que acontece nos intervalos, na cantina e nos corredores",
    "finalidade": "Averiguação",
    "ambito": "Contexto",
    "depende": "",
-   "comoSaber": "Na revisão, o item já tem resposta",
    "responsavel": "Assistentes operacionais, professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Item com resposta na revisão",
+   "eficacia": ""
   },
   {
    "id": "12-06",
@@ -5979,516 +6124,553 @@ const CONTEUDO = {
    "finalidade": "Averiguação",
    "ambito": "Contexto",
    "depende": "Decisão da escola",
-   "comoSaber": "Implementação. O canal existe e os alunos conhecem-no",
    "responsavel": "Direção",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Canal anónimo disponível e conhecido pelos alunos",
+   "eficacia": ""
   },
   {
    "id": "12-07",
    "item": "12",
-   "texto": "Organizar, com cuidado na escolha e com preparação, uma rede de colegas que apoiem o aluno nos espaços onde os episódios aconteceram",
+   "texto": "Organizar uma rede de colegas que apoiem o aluno nos espaços onde os episódios ocorreram, com escolha cuidadosa e preparação prévia dos colegas",
    "finalidade": "Segurança",
    "ambito": "Contexto",
    "depende": "Acordo do aluno e da família, colegas voluntários e preparados",
-   "comoSaber": "Resultado. O aluno diz que se sente mais acompanhado nesses espaços",
    "responsavel": "Docente titular, psicólogo",
    "consultar": "Aluno, família",
    "pratica": "Intervenção mediada por pares",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Referência do aluno a um maior acompanhamento nesses espaços"
   },
   {
    "id": "turma-diferencas",
    "item": "12",
-   "texto": "Trabalhar com a turma o respeito pelas diferenças e as formas de incluir colegas, sem expor o aluno",
+   "texto": "Trabalhar com a turma o respeito pelas diferenças e as formas de incluir os colegas, sem expor o aluno",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Implementação. A atividade foi feita. Resultado. Regista-se na revisão se há novos episódios",
    "responsavel": "Docente titular",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Atividade realizada com a turma",
+   "eficacia": "Registo, na revisão, de eventuais novos episódios"
   },
   {
    "id": "18-01",
    "item": "18",
-   "texto": "Perguntar à família se houve situações destas e como o aluno costuma mostrar dor, frio ou calor",
+   "texto": "Perguntar à família se ocorreram situações semelhantes e como o aluno costuma manifestar dor, frio ou calor",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Fica registado o que a família diz",
    "responsavel": "Docente titular",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Registo da informação dada pela família",
+   "eficacia": ""
   },
   {
    "id": "18-02",
    "item": "18",
-   "texto": "Verificar, depois de quedas ou pancadas, se o aluno se magoou, mesmo que não se queixe",
+   "texto": "Verificar, após quedas ou pancadas, se o aluno se magoou, mesmo que não se queixe",
    "finalidade": "Segurança",
    "ambito": "Contexto",
    "depende": "",
-   "comoSaber": "Implementação. Os adultos do recreio e da educação física sabem que devem verificar",
    "responsavel": "Professores, assistentes operacionais",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Profissionais do recreio e da educação física informados de que devem fazer esta verificação",
+   "eficacia": ""
   },
   {
    "id": "18-03",
    "item": "18",
-   "texto": "Dizer ao aluno o que o corpo está a mostrar (ex.: «Tens as mãos frias, precisas do casaco») e lembrar a roupa adequada",
+   "texto": "Descrever ao aluno os sinais que o corpo está a dar (ex.: «Tens as mãos frias, precisas do casaco») e lembrar a roupa adequada",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno ajusta a roupa com menos lembretes",
    "responsavel": "Professores, assistentes operacionais",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Ajuste da roupa pelo aluno com menos lembretes do adulto"
   },
   {
    "id": "18-04",
    "item": "18",
-   "texto": "Partilhar com os adultos que estão com o aluno os sinais que a família descreveu",
+   "texto": "Partilhar com os profissionais que acompanham o aluno os sinais descritos pela família",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "Acordo da família",
-   "comoSaber": "Implementação. Os adultos conhecem os sinais",
    "responsavel": "Docente titular",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Sinais conhecidos pelos profissionais que acompanham o aluno",
+   "eficacia": ""
   },
   {
    "id": "18-05",
    "item": "18",
-   "texto": "Se a família o desejar, partilhar a situação com o médico que acompanha o aluno",
+   "texto": "Partilhar a situação com o médico que acompanha o aluno, se a família o desejar",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "Acordo da família",
-   "comoSaber": "Fica registado o que se combinou",
    "responsavel": "Família",
    "consultar": "Docente titular",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Registo do que foi acordado com a família",
+   "eficacia": ""
   },
   {
    "id": "22-01",
    "item": "22",
-   "texto": "Procurar perceber com o aluno e a família as diferenças entre o bem-estar na escola e fora dela, sem pressupor a causa",
+   "texto": "Procurar compreender, com o aluno e a família, as diferenças entre o bem-estar na escola e fora dela, sem pressupor a causa",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Fica registado o que o aluno e a família dizem",
    "responsavel": "Docente titular",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Registo da perspetiva do aluno e da família",
+   "eficacia": ""
   },
   {
    "id": "22-02",
    "item": "22",
-   "texto": "Perguntar ao aluno e à família como corre o dia fora da escola",
+   "texto": "Perguntar ao aluno e à família como decorre o dia fora da escola",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Na revisão, o item já tem resposta",
    "responsavel": "Docente titular",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Item com resposta na revisão",
+   "eficacia": ""
   },
   {
    "id": "22-03",
    "item": "22",
-   "texto": "Combinar com a família uma forma simples de partilhar como correu o dia (ex.: caderno casa-escola)",
+   "texto": "Combinar com a família uma forma simples de partilhar como decorreu o dia (ex.: caderno casa-escola)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo da família",
-   "comoSaber": "Implementação. A forma de partilha existe. Resultado. A escola e a família identificam juntas os dias mais difíceis",
    "responsavel": "Docente titular",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Forma de partilha definida com a família",
+   "eficacia": "Identificação conjunta, pela escola e pela família, dos dias mais difíceis"
   },
   {
    "id": "22-04",
    "item": "22",
-   "texto": "Estar atento a sinais de cansaço ou de sobrecarga, mesmo quando o aluno diz que está bem, e registá-los",
+   "texto": "Observar sinais de cansaço ou de sobrecarga, mesmo quando o aluno refere estar bem, e registá-los",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Fica registado o que se observou",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Registo dos sinais observados",
+   "eficacia": ""
   },
   {
    "id": "22-05",
    "item": "22",
-   "texto": "Rever com o aluno a carga de exigências do dia e as pausas",
+   "texto": "Rever, com o aluno, a carga de exigências do dia e as pausas",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno e a família referem menos cansaço ao fim do dia",
    "responsavel": "Docente titular, conselho de turma",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Referência, pelo aluno e pela família, a menos cansaço ao fim do dia"
   },
   {
    "id": "23a-01",
    "item": "23a",
-   "texto": "Perguntar ao aluno, num momento calmo, que contrariedades lhe custam mais e o que o ajuda",
+   "texto": "Recolher, num momento calmo, a perspetiva do aluno sobre as contrariedades que lhe custam mais e sobre o que o ajuda",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Fica registado o que o aluno diz",
    "responsavel": "Docente titular",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Registo da perspetiva do aluno",
+   "eficacia": ""
   },
   {
    "id": "23a-02",
    "item": "23a",
-   "texto": "Reconhecer o que o aluno sente («Isto é mesmo difícil») e oferecer uma pausa curta",
+   "texto": "Reconhecer o que o aluno sente (ex.: «Isto é mesmo difícil») e disponibilizar uma pausa curta",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Retoma a atividade depois da pausa",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Retoma da atividade após a pausa e apreciação do aluno sobre a utilidade da pausa"
   },
   {
    "id": "23a-03",
    "item": "23a",
-   "texto": "Estar atento aos primeiros sinais de desconforto, reduzir as exigências, falar pouco e oferecer ajuda antes de o aluno desistir",
+   "texto": "Identificar os primeiros sinais de desconforto, reduzir as exigências, falar pouco e oferecer ajuda antes de o aluno interromper a atividade",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Pede ou aceita ajuda e continua a atividade",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Pedido ou aceitação de ajuda pelo aluno e continuação da atividade, com a apreciação do aluno sobre o desconforto sentido"
   },
   {
    "id": "apoio-visual-pausa",
    "item": "23a",
-   "texto": "Ter à mão um apoio visual para o aluno pedir uma pausa antes de chegar ao limite",
+   "texto": "Disponibilizar um apoio visual para o aluno pedir uma pausa antes de o desconforto aumentar",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Implementação. O apoio está à mão. Resultado. O aluno usa-o quando precisa",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Apoio visual disponível e acessível ao aluno",
+   "eficacia": "Uso do apoio visual pelo aluno quando precisa"
   },
   {
    "id": "23a-05",
    "item": "23a",
-   "texto": "Corrigir em privado e começar pelo que está certo",
+   "texto": "Fazer as correções em privado, começando pelo que está certo",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Aceita a correção e continua",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Aceitação da correção pelo aluno e continuação da tarefa"
   },
   {
    "id": "23a-06",
    "item": "23a",
-   "texto": "Combinar antes dos jogos o que acontece se perder, e o que o aluno pode fazer nesse momento",
+   "texto": "Combinar com o aluno, antes dos jogos, o que acontece se perder e o que pode fazer nesse momento",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Termina o jogo, ganhe ou perca",
    "responsavel": "Docente titular, docente de educação física",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Conclusão do jogo pelo aluno, independentemente do resultado"
   },
   {
    "id": "23a-07",
    "item": "23a",
-   "texto": "Dar ao aluno alguma coisa para fazer durante a espera e mostrar quanto falta",
+   "texto": "Dar ao aluno uma tarefa para os períodos de espera e mostrar quanto tempo falta",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Espera sem sair da atividade",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Permanência do aluno na atividade durante a espera e apreciação do aluno sobre o desconforto sentido"
   },
   {
    "id": "aviso-fim-atividade",
    "item": "23a",
-   "texto": "Avisar antes de terminar uma atividade e usar um temporizador visual",
+   "texto": "Informar antecipadamente o aluno sobre o fim de uma atividade e usar um temporizador visual",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Muda de atividade com menos desconforto",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Mudança de atividade com menos desconforto, segundo a observação e a apreciação do aluno"
   },
   {
    "id": "23a-09",
    "item": "23a",
-   "texto": "Ensinar, num momento calmo, formas de se acalmar que o aluno escolha",
+   "texto": "Ensinar, num momento calmo, formas de se acalmar escolhidas pelo aluno",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno usa uma das formas escolhidas numa situação real",
    "responsavel": "Docente de educação especial, psicólogo",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Uso, pelo aluno, de uma das formas escolhidas numa situação real"
   },
   {
    "id": "23a-10",
    "item": "23a",
-   "texto": "Observar em que situações aparece e o que acontece a seguir",
+   "texto": "Observar em que situações surge o desconforto e o que acontece a seguir",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Na revisão, o efeito já se consegue indicar",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Efeito do desconforto na atividade identificado na revisão",
+   "eficacia": ""
   },
   {
    "id": "23b-01",
    "item": "23b",
-   "texto": "Conhecer os primeiros sinais de sobrecarga do aluno e oferecer uma pausa quando aparecem",
+   "texto": "Identificar os sinais iniciais de sobrecarga e disponibilizar uma pausa numa fase precoce",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Alguns episódios não chegam ao pico, segundo os registos",
    "responsavel": "Professores, assistentes operacionais",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "Sinais iniciais",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Registo de episódios que não chegam ao pico de intensidade"
   },
   {
    "id": "apoio-visual-pausa",
    "item": "23b",
-   "texto": "Ter à mão um apoio visual para o aluno pedir uma pausa antes de chegar ao limite",
+   "texto": "Disponibilizar um apoio visual para o aluno pedir uma pausa antes de o desconforto aumentar",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Implementação. O apoio está à mão. Resultado. O aluno usa-o quando precisa",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "Apoios visuais",
    "bloco": "Sinais iniciais",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Apoio visual disponível e acessível ao aluno",
+   "eficacia": "Uso do apoio visual pelo aluno quando precisa"
   },
   {
    "id": "23b-03",
    "item": "23b",
-   "texto": "Reconhecer o que o aluno sente («Isto é mesmo difícil»), reduzir as exigências e falar pouco, em frases curtas",
+   "texto": "Reconhecer o que o aluno sente (ex.: «Isto é mesmo difícil»), reduzir as exigências e falar pouco, em frases curtas",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. A resposta dos adultos não acrescentou desconforto",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "Sinais iniciais",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Resposta dos adultos sem acréscimo de desconforto para o aluno"
   },
   {
    "id": "23b-04",
    "item": "23b",
-   "texto": "Quando o aluno fica muito parado, sem responder, ou com uma redução da resposta inesperada, verificar primeiro a sua segurança e o seu estado de saúde, seguindo os procedimentos da escola. Só depois de excluída uma situação que precise de intervenção imediata, ajustar as exigências e o ambiente",
+   "texto": "Verificar primeiro a segurança e o estado de saúde do aluno, segundo os procedimentos da escola, quando este fica muito parado, sem responder ou com uma redução inesperada da resposta. Ajustar as exigências e o ambiente apenas depois de excluída uma situação que exija intervenção imediata",
    "finalidade": "Segurança",
    "ambito": "Individual",
    "depende": "Procedimentos da escola",
-   "comoSaber": "Implementação. Os adultos que estão com o aluno conhecem os passos",
    "responsavel": "Direção, EMAEI",
    "consultar": "Família",
    "pratica": "",
    "bloco": "Durante o episódio",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Passos conhecidos pelos profissionais que acompanham o aluno",
+   "eficacia": ""
   },
   {
    "id": "23b-05",
    "item": "23b",
-   "texto": "Garantir a segurança de todos (afastar os colegas e os objetos perigosos), segundo os procedimentos de segurança da escola",
+   "texto": "Garantir a segurança de todos (ex.: afastar os colegas e os objetos perigosos), segundo os procedimentos de segurança da escola",
    "finalidade": "Segurança",
    "ambito": "Contexto",
    "depende": "Procedimentos da escola",
-   "comoSaber": "Implementação. Os adultos conhecem os procedimentos. Resultado. Na revisão, regista-se se a resposta dos adultos garantiu a segurança",
    "responsavel": "Direção, EMAEI",
    "consultar": "",
    "pratica": "",
    "bloco": "Durante o episódio",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Procedimentos conhecidos pelos profissionais que acompanham o aluno",
+   "eficacia": "Registo, na revisão, sobre se a resposta dos adultos garantiu a segurança"
   },
   {
    "id": "23b-06",
    "item": "23b",
-   "texto": "Dar espaço, reduzir as exigências e falar pouco, sem forçar o contacto visual nem a conversa",
+   "texto": "Dar espaço ao aluno, reduzir as exigências e falar pouco, sem forçar o contacto visual nem a conversa",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. A resposta dos adultos não acrescentou desconforto, segundo o registo do episódio e o que o aluno diz depois",
    "responsavel": "Professores, assistentes operacionais",
    "consultar": "",
    "pratica": "",
    "bloco": "Durante o episódio",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Resposta dos adultos sem acréscimo de desconforto, segundo o registo do episódio e a apreciação posterior do aluno"
   },
   {
    "id": "23b-07",
    "item": "23b",
-   "texto": "O adulto mantém-se calmo, fala pouco e evita gestos que possam ser sentidos como ameaça",
+   "texto": "Manter uma postura calma, falar pouco e evitar gestos que possam ser sentidos como ameaça",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. A resposta dos adultos não acrescentou desconforto, segundo o registo do episódio",
    "responsavel": "Professores, assistentes operacionais",
    "consultar": "",
    "pratica": "",
    "bloco": "Durante o episódio",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Resposta dos adultos sem acréscimo de desconforto, segundo o registo do episódio"
   },
   {
    "id": "23b-08",
    "item": "23b",
-   "texto": "Explicar ao grupo, num momento calmo, que um colega pode precisar de espaço quando se sente mal, sem o expor",
+   "texto": "Explicar ao grupo, num momento calmo, que um colega pode precisar de espaço quando se sente mal, sem expor o aluno",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "Acordo do aluno",
-   "comoSaber": "Implementação. A conversa foi feita",
    "responsavel": "Docente titular",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "Durante o episódio",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Conversa realizada com o grupo",
+   "eficacia": ""
   },
   {
    "id": "23b-09",
    "item": "23b",
-   "texto": "Dar tempo para recuperar, sem exigir explicações nem pedidos de desculpa logo a seguir",
+   "texto": "Dar tempo ao aluno para recuperar, sem exigir explicações nem pedidos de desculpa logo a seguir",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno volta à rotina quando está pronto",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "Recuperação",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Regresso do aluno à rotina quando está pronto"
   },
   {
    "id": "23b-10",
    "item": "23b",
-   "texto": "Voltar à rotina com uma tarefa preferida e pouco exigente",
+   "texto": "Retomar a rotina com uma tarefa preferida pelo aluno e pouco exigente",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Retoma a rotina depois da tarefa",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "Recuperação",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Retoma da rotina pelo aluno após a tarefa"
   },
   {
    "id": "23b-11",
    "item": "23b",
-   "texto": "Considerar primeiro causas físicas (dor, sono, dentes, ouvidos, intestinos) e falar com a família, com a ajuda da lista «Antes de interpretar o comportamento»",
+   "texto": "Considerar primeiro causas físicas (ex.: dor, sono, dentes, ouvidos, intestinos) e falar com a família, com o apoio da lista «Antes de interpretar o comportamento»",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Fica registado o que se averiguou",
    "responsavel": "Docente titular",
    "consultar": "Família",
    "pratica": "",
    "bloco": "Prevenção",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Registo do que se averiguou",
+   "eficacia": ""
   },
   {
    "id": "23b-12",
    "item": "23b",
-   "texto": "Registar o que acontece antes, durante e depois de cada episódio, para perceber em que situações aparecem (hora do dia, tipo de tarefa, contexto)",
+   "texto": "Registar o que acontece antes, durante e depois de cada episódio, para identificar as situações em que surgem (ex.: hora do dia, tipo de tarefa, contexto)",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Na revisão, as situações já se conseguem indicar",
    "responsavel": "Professores, docente de educação especial",
    "consultar": "",
    "pratica": "",
    "bloco": "Prevenção",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Situações em que os episódios surgem identificadas na revisão",
+   "eficacia": ""
   },
   {
    "id": "pedir-pausa-ajuda",
    "item": "23b",
-   "texto": "Ensinar e ter à mão formas acessíveis de pedir pausa ou ajuda antes de chegar ao limite",
+   "texto": "Ensinar e manter disponíveis formas acessíveis de o aluno pedir uma pausa ou ajuda antes de chegar ao limite",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Implementação. O aluno tem a forma de pedir à mão. Resultado. Usa-a em algumas situações, sabendo que pode não prevenir todos os episódios",
    "responsavel": "Docente de educação especial",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "Prevenção",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Forma de pedir pausa ou ajuda acessível ao aluno",
+   "eficacia": "Uso, pelo aluno, da forma de pedir em algumas situações, tendo em conta que pode não prevenir todos os episódios"
   },
   {
    "id": "23b-14",
    "item": "23b",
-   "texto": "Oferecer pausas regulares antes dos momentos em que a sobrecarga costuma aparecer",
+   "texto": "Disponibilizar pausas regulares antes dos momentos em que a sobrecarga costuma surgir",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Há menos situações de sobrecarga nesses momentos, segundo os registos",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "Prevenção",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Redução das situações de sobrecarga nesses momentos, segundo os registos"
   },
   {
    "id": "23b-15",
@@ -6497,26 +6679,28 @@ const CONTEUDO = {
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno usa uma das formas numa situação real",
    "responsavel": "Docente de educação especial, psicólogo",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "Prevenção",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Uso, pelo aluno, de uma das formas escolhidas numa situação real"
   },
   {
    "id": "23b-16",
    "item": "23b",
-   "texto": "Ter um espaço calmo, com coisas de que o aluno gosta, para onde pode ir antes de a sobrecarga aumentar",
+   "texto": "Disponibilizar um espaço calmo, com elementos de que o aluno gosta, para onde pode ir antes de a sobrecarga aumentar",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "Haver um espaço disponível",
-   "comoSaber": "Implementação. O espaço existe e o aluno sabe quando o pode usar",
    "responsavel": "Direção, docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "Prevenção",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Espaço disponível e aluno informado sobre quando o pode usar",
+   "eficacia": ""
   },
   {
    "id": "23b-17",
@@ -6525,68 +6709,73 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Há menos situações de sobrecarga nesses momentos, segundo os registos",
    "responsavel": "Professores, conselho de turma",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "Prevenção",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Redução das situações de sobrecarga nesses momentos, segundo os registos"
   },
   {
    "id": "23b-18",
    "item": "23b",
-   "texto": "Elaborar um plano para os episódios, articulado com os procedimentos de segurança da escola",
+   "texto": "Elaborar um plano para os episódios de mal-estar intenso, articulado com os procedimentos de segurança da escola",
    "finalidade": "Segurança",
    "ambito": "Individual",
    "depende": "Acordo da família",
-   "comoSaber": "Implementação. O plano existe e é conhecido dos adultos que estão com o aluno",
    "responsavel": "EMAEI",
    "consultar": "Família, aluno, técnicos que acompanham o aluno",
    "pratica": "",
    "bloco": "Equipa",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Plano elaborado, disponibilizado e conhecido pelos profissionais envolvidos",
+   "eficacia": ""
   },
   {
    "id": "23b-19",
    "item": "23b",
-   "texto": "Rever em equipa, depois dos episódios, o que pode ajudar a preveni-los",
+   "texto": "Analisar em equipa, após os episódios, o que pode ajudar a preveni-los",
    "finalidade": "Averiguação",
    "ambito": "Contexto",
    "depende": "",
-   "comoSaber": "Fica registado o que se decidiu mudar",
    "responsavel": "Conselho de turma",
    "consultar": "EMAEI",
    "pratica": "",
    "bloco": "Equipa",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Registo das alterações decididas",
+   "eficacia": ""
   },
   {
    "id": "24a-01",
    "item": "24a",
-   "texto": "Procurar com a família e o aluno as causas possíveis (dor ou doença, sono, problemas com colegas, sobrecarga, mudanças em casa) antes de tirar conclusões",
+   "texto": "Procurar, com a família e o aluno, as causas possíveis (ex.: dor ou doença, sono, problemas com colegas, sobrecarga, mudanças em casa) antes de tirar conclusões",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Fica registado o que se averiguou",
    "responsavel": "Docente titular",
    "consultar": "Família, aluno",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Registo do que se averiguou",
+   "eficacia": ""
   },
   {
    "id": "24a-02",
    "item": "24a",
-   "texto": "Perguntar à família se notou mudanças, e desde quando",
+   "texto": "Perguntar à família se notou mudanças e desde quando",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Na revisão, o item já tem resposta",
    "responsavel": "Docente titular",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Item com resposta na revisão",
+   "eficacia": ""
   },
   {
    "id": "24a-03",
@@ -6595,12 +6784,13 @@ const CONTEUDO = {
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Fica registado o que se observou",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Registo do que se observou",
+   "eficacia": ""
   },
   {
    "id": "24a-04",
@@ -6609,40 +6799,43 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno e a família referem menos cansaço",
    "responsavel": "Docente titular, conselho de turma",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "",
+   "eficacia": "Referência, pelo aluno e pela família, a menos cansaço"
   },
   {
    "id": "24a-05",
    "item": "24a",
-   "texto": "Reduzir temporariamente as exigências (trabalhos de casa, apresentações orais, atividades sociais obrigatórias) e planear com o aluno e a família o regresso gradual",
+   "texto": "Reduzir temporariamente as exigências (ex.: trabalhos de casa, apresentações orais, atividades sociais obrigatórias) e planear, com o aluno e a família, o regresso gradual",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Implementação. A redução e o regresso estão combinados. Resultado. O aluno retoma as exigências habituais sem voltar o cansaço",
    "responsavel": "Conselho de turma",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Redução e regresso gradual acordados com o aluno e a família",
+   "eficacia": "Retoma das exigências habituais pelo aluno sem regresso do cansaço"
   },
   {
    "id": "24a-06",
    "item": "24a",
-   "texto": "Levar a situação à EMAEI e, com o acordo da família, articular com os técnicos de saúde",
+   "texto": "Apresentar a situação à EMAEI e, com o acordo da família, articular com os técnicos de saúde",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "Acordo da família para a articulação com a saúde",
-   "comoSaber": "Implementação. A situação foi levada à EMAEI",
    "responsavel": "Docente titular",
    "consultar": "EMAEI, família",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Situação apresentada à EMAEI",
+   "eficacia": ""
   },
   {
    "id": "24b-01",
@@ -6651,26 +6844,28 @@ const CONTEUDO = {
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Fica registado",
    "responsavel": "Docente titular",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Registo do que o aluno deixou de fazer, desde quando e em que situações",
+   "eficacia": ""
   },
   {
    "id": "24b-02",
    "item": "24b",
-   "texto": "Falar com a família para perceber se também acontece fora da escola e se alguma coisa mudou",
+   "texto": "Falar com a família para perceber se a situação também ocorre fora da escola e se houve alguma mudança",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Fica registado o que a família diz",
    "responsavel": "Docente titular",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Registo da informação dada pela família",
+   "eficacia": ""
   },
   {
    "id": "24b-03",
@@ -6679,166 +6874,178 @@ const CONTEUDO = {
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Na revisão, o item já tem resposta",
    "responsavel": "Docente titular",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Item com resposta na revisão",
+   "eficacia": ""
   },
   {
    "id": "24b-04",
    "item": "24b",
-   "texto": "Levar a situação à EMAEI e, com o acordo da família, sugerir que fale com o médico que acompanha o aluno",
+   "texto": "Apresentar a situação à EMAEI e, com o acordo da família, sugerir-lhe o contacto com o médico que acompanha o aluno",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "Acordo da família",
-   "comoSaber": "Implementação. A situação foi levada à EMAEI e a sugestão foi feita",
    "responsavel": "Docente titular",
    "consultar": "EMAEI, família",
    "pratica": "",
    "bloco": "",
-   "area": "seguranca-bem-estar"
+   "area": "seguranca-bem-estar",
+   "implementacao": "Situação apresentada à EMAEI e sugestão feita à família",
+   "eficacia": ""
   },
   {
    "id": "20-01",
    "item": "20",
-   "texto": "Explorar, a partir de situações reais ou de imagens, as emoções que uma pessoa poderá estar a sentir, ligando a situação e a expressão",
+   "texto": "Explorar, a partir de situações reais ou de imagens, as emoções que uma pessoa poderá estar a sentir, relacionando a situação com a expressão",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Identifica ou comunica, por qualquer meio, emoções plausíveis para situações novas e as pistas em que se baseou",
    "responsavel": "Professores, docente de educação especial",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Identificação ou comunicação pelo aluno, por qualquer meio, de emoções plausíveis para situações novas e das pistas em que se baseou"
   },
   {
    "id": "20-02",
    "item": "20",
-   "texto": "Conversar, em situações reais, sobre o que cada pessoa pode estar a sentir («O que achas que a Maria pode estar a sentir? Porquê?»)",
+   "texto": "Conversar, em situações reais, sobre o que cada pessoa poderá estar a sentir («O que achas que a Maria pode estar a sentir? Porquê?»)",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Identifica ou comunica, por qualquer meio, pistas da situação para a emoção que sugere",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Identificação ou comunicação pelo aluno, por qualquer meio, das pistas da situação em que assenta a emoção que sugere"
   },
   {
    "id": "20-03",
    "item": "20",
-   "texto": "Preparar com uma história curta situações sociais concretas e o que as pessoas podem sentir nelas",
+   "texto": "Preparar o aluno para situações sociais concretas através de uma história curta, incluindo o que as pessoas podem sentir nessas situações",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa o que leu para falar de uma situação parecida",
    "responsavel": "Docente de educação especial",
    "consultar": "",
    "pratica": "Narrativas sociais",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Uso do conteúdo da história pelo aluno para falar de uma situação semelhante"
   },
   {
    "id": "20-04",
    "item": "20",
-   "texto": "Explorar com o aluno, com fotografias e desenhos, as várias emoções que uma expressão pode mostrar, e a linguagem do corpo, ligando-as sempre a uma situação",
+   "texto": "Explorar com o aluno, através de fotografias e desenhos, as várias emoções que uma expressão facial pode mostrar e a linguagem corporal, relacionando-as sempre com uma situação",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Identifica ou comunica, por qualquer meio, mais do que uma emoção possível para uma expressão, conforme a situação",
    "responsavel": "Docente de educação especial",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Identificação ou comunicação pelo aluno, por qualquer meio, de mais do que uma emoção possível para a mesma expressão, de acordo com a situação"
   },
   {
    "id": "20-05",
    "item": "20",
-   "texto": "Fazer com o aluno um registo pessoal de emoções, com fotografias dele ou de pessoas que conhece",
+   "texto": "Elaborar com o aluno um registo pessoal de emoções, com fotografias do próprio ou de pessoas que conhece",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "Acordo da família para as fotografias",
-   "comoSaber": "Resultado. O aluno usa o registo para falar de situações",
    "responsavel": "Docente de educação especial",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Uso do registo pelo aluno para falar de situações"
   },
   {
    "id": "20-06",
    "item": "20",
-   "texto": "Ter na sala um apoio visual com emoções, para consultar quando se fala de situações",
+   "texto": "Disponibilizar na sala um apoio visual sobre emoções, para consulta quando se fala de situações",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Resultado. O aluno ou os colegas usam-no para falar do que sentem",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Uso do apoio visual pelo aluno ou pelos colegas para falar do que sentem"
   },
   {
    "id": "20-07",
    "item": "20",
-   "texto": "Os adultos dizerem de forma clara o que estão a sentir, em vez de esperarem que o aluno o perceba pela expressão",
+   "texto": "Explicitar verbalmente as emoções dos adultos nas situações relevantes, sem depender apenas da interpretação de sinais não verbais",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Implementação. Os adultos da turma fazem-no. Resultado. Diminuem os mal-entendidos com os adultos",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "Emoções explicitadas verbalmente pelos adultos da turma nas situações relevantes",
+   "eficacia": "Diminuição dos mal-entendidos entre o aluno e os adultos, por comparação com o registo inicial"
   },
   {
    "id": "20-08",
    "item": "20",
-   "texto": "Explicar à turma que cada pessoa mostra as emoções de forma diferente",
+   "texto": "Explicar à turma que cada pessoa exprime as emoções de forma diferente",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "Acordo do aluno",
-   "comoSaber": "Implementação. A conversa foi feita",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "Conversa com a turma realizada",
+   "eficacia": ""
   },
   {
    "id": "21-01",
    "item": "21",
-   "texto": "Ter disponíveis várias formas de o aluno mostrar como se sente (falar, escrever, desenhar, escolher um cartão)",
+   "texto": "Disponibilizar diferentes formas de o aluno comunicar como se sente (ex.: falar, escrever, desenhar, escolher um cartão)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno tem meios acessíveis e consegue comunicar quando o deseja ou precisa",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "Meios de comunicação disponíveis e acessíveis ao aluno",
+   "eficacia": "Comunicação pelo aluno de como se sente, quando o deseja ou precisa"
   },
   {
    "id": "21-02",
    "item": "21",
-   "texto": "Combinar com o aluno momentos curtos e previsíveis para dizer como está (ex.: de manhã, depois do intervalo), se ele quiser",
+   "texto": "Definir com o aluno, se ele quiser, momentos curtos e previsíveis para comunicar como está (ex.: de manhã, depois do intervalo)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo do aluno",
-   "comoSaber": "Implementação. Os momentos estão combinados. Resultado. O aluno usa-os e diz se lhe servem",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "Momentos definidos com o aluno",
+   "eficacia": "Uso dos momentos pelo aluno e apreciação do aluno sobre a sua utilidade"
   },
   {
    "id": "21-03",
@@ -6847,362 +7054,388 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno usa a escala quando quer dizer como está",
    "responsavel": "Professores, docente de educação especial",
    "consultar": "Aluno",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Uso da escala pelo aluno quando quer comunicar como está"
   },
   {
    "id": "21-04",
    "item": "21",
-   "texto": "Conversar com o aluno a sós, com regularidade, e deixar espaço para ele dizer como se sente",
+   "texto": "Conversar regularmente com o aluno, em privado, e dar-lhe espaço para dizer como se sente",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno consegue comunicar nessas conversas quando o deseja",
    "responsavel": "Docente titular",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Comunicação pelo aluno, nessas conversas, de como se sente, quando o deseja"
   },
   {
    "id": "21-05",
    "item": "21",
-   "texto": "Ensinar palavras ou símbolos para mais emoções do que «contente» e «triste»",
+   "texto": "Ensinar palavras ou símbolos que permitam ao aluno comunicar outras emoções além de «contente» e «triste»",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa as palavras ou os símbolos novos",
    "responsavel": "Docente de educação especial, terapeuta da fala",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Uso das novas palavras ou dos novos símbolos pelo aluno"
   },
   {
    "id": "21-06",
    "item": "21",
-   "texto": "Ter um diário ou um caderno para o aluno escrever ou desenhar como se sente",
+   "texto": "Disponibilizar um diário ou um caderno para o aluno escrever ou desenhar como se sente",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo do aluno",
-   "comoSaber": "Resultado. O aluno usa o diário quando quer",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Uso do diário pelo aluno quando quer"
   },
   {
    "id": "21-07",
    "item": "21",
-   "texto": "Usar com toda a turma uma forma visual comum de falar sobre como cada um está (ex.: cores ou níveis)",
+   "texto": "Usar com toda a turma uma forma visual comum para cada um comunicar como está (ex.: cores ou níveis)",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Implementação. A turma usa a forma combinada",
    "responsavel": "Docente titular",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "Forma visual combinada em uso pela turma",
+   "eficacia": ""
   },
   {
    "id": "21-08",
    "item": "21",
-   "texto": "Criar momentos de grupo para falar de emoções e sentimentos, sem obrigar ninguém a falar",
+   "texto": "Organizar momentos em grupo para falar de emoções e sentimentos, sem obrigar ninguém a falar",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Implementação. Os momentos existem",
    "responsavel": "Docente titular",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "Momentos em grupo organizados e realizados",
+   "eficacia": ""
   },
   {
    "id": "pedir-pausa-ajuda",
    "item": "21",
-   "texto": "Ensinar e ter à mão formas acessíveis de pedir pausa ou ajuda antes de chegar ao limite",
+   "texto": "Ensinar e manter disponíveis formas acessíveis de o aluno pedir uma pausa ou ajuda antes de chegar ao limite",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Implementação. O aluno tem a forma de pedir à mão. Resultado. Pede ajuda ou pausa numa situação real",
    "responsavel": "Docente de educação especial",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "Forma de pedir pausa ou ajuda disponível e acessível ao aluno",
+   "eficacia": "Pedidos de pausa ou ajuda feitos pelo aluno em situações reais"
   },
   {
    "id": "21-10",
    "item": "21",
-   "texto": "Quando for útil para o aluno e ele o desejar, explorar possíveis relações entre as sensações que identifica no corpo, as emoções e as situações em que acontecem, sem pressupor correspondências fixas",
+   "texto": "Explorar, quando for útil para o aluno e ele o desejar, possíveis relações entre as sensações corporais que identifica, as emoções e as situações em que ocorrem, sem pressupor correspondências fixas",
    "finalidade": "Adaptação (exploração e apoio à comunicação). Passa a ensino só quando há um objetivo de aprendizagem explícito",
    "ambito": "Individual",
    "depende": "Preferência do aluno e pertinência confirmada para a situação",
-   "comoSaber": "Resultado. O aluno usa, por qualquer meio, a informação que considera relevante e diz se a atividade lhe é útil",
    "responsavel": "Docente de educação especial, psicólogo",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Uso pelo aluno, por qualquer meio, da informação que considera relevante e apreciação do aluno sobre a utilidade da atividade"
   },
   {
    "id": "25-01",
    "item": "25",
-   "texto": "Combinar com o aluno o que pode fazer nos intervalos e nas esperas, incluindo estar sozinho num sítio calmo, se preferir",
+   "texto": "Definir com o aluno o que pode fazer nos intervalos e nas esperas, incluindo ficar sozinho num espaço calmo, se o preferir",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno diz que os intervalos correm melhor",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Apreciação do aluno sobre o modo como decorrem os intervalos, por comparação com o registo inicial"
   },
   {
    "id": "25-02",
    "item": "25",
-   "texto": "Usar um guião visual com o que o aluno pode fazer no intervalo ou na espera",
+   "texto": "Disponibilizar um guião visual com as atividades que o aluno pode fazer no intervalo ou na espera",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Escolhe uma atividade do guião",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Escolha pelo aluno de uma atividade do guião"
   },
   {
    "id": "25-03",
    "item": "25",
-   "texto": "Ter atividades organizadas, opcionais e acessíveis nos intervalos (ex.: jogos, biblioteca, clube), e rever a acessibilidade das que o aluno quer fazer",
+   "texto": "Disponibilizar nos intervalos atividades organizadas, opcionais e acessíveis (ex.: jogos, biblioteca, clube) e rever a acessibilidade das que o aluno quer frequentar",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "Recursos da escola",
-   "comoSaber": "Implementação. As atividades existem. Resultado. O aluno participa quando quer",
    "responsavel": "Direção",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "Atividades organizadas disponíveis nos intervalos",
+   "eficacia": "Participação do aluno nas atividades, quando o deseja"
   },
   {
    "id": "25-04",
    "item": "25",
-   "texto": "Dar ao aluno uma responsabilidade nos tempos livres, se ele quiser (ex.: apagar o quadro, organizar a biblioteca, regar as plantas)",
+   "texto": "Atribuir ao aluno, se ele quiser, uma responsabilidade nos tempos livres (ex.: apagar o quadro, organizar a biblioteca, regar as plantas)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo do aluno",
-   "comoSaber": "Resultado. Faz a responsabilidade e diz como se sente",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Cumprimento da responsabilidade pelo aluno e apreciação do aluno sobre como se sente"
   },
   {
    "id": "interesse-tempos-livres",
    "item": "25",
-   "texto": "Permitir ao aluno dedicar-se a um interesse seu nos tempos pouco estruturados",
+   "texto": "Permitir que o aluno se dedique a um interesse seu nos tempos pouco estruturados",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno diz que esses tempos correm melhor",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Apreciação do aluno sobre o modo como decorrem esses tempos, por comparação com o registo inicial"
   },
   {
    "id": "25-06",
    "item": "25",
-   "texto": "Organizar as entradas, as saídas e as transições com rotinas previsíveis e apoio visual",
+   "texto": "Organizar as entradas, as saídas e as transições com rotinas previsíveis e apoios visuais",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Resultado. O aluno faz as transições com menos desconforto",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Menor desconforto do aluno nas transições, por comparação com o registo inicial, e apreciação do aluno sobre o desconforto sentido"
   },
   {
    "id": "25-07",
    "item": "25",
-   "texto": "Usar um temporizador visual para mostrar quanto falta numa espera ou numa atividade",
+   "texto": "Usar um temporizador visual para mostrar o tempo que falta numa espera ou numa atividade",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Espera com menos desconforto",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Menor desconforto do aluno nas esperas, por comparação com o registo inicial, e apreciação do aluno sobre o desconforto sentido"
   },
   {
    "id": "25-08",
    "item": "25",
-   "texto": "Ensinar o aluno a organizar o tempo livre, se for um objetivo dele",
+   "texto": "Ensinar o aluno a organizar o tempo livre, se for um objetivo seu",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Organiza sozinho parte do tempo livre",
    "responsavel": "Docente de educação especial",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Organização autónoma, pelo aluno, de parte do tempo livre"
   },
   {
    "id": "26-01",
    "item": "26",
-   "texto": "Comunicar as alterações previstas logo que se conhecem",
+   "texto": "Comunicar as alterações previstas logo que sejam conhecidas",
    "finalidade": "Adaptação",
    "ambito": "Turma",
    "depende": "",
-   "comoSaber": "Implementação. As mudanças são comunicadas com antecedência",
    "responsavel": "Docente titular, professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "Alterações previstas comunicadas com antecedência",
+   "eficacia": ""
   },
   {
    "id": "26-02",
    "item": "26",
-   "texto": "Mostrar as alterações previstas num calendário ou horário visual",
+   "texto": "Apresentar as alterações previstas num calendário ou horário visual",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. A informação sobre a alteração está acessível e o aluno consegue usá-la quando precisa",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "Informação sobre as alterações acessível ao aluno",
+   "eficacia": "Uso da informação pelo aluno quando precisa"
   },
   {
    "id": "26-03",
    "item": "26",
-   "texto": "Preparar com uma história curta, ou com fotografias, as alterações previstas (visitas de estudo, professores substitutos, locais novos)",
+   "texto": "Preparar o aluno para as alterações previstas através de uma história curta ou de fotografias (ex.: visitas de estudo, professores substitutos, locais novos)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Participa na situação nova com menos desconforto",
    "responsavel": "Docente titular, docente de educação especial",
    "consultar": "",
    "pratica": "Narrativas sociais",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Participação do aluno na situação nova com menor desconforto, por comparação com o registo inicial, e apreciação do aluno sobre o desconforto sentido"
   },
   {
    "id": "26-04",
    "item": "26",
-   "texto": "Perante um imprevisto, explicar em poucas palavras o que mudou e o que vem a seguir",
+   "texto": "Explicar em poucas palavras, perante um imprevisto, o que mudou e o que se segue",
    "finalidade": "Adaptação",
    "ambito": "Turma ou individual",
    "depende": "",
-   "comoSaber": "Resultado. Compreende o que mudou, tem o apoio de que precisa e consegue retomar ou reorganizar a participação",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Compreensão pelo aluno do que mudou, apoio ajustado às suas necessidades e retoma ou reorganização da participação"
   },
   {
    "id": "26-05",
    "item": "26",
-   "texto": "Ter preparada com o aluno uma alternativa para quando os planos mudam («plano B»)",
+   "texto": "Preparar com o aluno uma alternativa para quando os planos mudam («plano B»)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa o plano B quando os planos mudam",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Uso do plano B pelo aluno quando os planos mudam"
   },
   {
    "id": "26-06",
    "item": "26",
-   "texto": "Ter à mão, para os dias com mudanças, objetos que acalmam o aluno e uma atividade de que gosta",
+   "texto": "Disponibilizar, nos dias com mudanças, objetos que acalmem o aluno e uma atividade de que goste",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa-os e retoma a atividade",
    "responsavel": "Professores",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Uso dos objetos ou da atividade pelo aluno e retoma da atividade em curso"
   },
   {
    "id": "26-07",
    "item": "26",
-   "texto": "Ter atividades alternativas para as esperas que os imprevistos criam",
+   "texto": "Disponibilizar atividades alternativas para as esperas causadas por imprevistos",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Espera com menos desconforto",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Menor desconforto do aluno nessas esperas, por comparação com o registo inicial, e apreciação do aluno sobre o desconforto sentido"
   },
   {
    "id": "26-08",
    "item": "26",
-   "texto": "Dar ao aluno oportunidade de perguntar sobre as mudanças",
+   "texto": "Dar ao aluno a oportunidade de fazer perguntas sobre as mudanças",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno consegue pedir ou receber esclarecimentos, pelos meios de comunicação que tem",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Esclarecimentos pedidos ou recebidos pelo aluno, pelos meios de comunicação que usa"
   },
   {
    "id": "26-09",
    "item": "26",
-   "texto": "Reconhecer que as mudanças custam ao aluno («Sei que isto mudou. Vamos ver juntos o que vai acontecer»)",
+   "texto": "Reconhecer junto do aluno a dificuldade que as mudanças lhe causam («Sei que isto mudou. Vamos ver juntos o que vai acontecer»)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno retoma a atividade",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Retoma da atividade pelo aluno"
   },
   {
    "id": "26-10",
    "item": "26",
-   "texto": "Permitir mais pausas, ou acesso a um sítio calmo, nos dias com muitas mudanças",
+   "texto": "Permitir mais pausas, ou o acesso a um espaço calmo, nos dias com muitas mudanças",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Haver um sítio calmo disponível",
-   "comoSaber": "Resultado. Volta à atividade depois da pausa",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Regresso do aluno à atividade após a pausa"
   },
   {
    "id": "26-11",
@@ -7211,110 +7444,118 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "Organização da escola",
-   "comoSaber": "Implementação. A equipa tem isto em conta ao planear",
    "responsavel": "Direção, conselho de turma",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "Critério tido em conta pela equipa no planeamento",
+   "eficacia": ""
   },
   {
    "id": "27-01",
    "item": "27",
-   "texto": "Usar os interesses do aluno nos exemplos, nos problemas e nos trabalhos",
+   "texto": "Incluir os interesses do aluno nos exemplos, nos problemas e nos trabalhos propostos",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Os interesses contribuem para a participação ou a aprendizagem nas tarefas, segundo o professor e o aluno",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Contributo dos interesses para a participação ou a aprendizagem nas tarefas, segundo a apreciação dos docentes e do aluno"
   },
   {
    "id": "ligar-conceitos-interesses",
    "item": "27",
-   "texto": "Ligar os conceitos aos interesses e às experiências do aluno, com exemplos e comparações do que ele conhece",
+   "texto": "Relacionar os conceitos com os interesses e as experiências do aluno, com exemplos e comparações retirados do que conhece",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa o conceito ao falar do seu interesse ou de outra situação",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Uso do conceito pelo aluno ao falar do seu interesse ou de outra situação"
   },
   {
    "id": "27-03",
    "item": "27",
-   "texto": "Usar o tema como ponte para conversar com colegas que partilham o interesse",
+   "texto": "Usar o tema de interesse como ponte para conversas com colegas que partilham esse interesse",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Conversa com colegas sobre o tema e diz como correu",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Conversas do aluno com colegas sobre o tema e apreciação do aluno sobre como correram"
   },
   {
    "id": "27-04",
    "item": "27",
-   "texto": "Combinar momentos do dia para o interesse, como descanso, e mostrá-los no horário visual",
+   "texto": "Definir com o aluno momentos do dia dedicados ao interesse, como descanso, e assinalá-los no horário visual",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno diz que os momentos contribuem para o seu bem-estar, conforme o objetivo escolhido",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Apreciação do aluno sobre o contributo desses momentos para o seu bem-estar, de acordo com o objetivo escolhido"
   },
   {
    "id": "interesse-tempos-livres",
    "item": "27",
-   "texto": "Permitir ao aluno dedicar-se a um interesse seu nos tempos pouco estruturados",
+   "texto": "Permitir que o aluno se dedique a um interesse seu nos tempos pouco estruturados",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno diz que esses tempos correm melhor",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Apreciação do aluno sobre o modo como decorrem esses tempos, por comparação com o registo inicial"
   },
   {
    "id": "aviso-fim-atividade",
    "item": "27",
-   "texto": "Avisar antes de terminar uma atividade e usar um temporizador visual",
+   "texto": "Informar antecipadamente o aluno sobre o fim de uma atividade e usar um temporizador visual",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Muda de atividade com menos desconforto",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Menor desconforto do aluno nas mudanças de atividade, por comparação com o registo inicial, e apreciação do aluno sobre o desconforto sentido"
   },
   {
    "id": "27-07",
    "item": "27",
-   "texto": "Quando há dificuldades concretas em conversas sobre outros temas, combinar com o aluno formas de apoiar a alternância e a continuidade da conversa, mantendo oportunidades de partilhar os seus interesses",
+   "texto": "Definir com o aluno, quando há dificuldades concretas em conversas sobre outros temas, formas de apoiar a alternância e a continuidade da conversa, mantendo oportunidades para partilhar os seus interesses",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Participa em conversas sobre outros temas e continua a ter ocasiões para partilhar os interesses",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Participação do aluno em conversas sobre outros temas e manutenção de ocasiões para partilhar os seus interesses"
   },
   {
    "id": "interesses-atividades-colegas",
@@ -7323,54 +7564,58 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Participa nas atividades ligadas aos interesses e diz como correu",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "emocoes-rotinas"
+   "area": "emocoes-rotinas",
+   "implementacao": "",
+   "eficacia": "Participação do aluno nas atividades ligadas aos seus interesses e apreciação do aluno sobre como correram"
   },
   {
    "id": "28-01",
    "item": "28",
-   "texto": "Usar exemplos concretos, materiais para manipular e imagens para apresentar os conceitos",
+   "texto": "Usar exemplos concretos, materiais manipuláveis e imagens na apresentação dos conceitos",
    "finalidade": "Adaptação",
    "ambito": "Turma ou individual",
    "depende": "",
-   "comoSaber": "Resultado. Compreende os conceitos trabalhados com menos mediação individual",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Compreensão dos conceitos trabalhados com menos mediação individual, por comparação com o registo inicial"
   },
   {
    "id": "ligar-conceitos-interesses",
    "item": "28",
-   "texto": "Ligar os conceitos aos interesses e às experiências do aluno, com exemplos e comparações do que ele conhece",
+   "texto": "Relacionar os conceitos com os interesses e as experiências do aluno, com exemplos e comparações retirados do que conhece",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa o conceito ao falar do seu interesse ou de outra situação",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Uso do conceito pelo aluno quando fala do seu interesse ou de outra situação"
   },
   {
    "id": "28-03",
    "item": "28",
-   "texto": "Verificar a compreensão durante a explicação, pedindo ao aluno que explique, mostre ou dê um exemplo",
+   "texto": "Verificar a compreensão ao longo da explicação, pedindo ao aluno que explique, mostre ou dê um exemplo",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Os mal-entendidos são vistos mais cedo",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Identificação dos mal-entendidos numa fase mais precoce da explicação"
   },
   {
    "id": "28-04",
@@ -7379,96 +7624,103 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Turma ou individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa o organizador para explicar o conceito",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Uso do organizador pelo aluno para explicar o conceito"
   },
   {
    "id": "28-05",
    "item": "28",
-   "texto": "Dividir os conceitos complexos em partes mais pequenas, ensinadas por ordem",
+   "texto": "Dividir os conceitos complexos em partes mais pequenas, ensinadas de forma sequencial",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Compreende cada parte antes de passar à seguinte",
    "responsavel": "Professores, docente de educação especial",
    "consultar": "",
    "pratica": "Análise de tarefas",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Compreensão de cada parte antes da passagem à seguinte"
   },
   {
    "id": "28-06",
    "item": "28",
-   "texto": "Ensinar o vocabulário dos conceitos, com definições concretas e exemplos",
+   "texto": "Ensinar o vocabulário associado aos conceitos, com definições concretas e exemplos",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa o vocabulário com o sentido certo",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Uso do vocabulário pelo aluno com o sentido correto"
   },
   {
    "id": "28-07",
    "item": "28",
-   "texto": "Permitir que o aluno mostre o que compreendeu de outras formas (visual, prática), e não só pela fala ou pela escrita",
+   "texto": "Permitir que o aluno demonstre o que compreendeu por outros meios (ex.: visuais ou práticos), e não apenas pela oralidade ou pela escrita",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Mostra o que compreendeu pela forma combinada",
    "responsavel": "Professores, conselho de turma",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Demonstração da compreensão pelo meio acordado"
   },
   {
    "id": "29-01",
    "item": "29",
-   "texto": "Perceber com o aluno o que torna a tarefa difícil e o que o faria continuar",
+   "texto": "Identificar, com a participação do aluno, o que torna a tarefa difícil e o que o levaria a continuar",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Fica registado o que o aluno diz",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "Registo da perspetiva do aluno sobre o que torna a tarefa difícil e o que o levaria a continuar",
+   "eficacia": ""
   },
   {
    "id": "29-02",
    "item": "29",
-   "texto": "Estar atento aos primeiros sinais de dificuldade (desistir depressa, ficar parado a olhar) e oferecer ajuda antes de o aluno deixar a tarefa",
+   "texto": "Observar os sinais iniciais de dificuldade (ex.: desistir rapidamente, ficar parado a olhar) e disponibilizar ajuda antes de o aluno abandonar a tarefa",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno aceita a ajuda e continua a tarefa",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Aceitação da ajuda pelo aluno e continuidade na tarefa"
   },
   {
    "id": "verificacoes-discretas",
    "item": "29",
-   "texto": "Fazer verificações regulares e discretas de como está a correr a tarefa, sem expor o aluno",
+   "texto": "Acompanhar regularmente e de forma discreta a realização da tarefa, sem expor o aluno",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. As dificuldades são vistas antes de o aluno deixar a tarefa",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Identificação das dificuldades antes de o aluno abandonar a tarefa"
   },
   {
    "id": "29-04",
@@ -7477,390 +7729,418 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Conclui mais passos da tarefa",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Passos da tarefa concluídos, por comparação com o registo inicial"
   },
   {
    "id": "29-05",
    "item": "29",
-   "texto": "Dar modelos do trabalho, exemplos visuais ou guias passo a passo",
+   "texto": "Disponibilizar modelos do trabalho, exemplos visuais ou guias passo a passo",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa o modelo e continua a tarefa",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Uso do modelo pelo aluno e continuidade na tarefa"
   },
   {
    "id": "reconhecer-dificuldade",
    "item": "29",
-   "texto": "Reconhecer a dificuldade quando o aluno a mostra («Esta tarefa é difícil. Vamos ver juntos»)",
+   "texto": "Reconhecer a dificuldade quando o aluno a manifesta (ex.: «Esta tarefa é difícil. Vamos ver juntos»)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. O aluno aceita a ajuda e continua",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Aceitação da ajuda pelo aluno e continuidade na tarefa"
   },
   {
    "id": "29-07",
    "item": "29",
-   "texto": "Usar reforço ligado aos interesses do aluno e escolhido com ele, em vez de sistemas de recompensa iguais para todos",
+   "texto": "Usar reforço associado aos interesses do aluno e escolhido com a sua participação, em vez de sistemas de recompensa iguais para todos",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo do aluno",
-   "comoSaber": "Resultado. Conclui mais tarefas e diz se o reforço lhe interessa",
    "responsavel": "Professores, docente de educação especial",
    "consultar": "Aluno, família",
    "pratica": "Reforço",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Tarefas concluídas, por comparação com o registo inicial, e apreciação do aluno sobre o interesse do reforço"
   },
   {
    "id": "instrucoes-passo-a-passo",
    "item": "30a",
-   "texto": "Dar as instruções um passo de cada vez e confirmar o primeiro antes de dar o seguinte",
+   "texto": "Apresentar as instruções um passo de cada vez e verificar que o aluno realizou o primeiro passo antes de apresentar o seguinte",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Começa as tarefas com menos lembretes",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Início das tarefas com menos lembretes"
   },
   {
    "id": "30a-02",
    "item": "30a",
-   "texto": "Mostrar um exemplo do resultado final, para o aluno saber o que se espera",
+   "texto": "Mostrar um exemplo do resultado final, para que o aluno saiba o que se espera",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Começa a tarefa sem perguntar o que tem de fazer",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Início da tarefa sem necessidade de perguntar o que tem de fazer"
   },
   {
    "id": "tarefa-dividida",
    "item": "30a",
-   "texto": "Dar a tarefa dividida em passos, por escrito ou com imagens",
+   "texto": "Apresentar a tarefa dividida em passos, por escrito ou com imagens",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Começa pelo primeiro passo sem ajuda",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Análise de tarefas",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Início do primeiro passo sem ajuda"
   },
   {
    "id": "30a-04",
    "item": "30a",
-   "texto": "Fazer com o aluno o primeiro passo da tarefa, e retirar essa ajuda aos poucos",
+   "texto": "Realizar com o aluno o primeiro passo da tarefa e retirar essa ajuda de forma gradual",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Começa as tarefas com menos ajuda do adulto",
    "responsavel": "Professores, docente de educação especial",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Início das tarefas com menos ajuda do adulto, por comparação com o registo inicial"
   },
   {
    "id": "tarefa-dividida",
    "item": "30b",
-   "texto": "Dar a tarefa dividida em passos, por escrito ou com imagens",
+   "texto": "Apresentar a tarefa dividida em passos, por escrito ou com imagens",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Conclui mais passos da tarefa",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Análise de tarefas",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Passos da tarefa concluídos, por comparação com o registo inicial"
   },
   {
    "id": "30b-02",
    "item": "30b",
-   "texto": "Combinar pausas curtas entre as partes da tarefa",
+   "texto": "Combinar com o aluno pausas curtas entre as partes da tarefa",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Volta à tarefa depois de cada pausa",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Regresso à tarefa após cada pausa"
   },
   {
    "id": "ensinar-lista-passos",
    "item": "30b",
-   "texto": "Ensinar o aluno a usar a lista dos passos, retirando a ajuda aos poucos",
+   "texto": "Ensinar o aluno a usar a lista dos passos, retirando a ajuda de forma gradual",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "O aluno já tem a lista ou a tarefa dividida em passos",
-   "comoSaber": "Resultado. Usa a lista com menos ajuda do adulto",
    "responsavel": "Docente de educação especial",
    "consultar": "Aluno",
    "pratica": "Autogestão",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Uso da lista com menos ajuda do adulto"
   },
   {
    "id": "31-01",
    "item": "31",
-   "texto": "Rever com o aluno, no fim do dia, o que precisa de levar no dia seguinte",
+   "texto": "Rever com o aluno, no final do dia, o material necessário para o dia seguinte",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Traz o material com menos falhas",
    "responsavel": "Docente titular",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Material trazido com menos falhas, por comparação com o registo inicial"
   },
   {
    "id": "31-02",
    "item": "31",
-   "texto": "Usar uma lista visual do material de cada dia ou de cada disciplina",
+   "texto": "Usar uma lista visual do material necessário em cada dia ou em cada disciplina",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Prepara o material com a lista e menos ajuda",
    "responsavel": "Docente titular",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Preparação do material com apoio da lista e com menos ajuda do adulto"
   },
   {
    "id": "31-03",
    "item": "31",
-   "texto": "Organizar o material com cores e um lugar fixo e assinalado para cada coisa",
+   "texto": "Organizar o material com cores e com um lugar fixo e identificado para cada objeto",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Encontra o material sem pedir ajuda",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Localização do material pelo aluno sem necessidade de pedir ajuda"
   },
   {
    "id": "32a-01",
    "item": "32a",
-   "texto": "Avisar quando passou metade do tempo e quando o fim está perto",
+   "texto": "Sinalizar o momento em que decorreu metade do tempo e a aproximação do final",
    "finalidade": "Adaptação",
    "ambito": "Turma ou individual",
    "depende": "",
-   "comoSaber": "Resultado. Ajusta o ritmo depois dos avisos",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Ajuste do ritmo de trabalho após os avisos"
   },
   {
    "id": "32a-02",
    "item": "32a",
-   "texto": "Usar um temporizador visual que mostre o tempo que falta",
+   "texto": "Usar um temporizador visual que mostre o tempo restante",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Acompanha o tempo com o temporizador e menos avisos do adulto",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Acompanhamento do tempo com o temporizador e com menos avisos do adulto"
   },
   {
    "id": "32b-01",
    "item": "32b",
-   "texto": "Dividir os trabalhos longos em etapas com datas, num calendário visual",
+   "texto": "Estruturar os trabalhos mais extensos em etapas, com prazos intermédios apresentados num calendário visual",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Cumpre mais etapas nas datas combinadas",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Etapas concluídas nos prazos acordados e nível de apoio necessário, por comparação com o registo inicial"
   },
   {
    "id": "32b-02",
    "item": "32b",
-   "texto": "Combinar com a família uma agenda visual partilhada para os trabalhos de casa e os prazos",
+   "texto": "Definir com a família uma agenda visual partilhada para os trabalhos de casa e os prazos",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo da família",
-   "comoSaber": "Implementação. A agenda existe. Resultado. Os prazos são cumpridos com menos falhas",
    "responsavel": "Docente titular",
    "consultar": "Família",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "Agenda visual partilhada elaborada e disponível para a escola e para a família",
+   "eficacia": "Cumprimento dos prazos com menos falhas, por comparação com o registo inicial"
   },
   {
    "id": "32b-03",
    "item": "32b",
-   "texto": "Fazer o plano de etapas com o aluno e retirar a ajuda aos poucos",
+   "texto": "Elaborar o plano de etapas com o aluno e retirar a ajuda de forma gradual",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Faz partes do plano sozinho",
    "responsavel": "Docente titular, docente de educação especial",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Elaboração autónoma de partes do plano pelo aluno"
   },
   {
    "id": "33a-01",
    "item": "33a",
-   "texto": "Dar mais tempo para as tarefas escritas",
+   "texto": "Conceder tempo adicional para as tarefas escritas",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Termina os registos no tempo dado",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Conclusão dos registos no tempo concedido"
   },
   {
    "id": "33a-02",
    "item": "33a",
-   "texto": "Reduzir a quantidade de escrita à mão, centrando a tarefa no que é essencial",
+   "texto": "Reduzir a quantidade de escrita manual, centrando a tarefa no essencial",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Faz os registos essenciais com menos ajuda",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Realização dos registos essenciais com menos ajuda"
   },
   {
    "id": "33a-03",
    "item": "33a",
-   "texto": "Dar os apontamentos já escritos, em vez de pedir sempre que copie do quadro",
+   "texto": "Disponibilizar os apontamentos já escritos, em vez de pedir sempre a cópia do quadro",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Tem os apontamentos completos e usa o tempo para a tarefa",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Apontamentos completos e uso do tempo na realização da tarefa"
   },
   {
    "id": "33a-04",
    "item": "33a",
-   "texto": "Usar folhas com espaços maiores e linhas guia, e instrumentos de escrita adaptados (ex.: lápis triangulares, grips)",
+   "texto": "Disponibilizar folhas com espaços maiores e linhas guia, e instrumentos de escrita adaptados (ex.: lápis triangulares, grips)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Escreve com menos cansaço e mais legibilidade",
    "responsavel": "Professores, docente de educação especial",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Escrita com menos sinais de cansaço e maior legibilidade"
   },
   {
    "id": "33a-05",
    "item": "33a",
-   "texto": "Permitir usar o computador ou o tablet na maior parte da escrita",
+   "texto": "Permitir o uso do computador ou do tablet na maior parte da escrita",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Equipamento disponível",
-   "comoSaber": "Implementação. O aluno tem o equipamento. Resultado. Faz os registos no computador sem ajuda",
    "responsavel": "Docente titular, conselho de turma",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "Equipamento disponível para o aluno",
+   "eficacia": "Realização dos registos no equipamento sem ajuda"
   },
   {
    "id": "33a-06",
    "item": "33a",
-   "texto": "Permitir usar programas de ditado (voz para texto), quando o aluno o preferir",
+   "texto": "Permitir o uso de programas de ditado (conversão de voz em texto), quando o aluno o preferir",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Equipamento disponível",
-   "comoSaber": "Resultado. Faz os registos por ditado",
    "responsavel": "Docente de educação especial",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Realização dos registos por ditado"
   },
   {
    "id": "33a-07",
    "item": "33a",
-   "texto": "Aceitar respostas orais, demonstrações práticas, apresentações ou vídeos em vez de texto escrito",
+   "texto": "Aceitar respostas orais, demonstrações práticas, apresentações ou vídeos em alternativa ao texto escrito",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Mostra o que sabe pela forma combinada",
    "responsavel": "Professores, conselho de turma",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Demonstração das aprendizagens pelo meio acordado"
   },
   {
    "id": "33b-01",
    "item": "33b",
-   "texto": "Dar mais tempo para as tarefas manuais",
+   "texto": "Conceder tempo adicional para as tarefas manuais",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Termina as tarefas manuais no tempo dado",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Conclusão das tarefas manuais no tempo concedido"
   },
   {
    "id": "33b-02",
    "item": "33b",
-   "texto": "Usar materiais adaptados (ex.: tesouras de mola, cola em bastão)",
+   "texto": "Disponibilizar materiais adaptados (ex.: tesouras de mola, cola em bastão)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Faz a tarefa com o material com menos ajuda",
    "responsavel": "Professores",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Realização da tarefa com o material adaptado e com menos ajuda"
   },
   {
    "id": "33b-03",
@@ -7869,446 +8149,689 @@ const CONTEUDO = {
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Conclui mais passos sem ajuda física",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "Análise de tarefas",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Passos concluídos sem ajuda física, por comparação com o registo inicial"
   },
   {
    "id": "33b-04",
    "item": "33b",
-   "texto": "Usar materiais para manipular na matemática, em vez de pedir só registos escritos",
+   "texto": "Usar materiais manipuláveis na matemática, em vez de pedir apenas registos escritos",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Faz as tarefas de matemática com os materiais",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "",
+   "eficacia": "Realização das tarefas de matemática com os materiais manipuláveis"
   },
   {
    "id": "33b-05",
    "item": "33b",
-   "texto": "Pedir orientação ao terapeuta ocupacional, com o acordo da família",
+   "texto": "Solicitar orientação ao terapeuta ocupacional, com o acordo da família",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "Acordo da família",
-   "comoSaber": "Implementação. O pedido foi feito",
    "responsavel": "Docente de educação especial",
    "consultar": "Família, terapeuta ocupacional",
    "pratica": "",
    "bloco": "",
-   "area": "aprendizagem"
+   "area": "aprendizagem",
+   "implementacao": "Pedido de orientação feito ao terapeuta ocupacional",
+   "eficacia": ""
   },
   {
    "id": "34a-01",
    "item": "34a",
-   "texto": "Lembrar o aluno de ir à casa de banho em momentos previsíveis (ex.: antes do intervalo, depois do almoço)",
+   "texto": "Lembrar o aluno de ir à casa de banho em momentos previsíveis da rotina (ex.: antes do intervalo, depois do almoço)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Vai à casa de banho nos momentos combinados e há menos situações difíceis",
    "responsavel": "Docente titular, assistentes operacionais",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "",
+   "eficacia": "Idas à casa de banho nos momentos acordados e redução das situações difíceis, por comparação com o registo inicial"
   },
   {
    "id": "34a-02",
    "item": "34a",
-   "texto": "Garantir que o aluno sabe onde fica a casa de banho e tem uma forma acessível e discreta de dizer que precisa de ir (ex.: um cartão ou um gesto combinado)",
+   "texto": "Assegurar que o aluno conhece a localização da casa de banho e dispõe de uma forma acessível e discreta de comunicar que precisa de ir (ex.: um cartão ou um gesto combinado)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Vai à casa de banho quando precisa, sem esperar",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "",
+   "eficacia": "Idas à casa de banho sempre que o aluno precisa, sem ter de esperar"
   },
   {
    "id": "familia-mesmas-palavras",
    "item": "34a",
-   "texto": "Combinar com a família as mesmas palavras, sinais e passos usados em casa",
+   "texto": "Acordar com a família o uso, na escola, das mesmas palavras, sinais e passos adotados em casa",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo da família",
-   "comoSaber": "Implementação. As palavras e os sinais estão combinados",
    "responsavel": "Docente titular",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "Palavras e sinais acordados com a família",
+   "eficacia": ""
   },
   {
    "id": "34a-04",
    "item": "34a",
-   "texto": "Definir quem acompanha o aluno à casa de banho e como se preserva a sua privacidade",
+   "texto": "Definir quem acompanha o aluno à casa de banho e de que forma se preserva a sua privacidade",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Organização dos assistentes operacionais",
-   "comoSaber": "Implementação. Está definido quem acompanha e como",
    "responsavel": "Direção, docente titular",
    "consultar": "Família, assistentes operacionais",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "Pessoa responsável pelo acompanhamento e forma de o realizar definidas",
+   "eficacia": ""
   },
   {
    "id": "34b-01",
    "item": "34b",
-   "texto": "Ter uma sequência visual dos passos (ex.: limpar-se, puxar o autoclismo, lavar as mãos), afixada ou num cartão do aluno",
+   "texto": "Disponibilizar uma sequência visual dos passos da rotina de higiene (ex.: limpar-se, puxar o autoclismo, lavar as mãos), afixada ou num cartão individual do aluno",
    "finalidade": "Adaptação",
    "ambito": "Contexto ou individual",
    "depende": "Numa casa de banho partilhada, ver se a sequência afixada é apropriada e não expõe o aluno. Se não for, usar um cartão individual **[revista]**",
-   "comoSaber": "Resultado. Faz os passos com menos lembretes",
    "responsavel": "Docente titular",
    "consultar": "Assistentes operacionais",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "",
+   "eficacia": "Realização dos passos com menos lembretes, por comparação com o registo inicial"
   },
   {
    "id": "34b-02",
    "item": "34b",
-   "texto": "Ensinar a rotina passo a passo, retirando a ajuda aos poucos",
+   "texto": "Ensinar a rotina de higiene passo a passo, retirando a ajuda de forma gradual",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Faz mais passos sozinho",
    "responsavel": "Docente de educação especial",
    "consultar": "Família, assistentes operacionais",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "",
+   "eficacia": "Passos realizados sem ajuda, por comparação com o registo inicial"
   },
   {
    "id": "familia-mesmas-palavras",
    "item": "34b",
-   "texto": "Combinar com a família as mesmas palavras, sinais e passos usados em casa",
+   "texto": "Acordar com a família o uso, na escola, das mesmas palavras, sinais e passos adotados em casa",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo da família",
-   "comoSaber": "Implementação. Os passos estão combinados",
    "responsavel": "Docente titular",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "Passos acordados com a família",
+   "eficacia": ""
   },
   {
    "id": "34b-04",
    "item": "34b",
-   "texto": "Definir quem ajuda o aluno na rotina de higiene, quando é preciso, e como se preserva a sua privacidade",
+   "texto": "Definir quem apoia o aluno na rotina de higiene, quando necessário, e de que forma se preserva a sua privacidade",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Organização dos assistentes operacionais",
-   "comoSaber": "Implementação. Está definido quem ajuda e como",
    "responsavel": "Direção, docente titular",
    "consultar": "Família, assistentes operacionais",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "Pessoa responsável pelo apoio e forma de o prestar definidas",
+   "eficacia": ""
   },
   {
    "id": "34b-05",
    "item": "34b",
-   "texto": "Permitir usar uma casa de banho mais calma, se o ruído dos secadores ou do grupo perturbar o aluno",
+   "texto": "Permitir o uso de uma casa de banho mais calma, se o ruído dos secadores ou do grupo perturbar o aluno",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Haver uma casa de banho disponível",
-   "comoSaber": "Resultado. Faz a rotina com menos desconforto",
    "responsavel": "Direção",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "",
+   "eficacia": "Realização da rotina de higiene com menos desconforto, segundo a observação e a apreciação do aluno"
   },
   {
    "id": "35a-01",
    "item": "35a",
-   "texto": "Ensinar passo a passo a usar os talheres, com uma sequência visual",
+   "texto": "Ensinar passo a passo o uso dos talheres, com apoio de uma sequência visual",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Usa os talheres com menos ajuda",
    "responsavel": "Docente de educação especial",
    "consultar": "Família, assistentes operacionais",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "",
+   "eficacia": "Uso dos talheres com menos ajuda, por comparação com o registo inicial"
   },
   {
    "id": "cantina-informar-ajuda",
    "item": "35a",
-   "texto": "Informar os adultos da cantina da ajuda de que o aluno precisa e de como a dar",
+   "texto": "Informar os adultos da cantina sobre a ajuda de que o aluno precisa e a forma de a prestar",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "",
-   "comoSaber": "Implementação. Os adultos da cantina sabem",
    "responsavel": "Docente titular",
    "consultar": "Assistentes operacionais, serviço de refeições",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "Adultos da cantina informados sobre a ajuda de que o aluno precisa e a forma de a prestar",
+   "eficacia": ""
   },
   {
    "id": "35a-03",
    "item": "35a",
-   "texto": "Usar talheres adaptados, se ajudarem o aluno",
+   "texto": "Usar talheres adaptados, se forem úteis para o aluno",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Orientação do terapeuta ocupacional, quando a há",
-   "comoSaber": "Resultado. Come com os talheres adaptados com menos ajuda",
    "responsavel": "Docente de educação especial",
    "consultar": "Família, terapeuta ocupacional",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "",
+   "eficacia": "Uso dos talheres adaptados durante a refeição com menos ajuda, por comparação com o registo inicial"
   },
   {
    "id": "35b-01",
    "item": "35b",
-   "texto": "Ensinar passo a passo a abrir as embalagens mais habituais, com uma sequência visual",
+   "texto": "Ensinar passo a passo a abrir as embalagens mais habituais, com apoio de uma sequência visual",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Abre mais embalagens sozinho",
    "responsavel": "Docente de educação especial",
    "consultar": "Família",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "",
+   "eficacia": "Embalagens abertas sem ajuda, por comparação com o registo inicial"
   },
   {
    "id": "35b-02",
    "item": "35b",
-   "texto": "Combinar com a família embalagens mais fáceis de abrir, para o que o aluno traz de casa",
+   "texto": "Acordar com a família o uso de embalagens mais fáceis de abrir nos alimentos que o aluno traz de casa",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo da família",
-   "comoSaber": "Resultado. O aluno abre as embalagens que traz",
    "responsavel": "Docente titular",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "",
+   "eficacia": "Embalagens trazidas de casa abertas pelo próprio aluno"
   },
   {
    "id": "35b-03",
    "item": "35b",
-   "texto": "Pedir ao serviço de refeições embalagens mais fáceis de abrir, ou que as abram ao servir, quando são fornecidas pela escola",
+   "texto": "Solicitar ao serviço de refeições embalagens mais fáceis de abrir, ou a sua abertura no momento de servir, quando são fornecidas pela escola",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "Organização do serviço de refeições",
-   "comoSaber": "Implementação. O serviço de refeições ajustou as embalagens ou a forma de servir",
    "responsavel": "Direção, docente titular",
    "consultar": "Serviço de refeições",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "Embalagens ou forma de servir ajustadas pelo serviço de refeições",
+   "eficacia": ""
   },
   {
    "id": "cantina-informar-ajuda",
    "item": "35b",
-   "texto": "Informar os adultos da cantina da ajuda de que o aluno precisa e de como a dar",
+   "texto": "Informar os adultos da cantina sobre a ajuda de que o aluno precisa e a forma de a prestar",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "",
-   "comoSaber": "Implementação. Os adultos da cantina sabem",
    "responsavel": "Docente titular",
    "consultar": "Assistentes operacionais, serviço de refeições",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "Adultos da cantina informados sobre a ajuda de que o aluno precisa e a forma de a prestar",
+   "eficacia": ""
   },
   {
    "id": "36-01",
    "item": "36",
-   "texto": "Perguntar ao aluno e à família se há na escola opções que ele come",
+   "texto": "Perguntar ao aluno e à família se existem na escola opções alimentares que o aluno come",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Na revisão, o item já tem resposta",
    "responsavel": "Docente titular",
    "consultar": "Aluno, família",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "Item com resposta no momento da revisão",
+   "eficacia": ""
   },
   {
    "id": "36-02",
    "item": "36",
-   "texto": "Combinar com a família e com a cozinha alternativas aceitáveis para os dias em que o aluno não come o que é servido",
+   "texto": "Acordar com a família e com a cozinha alternativas aceitáveis para os dias em que o aluno não come o que é servido",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "Recursos da cantina",
-   "comoSaber": "Implementação. A alternativa está combinada. Resultado. O aluno faz a refeição nos dias combinados",
    "responsavel": "Direção, docente titular",
    "consultar": "Família, serviço de refeições",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "Alternativa acordada com a família e com a cozinha",
+   "eficacia": "Refeição feita pelo aluno nos dias acordados"
   },
   {
    "id": "36-03",
    "item": "36",
-   "texto": "Informar os adultos da cantina das alternativas alimentares combinadas",
+   "texto": "Informar os adultos da cantina sobre as alternativas alimentares acordadas",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "",
-   "comoSaber": "Implementação. Os adultos da cantina conhecem a alternativa",
    "responsavel": "Docente titular",
    "consultar": "Serviço de refeições, assistentes operacionais",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "Adultos da cantina informados sobre a alternativa acordada",
+   "eficacia": ""
   },
   {
    "id": "36-04",
    "item": "36",
-   "texto": "Avisar com antecedência o que vai ser servido",
+   "texto": "Informar antecipadamente o aluno e a família sobre as refeições que vão ser servidas",
    "finalidade": "Adaptação",
    "ambito": "Contexto",
    "depende": "",
-   "comoSaber": "Implementação. O aluno e a família têm a ementa",
    "responsavel": "Docente titular",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "Ementa disponibilizada ao aluno e à família",
+   "eficacia": ""
   },
   {
    "id": "cantina-ambiente",
    "item": "36",
-   "texto": "Identificar com o aluno uma forma de fazer a refeição num ambiente mais calmo (um lugar fixo e mais calmo, ou outro horário)",
+   "texto": "Definir, com a participação do aluno, condições para a realização das refeições num ambiente com menos ruído e menos pessoas (ex.: um lugar fixo e mais calmo, ou outro horário)",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Haver um lugar ou um horário mais calmo",
-   "comoSaber": "Resultado. O aluno diz que se sente melhor e faz a refeição",
    "responsavel": "Docente titular",
    "consultar": "Aluno, serviço de refeições",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "",
+   "eficacia": "Refeição feita pelo aluno e apreciação do próprio sobre como se sente nesse ambiente, por comparação com a situação anterior"
   },
   {
    "id": "36-06",
    "item": "36",
-   "texto": "Quando a alimentação na escola está a afetar o bem-estar ou a participação do aluno, conversar com a família sobre a eventual necessidade de articular as adaptações da escola com os profissionais de saúde que o acompanham",
+   "texto": "Conversar com a família sobre a eventual necessidade de articular as adaptações da escola com os profissionais de saúde que acompanham o aluno, quando a alimentação na escola afeta o seu bem-estar ou a sua participação",
    "finalidade": "Averiguação",
    "ambito": "Individual",
    "depende": "Acordo da família",
-   "comoSaber": "Fica registado o que se combinou",
    "responsavel": "Docente titular ou equipa que acompanha o aluno",
    "consultar": "Aluno, família e, com o acordo da família, os profissionais de saúde",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "Registo do que foi acordado com a família",
+   "eficacia": ""
   },
   {
    "id": "37-01",
    "item": "37",
-   "texto": "Dar mais tempo para vestir e despir nas saídas, nas idas ao recreio e nas mudanças de roupa",
+   "texto": "Dar ao aluno mais tempo para se vestir e despir nas saídas, nas idas ao recreio e nas mudanças de roupa",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Tem tempo suficiente para se vestir ou despir sem pressa (observação e o que o aluno diz)",
    "responsavel": "Professores, assistentes operacionais",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "",
+   "eficacia": "Tempo suficiente para o aluno se vestir ou despir sem pressa, segundo a observação e a apreciação do aluno"
   },
   {
    "id": "37-02",
    "item": "37",
-   "texto": "Usar uma sequência visual para vestir e despir o casaco ou preparar a mochila",
+   "texto": "Disponibilizar uma sequência visual dos passos para vestir e despir o casaco ou preparar a mochila",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Faz os passos com menos ajuda",
    "responsavel": "Docente titular",
    "consultar": "Família",
    "pratica": "Apoios visuais",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "",
+   "eficacia": "Realização dos passos com menos ajuda, por comparação com o registo inicial"
   },
   {
    "id": "37-03",
    "item": "37",
-   "texto": "Ajustar a ajuda à evolução do aluno, retirando-a quando deixar de ser necessária",
+   "texto": "Ajustar a ajuda à evolução do aluno e retirá-la quando deixar de ser necessária",
    "finalidade": "Ensino",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Faz mais passos sozinho",
    "responsavel": "Docente titular, assistentes operacionais",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "",
+   "eficacia": "Passos realizados sem ajuda, por comparação com o registo inicial"
   },
   {
    "id": "38-01",
    "item": "38",
-   "texto": "Dar ao aluno um mapa ou fotografias dos percursos que faz",
+   "texto": "Disponibilizar ao aluno um mapa ou fotografias dos percursos que realiza",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Faz os percursos com menos indicações",
    "responsavel": "Docente titular",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "",
+   "eficacia": "Realização dos percursos com menos indicações, por comparação com o registo inicial"
   },
   {
    "id": "38-02",
    "item": "38",
-   "texto": "Fazer com o aluno, antes de começarem as aulas ou antes de uma mudança, uma visita aos espaços que vai usar",
+   "texto": "Realizar com o aluno uma visita prévia aos espaços que vai usar, antes do início das aulas ou de uma mudança",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Faz os percursos visitados com menos ajuda",
    "responsavel": "Docente titular",
    "consultar": "Família",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "",
+   "eficacia": "Realização dos percursos visitados com menos ajuda"
   },
   {
    "id": "38-03",
    "item": "38",
-   "texto": "Combinar com um colega que acompanhe o aluno nas primeiras mudanças de sala",
+   "texto": "Acordar com um colega que acompanhe o aluno nas primeiras mudanças de sala",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "Acordo do aluno e do colega",
-   "comoSaber": "Resultado. Faz as mudanças de sala com o apoio combinado e diz como se sente. A ajuda do colega retira-se se e quando fizer sentido para o aluno",
    "responsavel": "Docente titular",
    "consultar": "Aluno",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "",
+   "eficacia": "Realização das mudanças de sala com o apoio acordado e apreciação do aluno sobre como se sente. Retirada do apoio do colega se e quando fizer sentido para o aluno"
   },
   {
    "id": "38-04",
    "item": "38",
-   "texto": "Dar mais tempo nas saídas e nas mudanças de sala",
+   "texto": "Dar ao aluno mais tempo nas saídas e nas mudanças de sala",
    "finalidade": "Adaptação",
    "ambito": "Individual",
    "depende": "",
-   "comoSaber": "Resultado. Chega a tempo às aulas",
    "responsavel": "Professores",
    "consultar": "",
    "pratica": "",
    "bloco": "",
-   "area": "autonomia"
+   "area": "autonomia",
+   "implementacao": "",
+   "eficacia": "Chegada pontual às aulas"
   }
- ]
+ ],
+ "rotulos": {
+  "2": "Compreender expressões não literais (ironias, expressões idiomáticas)",
+  "3": "Iniciar interações para pedir, comentar ou partilhar",
+  "5": "Pedir ajuda quando tem dificuldade numa tarefa",
+  "7": "Integrar-se em atividades com os colegas",
+  "8": "Seguir as regras de jogos e atividades de grupo",
+  "9": "Convívio com colegas nas oportunidades proporcionadas pela escola",
+  "10": "Necessidade de explicitação de regras implícitas",
+  "11": "Desconforto em espaços com muitas pessoas",
+  "12": "Episódios de exclusão, troça ou intimidação por colegas",
+  "13": "Desconforto com determinados sons ou ambientes ruidosos",
+  "14": "Desconforto com luzes intensas ou intermitentes",
+  "15": "Desconforto com determinados tipos de toque ou de contacto físico",
+  "16": "Levantar-se ou movimentar-se com frequência quando se espera que permaneça sentado",
+  "17": "Movimentos ou sons repetitivos",
+  "18": "Situações em que foi difícil perceber se sentia dor, frio ou calor",
+  "19": "Procura repetida de determinadas sensações",
+  "20": "Identificar o que os outros poderão estar a sentir",
+  "21": "Comunicar como se sente",
+  "22": "Cansaço ou mal-estar fora da escola, incluindo episódios de mal-estar intenso, sem sinais observados na escola",
+  "25": "Desconforto nos momentos pouco estruturados",
+  "26": "Desconforto perante alterações à rotina",
+  "27": "Interesses",
+  "28": "Compreender conceitos abstratos",
+  "29": "Interromper ou abandonar as tarefas perante dificuldades",
+  "31": "Localizar e preparar os materiais necessários",
+  "36": "Opções alimentares que consegue e aceita comer na escola",
+  "37": "Vestir-se e despir-se nas rotinas escolares",
+  "38": "Orientar-se nos percursos habituais da escola",
+  "1a": "Seguir instruções orais com dois ou mais passos",
+  "1b": "Compreender as ideias principais das explicações orais",
+  "4a": "Alternar a vez numa conversa",
+  "4b": "Responder de forma relacionada com a intervenção do interlocutor",
+  "4c": "Manter o tema de uma conversa",
+  "6a": "Comunicar necessidades do dia a dia",
+  "6b": "Comunicar dor ou mal-estar",
+  "23a": "Desconforto perante contrariedades",
+  "23b": "Episódios de mal-estar intenso",
+  "24a": "Alteração persistente no cansaço, no bem-estar ou na participação",
+  "24b": "Deixar de realizar atividades anteriormente realizadas",
+  "30a": "Iniciar as tarefas",
+  "30b": "Manter-se na tarefa até a concluir",
+  "32a": "Acompanhar o tempo de uma tarefa",
+  "32b": "Organizar as etapas de trabalhos com prazo",
+  "33a": "Realizar registos manuscritos",
+  "33b": "Manipular os materiais das atividades",
+  "34a": "Reconhecer e comunicar quando precisa de ir à casa de banho",
+  "34b": "Rotina de higiene na casa de banho",
+  "35a": "Usar os talheres",
+  "35b": "Abrir as embalagens"
+ },
+ "frasesCompetencias": {
+  "2": "Compreende expressões não literais (ex.: ironias, expressões idiomáticas)",
+  "3": "Inicia interações para formular pedidos, comentar ou partilhar informação, através da fala ou de outras formas de comunicação",
+  "5": "Pede ajuda quando tem dificuldade numa tarefa, através da fala ou de outras formas de comunicação",
+  "7": "Integra-se em atividades com os colegas quando pretende participar",
+  "8": "Segue as regras de jogos e atividades de grupo",
+  "20": "Identifica o que os outros poderão estar a sentir, a partir da expressão ou da situação",
+  "21": "Comunica como se sente, por palavras, escrita, gestos, imagens ou uma escala",
+  "28": "Compreende conceitos abstratos trabalhados na aula",
+  "31": "Localiza e prepara os materiais necessários às atividades",
+  "37": "Veste-se e despe-se nas rotinas escolares",
+  "38": "Orienta-se nos percursos habituais da escola",
+  "1a": "Segue instruções orais com dois ou mais passos",
+  "1b": "Compreende as ideias principais das explicações orais",
+  "4a": "Alterna a vez numa conversa, através da fala ou de outras formas de comunicação",
+  "4b": "Responde de forma relacionada com a intervenção do interlocutor",
+  "4c": "Mantém o tema de uma conversa",
+  "6a": "Comunica necessidades do dia a dia (ex.: pedir água, ir à casa de banho, fazer uma pausa)",
+  "6b": "Comunica dor ou mal-estar, ou pede ajuda quando se sente mal",
+  "30a": "Inicia as tarefas depois de receber as instruções e o material necessário",
+  "30b": "Mantém-se na tarefa até a concluir, com as pausas previstas",
+  "32a": "Acompanha o tempo de uma tarefa",
+  "32b": "Organiza as etapas de trabalhos com prazo",
+  "33a": "Realiza registos manuscritos",
+  "33b": "Manipula os materiais das atividades",
+  "34a": "Reconhece e comunica quando precisa de ir à casa de banho",
+  "34b": "Realiza a rotina de higiene na casa de banho",
+  "35a": "Usa os talheres nas refeições",
+  "35b": "Abre as embalagens nas refeições"
+ },
+ "descricaoC": {
+  "11": "Manifesta desconforto em espaços com muitas pessoas",
+  "13": "Manifesta desconforto com determinados sons ou ambientes ruidosos",
+  "14": "Manifesta desconforto com luzes intensas ou intermitentes",
+  "15": "Manifesta desconforto com determinados tipos de toque ou de contacto físico",
+  "16": "Levanta-se ou movimenta-se com frequência quando se espera que permaneça sentado",
+  "17": "Realiza movimentos ou sons repetitivos",
+  "19": "Procura repetidamente determinadas sensações",
+  "25": "Manifesta desconforto nos momentos pouco estruturados",
+  "26": "Manifesta desconforto perante alterações à rotina",
+  "23a": "Manifesta desconforto em situações de contrariedade"
+ },
+ "descricaoP": {
+  "9": {
+   "Às vezes": "Convive com colegas apenas em algumas das oportunidades proporcionadas pela escola",
+   "Não": "Não convive com colegas nas oportunidades proporcionadas pela escola"
+  },
+  "10": {
+   "Sim": "Necessita de explicitação das regras implícitas para participar",
+   "Às vezes": "Necessita, por vezes, de explicitação das regras implícitas para participar"
+  },
+  "12": {
+   "Sim": "Foram observados ou referidos episódios de exclusão, troça ou intimidação por colegas"
+  },
+  "18": {
+   "Sim": "Ocorreram situações em que foi difícil perceber se o aluno sentia dor, frio ou calor"
+  },
+  "22": {
+   "Sim": "Foram referidos cansaço ou mal-estar fora da escola, incluindo episódios de mal-estar intenso, sem sinais observados na escola"
+  },
+  "29": {
+   "Sim": "Interrompe ou abandona as tarefas quando encontra dificuldades"
+  },
+  "36": {
+   "Em parte": "A escola disponibiliza opções alimentares adequadas ao aluno apenas em algumas situações",
+   "Não": "A escola não disponibiliza opções alimentares que o aluno consiga e aceite comer"
+  },
+  "24a": {
+   "Sim": "Observou-se uma alteração persistente no cansaço, no bem-estar ou na participação"
+  },
+  "24b": {
+   "Sim": "Deixou de realizar atividades que realizava anteriormente em condições semelhantes"
+  }
+ },
+ "situacoes": {
+  "Cantina": "na cantina",
+  "Recreio": "no recreio",
+  "Corredores e transições": "nos corredores e nas transições",
+  "Festas, visitas e eventos": "nas festas, visitas e eventos",
+  "Sala com o grupo todo": "na sala, com o grupo todo",
+  "Sala de aula": "na sala de aula",
+  "Atividades com música": "nas atividades com música",
+  "Campainha": "com o toque da campainha",
+  "Sala de aula (janelas, luzes)": "na sala de aula",
+  "Projeções e ecrãs": "nas projeções e nos ecrãs",
+  "Ginásio ou espaços grandes": "no ginásio ou em espaços grandes",
+  "Filas": "nas filas",
+  "Ajuda nas rotinas (ex.: vestir o casaco)": "na ajuda nas rotinas",
+  "Jogos e educação física": "nos jogos e na educação física",
+  "Aulas expositivas": "nas aulas expositivas",
+  "Trabalho individual": "no trabalho individual",
+  "Testes": "nos testes",
+  "Momentos de espera": "nos momentos de espera",
+  "Momentos de entusiasmo": "nos momentos de entusiasmo",
+  "Momentos de cansaço ou tensão": "nos momentos de cansaço ou tensão",
+  "Refeições": "nas refeições",
+  "Quando erra ou é corrigido": "quando erra ou é corrigido",
+  "Quando perde": "quando perde",
+  "Quando tem de esperar": "quando tem de esperar",
+  "Quando tem de mudar de atividade": "quando tem de mudar de atividade",
+  "Sem relação evidente": "sem relação evidente com a situação",
+  "Intervalos": "nos intervalos",
+  "Esperas": "nas esperas",
+  "Entradas e saídas": "nas entradas e saídas",
+  "Substituições e tempos livres": "nas substituições e nos tempos livres",
+  "Mudanças de horário": "nas mudanças de horário",
+  "Professores substitutos": "nas aulas com professores substitutos",
+  "Visitas de estudo e eventos": "nas visitas de estudo e nos eventos",
+  "Mudanças de sala ou de lugar": "nas mudanças de sala ou de lugar",
+  "Trabalhos de grupo": "nos trabalhos de grupo",
+  "Visitas e eventos": "nas visitas e nos eventos",
+  "Corredores": "nos corredores",
+  "Transportes": "nos transportes",
+  "Online": "online",
+  "Outra": "noutras situações",
+  "Outro": "noutros contextos"
+ },
+ "escolaRelatorio": {
+  "Comunicação": [
+   "Comunicação clara e sem ambiguidades dos professores e técnicos com o aluno",
+   "Explicitação ao aluno das regras da turma e da escola"
+  ],
+  "Interação social": [
+   "Criação de condições para que os colegas saibam colaborar e participar com o aluno, quando este o pretende e respeitando as suas preferências",
+   "Existência de um sistema de colegas de apoio",
+   "Seleção cuidada dos grupos de trabalho e dos pares",
+   "Preparação do aluno para os momentos sociais pouco estruturados, como os intervalos"
+  ],
+  "Processamento sensorial": [
+   "Existência de espaços de trabalho com menos ruído e distração",
+   "Acesso do aluno a um espaço tranquilo quando necessita"
+  ],
+  "Emoções e regulação": [
+   "Existência de um plano individual de prevenção e resposta a episódios de mal-estar intenso, articulado com a família e conhecido pela equipa",
+   "Conhecimento, pelos profissionais que acompanham o aluno fora da sala de aula, das situações que lhe causam dificuldade",
+   "Possibilidade de a equipa discutir com especialistas as situações difíceis e definir estratégias"
+  ],
+  "Rotinas, mudanças e interesses": [
+   "Apresentação dos horários e das rotinas diárias em suportes visuais (ex.: horário visual, temporizador)",
+   "Comunicação antecipada das mudanças de rotina ou de planos",
+   "Preparação das transições (mudança de turma, de ciclo ou de escola) com a participação do aluno"
+  ],
+  "Aprendizagem e organização": [
+   "Possibilidade de o aluno demonstrar as aprendizagens de forma ajustada (ex.: por escrito em vez de oralmente)",
+   "Uso das áreas de interesse do aluno no ensino",
+   "Existência de apoios à organização das tarefas (ex.: listas de passos, planos de atividade)"
+  ],
+  "Autonomia pessoal": [
+   "Realização de pequenos ajustes na rotina sem procedimentos burocráticos (ex.: lugar na cantina, horário de saída)",
+   "Tempo suficiente para as refeições",
+   "Possibilidade de o aluno comer num lugar com menos ruído ou agitação, quando necessita"
+  ],
+  "Escola e família": [
+   "Recolha e consideração dos contributos da família nas decisões sobre os apoios do aluno",
+   "Comunicação regular entre a escola e a família",
+   "Existência de uma pessoa de contacto na escola para a família",
+   "Definição dos papéis de cada adulto no apoio ao aluno",
+   "Revisão e registo regulares do progresso do aluno"
+  ]
+ }
 };

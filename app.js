@@ -1,11 +1,12 @@
-// Checklist CAIDI v2.12
+// Checklist CAIDI v2.13
 // Endereço da aplicação web do Google Apps Script que recebe a partilha (ver README).
 // Vazio = a secção de partilha não aparece e nada é enviado.
 const ENDPOINT_PARTILHA = '';
 
-const CHAVE_ARMAZENAMENTO = 'checklist-caidi-v2.12';
+const CHAVE_ARMAZENAMENTO = 'checklist-caidi-v2.13';
 const CAMPOS_IDENTIFICACAO = ['nomeAluno', 'turma', 'data', 'nivel', 'professor', 'periodo'];
 const CAMPOS_NUMERO = ['horasTurma'];
+const CAMPOS_EXTRA = ['funcao'];
 const OPCOES = ['incluirSaude'];
 
 // Os apoios fora da escola em APOIOS_SAUDE só aparecem no PDF se o professor o escolher
@@ -62,12 +63,12 @@ const areaDoItem = id => AREAS.find(a => a.itens.includes(id));
 
 // Estratégias genéricas, que valem para todos os itens (não estão nas tabelas das matrizes)
 const GENERICAS = {
-    'g-ouvir': { texto: 'Perguntar ao aluno, de forma adequada à sua comunicação, o que lhe custa nesta situação e o que o ajuda', finalidade: 'Averiguação', comoSaber: 'Fica registado o que o aluno diz', responsavel: 'Docente titular', consultar: '' },
-    'g-perguntar': { texto: 'Procurar outra forma de perguntar ao aluno (com imagens, por escrito, numa escala)', finalidade: 'Averiguação', comoSaber: 'Fica registado o que o aluno diz', responsavel: 'Docente titular', consultar: 'Docente de educação especial' },
-    'g-acessivel': { texto: 'Rever com o docente de educação especial ou a EMAEI se a atividade e os apoios estão acessíveis ao aluno', finalidade: 'Averiguação', comoSaber: 'Fica decidido que ajustes se fazem', responsavel: 'Docente de educação especial, EMAEI', consultar: 'Aluno, família' },
-    'g-forma': { texto: 'Rever a forma como a atividade é proposta, para que fique acessível', finalidade: 'Adaptação', comoSaber: 'Implementação. A atividade foi ajustada', responsavel: 'Professores', consultar: 'Docente de educação especial' },
-    'g-comparar': { texto: 'Comparar com o aluno e a família as exigências e os apoios em casa e na escola', finalidade: 'Averiguação', comoSaber: 'Fica registado o que explica a diferença', responsavel: 'Docente titular', consultar: 'Aluno, família' },
-    'g-observar': { texto: 'Observar em que situações aparece e o que acontece a seguir', finalidade: 'Averiguação', comoSaber: 'Na revisão, o efeito já se consegue indicar', responsavel: 'Professores', consultar: '' }
+    'g-ouvir': { texto: 'Recolher a perspetiva do aluno, de forma adequada à sua comunicação, sobre o que lhe custa nesta situação e o que o ajuda', finalidade: 'Averiguação', implementacao: 'Perspetiva do aluno recolhida e registada', eficacia: '', responsavel: 'Docente titular', consultar: '' },
+    'g-perguntar': { texto: 'Procurar outra forma de recolher a perspetiva do aluno (ex.: com imagens, por escrito, numa escala)', finalidade: 'Averiguação', implementacao: 'Perspetiva do aluno recolhida e registada', eficacia: '', responsavel: 'Docente titular', consultar: 'Docente de educação especial' },
+    'g-acessivel': { texto: 'Analisar com o docente de educação especial ou a EMAEI se a atividade e os apoios são acessíveis ao aluno', finalidade: 'Averiguação', implementacao: 'Ajustes a realizar definidos', eficacia: '', responsavel: 'Docente de educação especial, EMAEI', consultar: 'Aluno, família' },
+    'g-forma': { texto: 'Ajustar a forma como a atividade é proposta, para que seja acessível ao aluno', finalidade: 'Adaptação', implementacao: 'Atividade ajustada', eficacia: 'Realização da atividade pelo aluno, por comparação com o registo inicial', responsavel: 'Professores', consultar: 'Docente de educação especial' },
+    'g-comparar': { texto: 'Comparar, com o aluno e a família, as exigências e os apoios em casa e na escola', finalidade: 'Averiguação', implementacao: 'Fatores que explicam a diferença entre contextos registados', eficacia: '', responsavel: 'Docente titular', consultar: 'Aluno, família' },
+    'g-observar': { texto: 'Observar as situações em que ocorre e o que acontece a seguir', finalidade: 'Averiguação', implementacao: 'Efeito na participação identificado na revisão', eficacia: '', responsavel: 'Professores', consultar: '' }
 };
 
 // ---------- Estado ----------
@@ -79,7 +80,7 @@ function novoEstado() {
         areasFechadas: [], areasTocadas: [],
         escola: {},
         marcacoes: {}, confirmacoes: {},
-        sintese: { fortes: [], fortesTexto: '', barreiras: [], chegam: {}, dataRevisao: '', contributo: '' },
+        sintese: { fortes: [], fortesTexto: '', barreiras: [], chegam: {}, dataRevisao: '', contributo: '', contributoPrevisto: '' },
         idRelatorio: null
     };
 }
@@ -682,7 +683,8 @@ function cartao(s) {
     const outros = s.itens.length > 1 ? `Responde aos itens ${s.itens.join(', ')}` : (['ouvir', 'opcional', 'adaptacoes'].includes(s.grupo) ? `Item ${s.itens[0]}` : '');
     if (outros) c.appendChild(el('p', 'cartao-itens', outros));
     if (s.regra.nota) c.appendChild(el('p', 'cartao-nota', s.regra.nota));
-    if (L.comoSaber) c.appendChild(el('p', 'cartao-indicador', `Como saber se ajuda. ${L.comoSaber}`));
+    if (L.implementacao) c.appendChild(el('p', 'cartao-indicador', `Indicador de implementação: ${L.implementacao.charAt(0).toLowerCase() + L.implementacao.slice(1)}.`));
+    if (L.eficacia) c.appendChild(el('p', 'cartao-indicador', `Indicador de eficácia: ${L.eficacia.charAt(0).toLowerCase() + L.eficacia.slice(1)}.`));
     if (L.depende) c.appendChild(el('p', 'cartao-depende', `Depende de ${L.depende.charAt(0).toLowerCase() + L.depende.slice(1)}.`));
     if (L.pratica) c.appendChild(el('p', 'cartao-pratica', `Relacionada com a prática «${L.pratica}» (Hume et al., 2021).`));
 
@@ -734,7 +736,16 @@ function controlosMarcacao(chave, L) {
     if (m.estado) l.appendChild(limpar);
     caixa.appendChild(l);
 
-    if (m.estado === 'pratica') {
+    if (m.estado === 'pratica' && L.finalidade === 'Averiguação') {
+        caixa.appendChild(el('p', 'rotulo-campo', 'A informação recolhida é suficiente?'));
+        const a = el('div', 'grupo-opcoes-lista');
+        ['Sim', 'Ainda não'].forEach((v, i) => {
+            const op = criarOpcao('radio', `${base}_info`, `${base}_info_${i}`, v, v, function () { m.info = this.value; estado.marcacoes[chave] = m; guardarEstado(); });
+            if (m.info === v) op.querySelector('input').checked = true;
+            a.appendChild(op);
+        });
+        caixa.appendChild(a);
+    } else if (m.estado === 'pratica') {
         caixa.appendChild(el('p', 'rotulo-campo', 'Quanto ajuda?'));
         const a = el('div', 'grupo-opcoes-lista');
         AJUDA.forEach(([v, r], i) => {
@@ -753,7 +764,7 @@ function controlosMarcacao(chave, L) {
         inp.value = m.responsavel || '';
         const dl = el('datalist');
         dl.id = `${base}_lista`;
-        (L.responsavel || '').split(/,\s*| ou /).filter(Boolean).forEach(x => { const o = el('option'); o.value = x.charAt(0).toUpperCase() + x.slice(1); dl.appendChild(o); });
+        (L.responsavel || '').split(/,\s*| ou /).filter(Boolean).forEach(x => { const o = el('option'); const v = x.charAt(0).toUpperCase() + x.slice(1); o.value = v === 'Professores' ? 'Docentes da turma' : v; dl.appendChild(o); });
         inp.setAttribute('list', dl.id);
         inp.addEventListener('input', function () { m.responsavel = this.value; estado.marcacoes[chave] = m; guardarEstado(); });
         caixa.appendChild(lab);
@@ -910,7 +921,7 @@ function gerarRelatorio() {
 
 function criarSecao(titulo, cls) {
     const s = el('div', 'relatorio-secao' + (cls ? ` ${cls}` : ''));
-    s.appendChild(el('h4', null, titulo));
+    if (titulo) s.appendChild(el('h4', null, titulo));
     return s;
 }
 
@@ -921,60 +932,196 @@ function linhaDado(r, v, alvo, classe) {
     alvo.appendChild(l);
 }
 
+// ---------- Textos formais do relatório ----------
+
+const minuscula = t => (t ? t.charAt(0).toLowerCase() + t.slice(1) : '');
+const maiuscula = t => (t ? t.charAt(0).toUpperCase() + t.slice(1) : '');
+const listaE = xs => (xs.length > 1 ? `${xs.slice(0, -1).join(', ')} e ${xs[xs.length - 1]}` : (xs[0] || ''));
+const rotuloItem = id => CONTEUDO.rotulos[id] || ITENS[id].titulo;
+const NIVEL_APOIO = { 'Ajuda pontual': 'apoio individual pontual', 'Ajuda frequente': 'apoio individual frequente', 'Ajuda sistemática': 'apoio individual sistemático' };
+const BENEFICIO = { pouco: 'benefício reduzido', ajuda: 'algum benefício', muito: 'benefício claro', cedo: 'ainda sem informação suficiente para apreciar o benefício' };
+const ESTADO_TXT = { pratica: 'Implementado', nao: 'Previsto para implementação', impossivel: 'Não implementável nas condições atuais' };
+const MOTIVO_RELATORIO = { recursos: 'faltam materiais ou recursos', tempo: 'falta de tempo', formacao: 'falta de formação ou de apoio', espaco: 'o espaço ou a organização da escola não permitem', naoadequa: 'não se adequa a este aluno', outro: 'outro motivo' };
+const RISCOS = ['Já aconteceu', 'Existe um risco concreto, sem incidente conhecido'];
+const RISCO_FORMAL = { 'Já aconteceu': 'Registou-se um incidente com risco para o aluno', 'Existe um risco concreto, sem incidente conhecido': 'Foi identificado um risco concreto, sem incidente conhecido' };
+const EFEITO_FORMAL = {
+    'Dificulta a participação': ', o que dificulta a sua participação.',
+    'Interrompe ou impede a participação': ', o que interrompe ou impede a sua participação.',
+    'Mantém a participação': '. Mantém a participação, apesar do desconforto.',
+    'Mantém a participação, com desconforto': '. Mantém a participação, apesar do desconforto.',
+    'Não foi possível determinar': '. Não foi possível determinar o efeito na participação.'
+};
+const PREF_ALUNO = { 'Sim, mais': 'gostaria de ter mais convívio', 'Sim, outro tipo': 'gostaria de ter outro tipo de convívio', 'Não': 'não refere querer mais convívio' };
+const PREF_FAMILIA = { 'Sim': 'gostaria que o aluno tivesse mais convívio', 'Não': 'não refere querer mais convívio para o aluno' };
+const COMO_INTERESSES = { 'Motivar nas tarefas': 'o envolvimento nas tarefas', 'Ponte para conversar com colegas': 'a interação com os colegas', 'Momento de descanso ou de regulação': 'a autorregulação' };
+const DIFICULTAM = { 'Sim, ao mudar de atividade': 'a mudança de atividade', 'Sim, em conversas sobre outros temas': 'as conversas sobre outros temas' };
+const NUMEROS = ['zero', 'um', 'dois', 'três', 'quatro', 'cinco', 'seis', 'sete', 'oito', 'nove', 'dez', 'onze', 'doze', 'treze', 'catorze', 'quinze', 'dezasseis', 'dezassete', 'dezoito', 'dezanove', 'vinte'];
+const porExtenso = n => (n >= 0 && n <= 20 ? NUMEROS[n] : String(n));
+const PALAVRAS_FUNCAO = ['docente', 'docentes', 'professor', 'professora', 'professores', 'assistente', 'assistentes', 'psicólogo', 'psicóloga', 'diretor', 'diretora', 'família', 'educador', 'educadora', 'terapeuta', 'técnico', 'técnica', 'técnicos', 'coordenador', 'coordenadora'];
+
+// O ano letivo começa em setembro
+function anoLetivo(v) {
+    if (!v) return '';
+    const [a, m] = v.split('-').map(Number);
+    return m >= 9 ? `${a}/${a + 1}` : `${a - 1}/${a}`;
+}
+
+// Responsável em minúscula quando é uma função («docente titular»), e não um nome próprio
+function formatarResponsavel(v) {
+    if (!v) return 'por indicar';
+    const t = v.trim();
+    if (t === 'Professores') return 'docentes da turma';
+    return PALAVRAS_FUNCAO.includes(t.split(/\s+/)[0].toLowerCase()) ? minuscula(t) : t;
+}
+
+function situacoesFrase(sit) {
+    const xs = (sit || []).map(s => CONTEUDO.situacoes[s] || minuscula(s));
+    return xs.length ? `, ${listaE(xs)}` : '';
+}
+
+function itensAssociados(s) {
+    if (s.L.item === '*comunicacao') return 'comunicação (toda a área)';
+    return s.itens.map(i => `item ${i}, ${minuscula(rotuloItem(i))}`).join(' · ');
+}
+
+// Número de episódios do item 23b, por extenso
+function episodiosFrase(x) {
+    const e = x.seg.episodios || {};
+    const n = (parseInt(e.obs, 10) || 0) + (parseInt(e.ref, 10) || 0);
+    if (e.desconhecido || !n) return 'Ocorreram episódios de mal-estar intenso no período considerado, em número não determinado';
+    return n === 1 ? 'Ocorreu um episódio de mal-estar intenso no período considerado' : `Ocorreram ${porExtenso(n)} episódios de mal-estar intenso no período considerado`;
+}
+
+// Resposta curta para a tabela do registo de observação
+function respostaCurta(id, r) {
+    const x = r[id];
+    const it = ITENS[id];
+    const v = x.v;
+    if (SEM_INFO.includes(v)) return 'Informação insuficiente para apreciação';
+    if (v === NPO) return 'Não foi possível observar';
+    if (v === NA) return 'Não se aplica';
+    if (v === 'Não' && it.tipo !== 'N' && !['9', '36'].includes(id)) return 'Não observado no período considerado';
+    const p = [];
+    if (it.tipo === 'N') p.push(v === NR ? 'Não realizou a atividade' : v === 'Sem ajuda individual' ? 'Sem necessidade de apoio individual' : maiuscula(NIVEL_APOIO[v]));
+    else if (it.tipo === 'C') p.push(['Mantém a participação', 'Mantém a participação, com desconforto'].includes(x.seg.efeito) ? 'Mantém a participação, apesar do desconforto' : (x.seg.efeito || 'Sim'));
+    else if (it.tipo === 'D') p.push(maiuscula(v));
+    else p.push(v);
+    if (id === '23b') {
+        const e = x.seg.episodios || {};
+        const n = (parseInt(e.obs, 10) || 0) + (parseInt(e.ref, 10) || 0);
+        if (n && !e.desconhecido) p.push(n === 1 ? 'um episódio' : `${porExtenso(n)} episódios`);
+        if (x.seg.como && x.seg.como.length) p.push(x.seg.como.map(minuscula).join(', '));
+    }
+    if (id === '29' && x.seg.tarefas && x.seg.tarefas.length) p.push(x.seg.tarefas.map(minuscula).join(', '));
+    if (id === '18' && x.seg.aconteceu && x.seg.aconteceu.length) p.push([].concat(x.seg.aconteceu).map(minuscula).join(', '));
+    if (x.seg.sit && x.seg.sit.length) p.push(x.seg.sit.map(minuscula).join(', '));
+    if (x.seg.onde && x.seg.onde.length) p.push(x.seg.onde.map(minuscula).join(', '));
+    return p.join(' · ');
+}
+
+// Notas por baixo da resposta, na tabela
+function notasResposta(id, r) {
+    const x = r[id];
+    const n = [];
+    if (id === '9') {
+        if (PREF_ALUNO[x.seg.prefAluno]) n.push(`Perspetiva do aluno · ${PREF_ALUNO[x.seg.prefAluno]}`);
+        if (PREF_FAMILIA[x.seg.prefFamilia]) n.push(`Perspetiva da família · ${PREF_FAMILIA[x.seg.prefFamilia]}`);
+    }
+    if (x.seg.oQueAjuda) n.push(`Fatores facilitadores · ${minuscula(x.seg.oQueAjuda)}`);
+    if (x.seg.risco && RISCOS.includes(x.seg.risco.v)) n.push(`Risco · ${minuscula(x.seg.risco.v)}`);
+    const o = x.seg.outro;
+    if (o && o.sabe && o.sabe !== 'Não se sabe') n.push(`Informação de outro contexto · ${o.fonte ? `${minuscula(o.fonte)}, ` : ''}${minuscula(o.sabe)}`);
+    if (id === '17' && x.v === 'Sim' && x.seg.efeito === 'Não foi identificado desconforto nem dificuldade de participação' && !(x.seg.risco && RISCOS.includes(x.seg.risco.v))) {
+        n.push('Estes movimentos ou sons podem ter uma função para o aluno. Quando não afetam a participação nem a segurança, não há razão para os reduzir.');
+    }
+    return n;
+}
+
+// Frase formal sobre uma necessidade identificada (barreira)
+function descreverCurto(id, r) {
+    const x = r[id];
+    const it = ITENS[id];
+    const v = x.v;
+    let t;
+    if (it.tipo === 'N') {
+        t = v === NR ? `Não realizou, nas oportunidades observadas, a atividade «${minuscula(rotuloItem(id))}».` : `Necessita de ${NIVEL_APOIO[v]} para ${minuscula(rotuloItem(id))}.`;
+    } else if (it.tipo === 'C') {
+        t = CONTEUDO.descricaoC[id] + situacoesFrase(x.seg.sit) + (EFEITO_FORMAL[x.seg.efeito] || '.');
+    } else if (it.tipo === 'D') {
+        t = `Os interesses do aluno dificultam ${DIFICULTAM[x.seg.dificultam] || 'algumas atividades'}.`;
+    } else if (id === '23b') {
+        t = `${episodiosFrase(x)}, que obrigaram a interromper a atividade ou a apoiar o aluno para recuperar.`;
+        if (x.seg.sit && x.seg.sit.length) t += ` Situações em que ocorreram: ${x.seg.sit.map(s => CONTEUDO.situacoes[s] || minuscula(s)).join(', ')}.`;
+        if (x.seg.como && x.seg.como.length) t += ` Manifestações registadas: ${x.seg.como.map(minuscula).join(', ')}.`;
+    } else {
+        const base = (CONTEUDO.descricaoP[id] || {})[v] || `${rotuloItem(id)} (${minuscula(v)})`;
+        t = base + situacoesFrase(x.seg.sit || x.seg.onde) + '.';
+    }
+    if (x.seg.risco && RISCOS.includes(x.seg.risco.v)) t += ` ${RISCO_FORMAL[x.seg.risco.v]}.`;
+    return t;
+}
+
+// Frase sobre se os apoios respondem às necessidades
+function fraseChegam(v, comBeneficio) {
+    if (v === 'Sim') return 'Os apoios implementados respondem às necessidades identificadas.';
+    if (v === 'Em parte') return comBeneficio ? 'Os apoios implementados, embora com benefício, respondem apenas parcialmente às necessidades identificadas.' : 'Os apoios implementados respondem parcialmente às necessidades identificadas.';
+    if (v === 'Não') return comBeneficio ? 'Os apoios implementados, embora com benefício, não são suficientes para responder às necessidades identificadas.' : 'Os apoios implementados são insuficientes para responder às necessidades identificadas.';
+    return 'Por indicar se os apoios implementados respondem às necessidades identificadas.';
+}
+
+function apreciacao(s, m) {
+    if (s.L.finalidade === 'Averiguação') return m.info === 'Sim' ? 'realizada, com informação suficiente' : m.info === 'Ainda não' ? 'realizada, com informação ainda insuficiente' : 'realizada';
+    return BENEFICIO[m.ajuda] || 'por indicar';
+}
+
+function motivoTexto(m) {
+    const ms = (m.motivos || []).map(v => MOTIVO_RELATORIO[v]).filter(Boolean);
+    return `${ms.length ? maiuscula(ms.join(', ')) : 'Por indicar'}. A rever pela equipa.`;
+}
+
 // Todas as estratégias sugeridas, com o item onde aparecem
 function sugestoesPlanas() {
     return calcularSugestoes().flatMap(x => x.proprias);
+}
+
+function condicaoFormal(x) {
+    const lista = x.area === 'Escola e família' ? CONTEUDO.escolaFamilia : AREAS.find(a => a.nome === x.area).escola;
+    return (CONTEUDO.escolaRelatorio[x.area] || [])[lista.indexOf(x.t)] || x.t;
 }
 
 function candidatosFortes(r) {
     const c = [];
     itensAbertos().forEach(id => {
         const x = r[id];
-        if (!x) return;
-        if (ITENS[id].tipo === 'N' && x.v === 'Sem ajuda individual') c.push({ k: `item:${id}`, t: `${ITENS[id].titulo}, sem ajuda individual` });
-        if (ITENS[id].tipo === 'N' && x.seg.adapt && x.seg.adapt.length && !x.seg.adapt.includes('Nenhum')) c.push({ k: `adapt:${id}`, t: `Já usa ${x.seg.adapt.join(', ').toLowerCase()} (item ${id})` });
+        if (!x || ITENS[id].tipo !== 'N') return;
+        if (x.v === 'Sem ajuda individual') c.push({ k: `item:${id}`, tipo: 'comp', t: `${CONTEUDO.frasesCompetencias[id] || rotuloItem(id)}, sem necessidade de apoio individual.` });
+        const adapt = (x.seg.adapt || []).filter(a => a !== 'Nenhum');
+        if (adapt.length && ['Sem ajuda individual', 'Ajuda pontual'].includes(x.v)) {
+            const nomes = adapt.map(a => (a === 'Outros' ? 'outras adaptações' : minuscula(a)));
+            c.push({ k: `adapt:${id}`, tipo: 'fac', t: `Usa ${listaE(nomes)} para ${minuscula(rotuloItem(id))} (adaptação já em uso).` });
+        }
     });
     const i27 = r['27'];
     if (i27 && i27.v !== 'Não sei') {
-        const COMO = { 'Motivar nas tarefas': 'motivá-lo nas tarefas', 'Ponte para conversar com colegas': 'servir de ponte para conversar com colegas', 'Momento de descanso ou de regulação': 'dar-lhe momentos de descanso ou de regulação' };
-        const como = (i27.seg.comoAjudam || []).map(x => COMO[x]).filter(Boolean);
-        const lista = como.length > 1 ? `${como.slice(0, -1).join(', ')} e ${como[como.length - 1]}` : como.join('');
-        c.push({ k: 'interesses', t: `Interessa-se por ${i27.v}` + (lista ? `, o que pode ${lista}` : '') });
+        const como = (i27.seg.comoAjudam || []).map(x => COMO_INTERESSES[x]).filter(Boolean);
+        c.push({ k: 'interesses', tipo: 'comp', t: `Manifesta interesse por ${minuscula(i27.v)}.` + (como.length ? ` Estes interesses podem ser usados para apoiar ${listaE(como)}.` : '') });
     }
     sugestoesPlanas().forEach(s => {
         const m = estado.marcacoes[s.id];
-        if (m && m.estado === 'pratica' && ['ajuda', 'muito'].includes(m.ajuda)) c.push({ k: `estr:${s.id}`, t: `${s.L.texto} (já em prática, ${rotulo(AJUDA, m.ajuda).toLowerCase()})` });
+        if (m && m.estado === 'pratica' && ['ajuda', 'muito'].includes(m.ajuda) && s.L.finalidade !== 'Averiguação') c.push({ k: `estr:${s.id}`, tipo: 'fac', t: `Apoio implementado, com ${BENEFICIO[m.ajuda]}: ${minuscula(s.L.texto)}.` });
     });
-    condicoesEscola().filter(x => x.v === 'Sim').forEach(x => c.push({ k: `escola:${x.t}`, t: x.t }));
+    condicoesEscola().filter(x => x.v === 'Sim').forEach(x => c.push({ k: `escola:${x.t}`, tipo: 'fac', t: `Condição assegurada: ${minuscula(condicaoFormal(x))}.` }));
     return c;
-}
-
-function descreverCurto(id, r) {
-    const x = r[id];
-    const p = [];
-    if (ITENS[id].tipo === 'C') {
-        if (x.seg.efeito) p.push(x.seg.efeito.toLowerCase());
-    } else if (ITENS[id].tipo === 'N') p.push(x.v === NR ? 'não realizou a atividade' : x.v.toLowerCase());
-    else if (ITENS[id].tipo === 'D') p.push('os interesses dificultam ' + (x.seg.dificultam || '').replace(/^Sim, /, '').toLowerCase());
-    else p.push(x.v.toLowerCase());
-    if (x.seg.sit && x.seg.sit.length) p.push(`em ${x.seg.sit.join(', ').toLowerCase()}`);
-    if (x.seg.risco && ['Já aconteceu', 'Existe um risco concreto, sem incidente conhecido'].includes(x.seg.risco.v)) p.push(`risco, ${x.seg.risco.v.toLowerCase()}`);
-    return p.join(', ');
 }
 
 function candidatosBarreiras(r) {
-    const c = [];
-    itensAbertos().forEach(id => {
-        if (!necessidade(id, r)) return;
-        c.push({ k: `item:${id}`, item: id, t: `${ITENS[id].titulo} (${descreverCurto(id, r)})` });
-    });
-    condicoesEscola().filter(x => x.v === 'Não' || x.v === 'Em parte').forEach(x => c.push({ k: `escola:${x.t}`, t: `Condição da escola, ${x.t.charAt(0).toLowerCase() + x.t.slice(1)} (${x.v.toLowerCase()})` }));
-    return c;
+    return itensAbertos().filter(id => necessidade(id, r)).map(id => ({ k: `item:${id}`, item: id, t: descreverCurto(id, r) }));
 }
 
-function escolhaLista(candidatos, chaveEstado, max, extra) {
+function escolhaLista(candidatos, chaveEstado, max, extra, todos) {
     const ul = el('ul', 'lista-sintese lista-escolha');
-    const escolhidos = estado.sintese[chaveEstado] = estado.sintese[chaveEstado].filter(k => candidatos.some(c => c.k === k));
+    const universo = todos || candidatos;
+    const escolhidos = estado.sintese[chaveEstado] = estado.sintese[chaveEstado].filter(k => universo.some(c => c.k === k));
     candidatos.forEach(c => {
         const li = el('li');
         const on = escolhidos.includes(c.k);
@@ -989,14 +1136,49 @@ function escolhaLista(candidatos, chaveEstado, max, extra) {
             guardarEstado();
             construirRelatorio();
         });
+        const corpo = el('div', 'escolha-corpo');
         const l = el('label', null, c.t);
         l.htmlFor = cb.id;
+        corpo.appendChild(l);
+        if (on && extra) corpo.appendChild(extra(c));
         li.appendChild(cb);
-        li.appendChild(l);
-        if (on && extra) li.appendChild(extra(c));
+        li.appendChild(corpo);
         ul.appendChild(li);
     });
     return ul;
+}
+
+// Campo de texto livre que aparece no ecrã e, no PDF, como texto
+function campoLivre(chave, rotuloCampo, placeholder, vazio) {
+    const g = el('div', 'campo-relatorio');
+    const id = `campo_${chave}`;
+    const lab = el('label', 'subtitulo-forte', rotuloCampo);
+    lab.htmlFor = id;
+    const t = el('textarea', 'campo-livre so-ecra');
+    t.id = id;
+    t.rows = 3;
+    t.placeholder = placeholder;
+    t.value = estado.sintese[chave] || '';
+    const p = el('p', 'so-impressao campo-livre-relatorio', estado.sintese[chave] || vazio);
+    g.classList.toggle('vazio-impressao', !t.value && !vazio);
+    t.addEventListener('input', function () { estado.sintese[chave] = this.value; p.textContent = this.value || vazio; g.classList.toggle('vazio-impressao', !this.value && !vazio); guardarEstado(); });
+    g.appendChild(lab);
+    g.appendChild(t);
+    g.appendChild(p);
+    return g;
+}
+
+// Respostas que parecem contradizer-se (só no ecrã)
+function avisosCoerencia(r, sug) {
+    const av = [];
+    const marc = id => estado.marcacoes[id] || {};
+    const cond = (area, i) => estado.escola[`${area}|${i}`];
+    const espacoSim = cond('Processamento sensorial', 0) === 'Sim' || cond('Processamento sensorial', 1) === 'Sim' || cond('Autonomia pessoal', 2) === 'Sim';
+    if (espacoSim) sug.filter(s => marc(s.id).estado === 'impossivel' && (marc(s.id).motivos || []).includes('espaco') && /espaço|lugar|sítio|refeiç|pausa/i.test(s.L.texto)).forEach(s => av.push(`Indicou que a escola tem um espaço adequado para o aluno, mas marcou «${s.L.texto}» como não implementável por causa do espaço ou da organização da escola.`));
+    if (cond('Aprendizagem e organização', 1) === 'Sim') sug.filter(s => ['27-01', 'ligar-conceitos'].includes(s.id) && marc(s.id).estado === 'nao').forEach(s => av.push(`Indicou que as áreas de interesse do aluno já são usadas no ensino, mas marcou «${s.L.texto}» como ainda não implementado.`));
+    if (cond('Aprendizagem e organização', 0) === 'Não') sug.filter(s => ['com-adapt-02', '33a-01', '33a-02'].includes(s.id) && marc(s.id).estado === 'pratica').forEach(s => av.push(`Indicou que o aluno não pode mostrar o que aprendeu de forma ajustada, mas marcou «${s.L.texto}» como já implementado.`));
+    sug.filter(s => s.L.finalidade === 'Averiguação' && marc(s.id).estado === 'pratica' && marc(s.id).info === 'Sim').forEach(s => s.itens.filter(i => semInformacao(i, r)).forEach(i => av.push(`A averiguação «${s.L.texto}» está registada como feita, com informação suficiente, mas o item ${i} continua sem informação. Atualize a resposta ao item.`)));
+    return av;
 }
 
 function construirRelatorio() {
@@ -1005,144 +1187,188 @@ function construirRelatorio() {
     c.innerHTML = '';
     const sug = sugestoesPlanas();
     const marc = id => estado.marcacoes[id] || {};
-    const apoios = sug.filter(s => marc(s.id).estado && s.L.finalidade !== 'Averiguação' && ['nao', 'pratica'].includes(marc(s.id).estado));
-    const averiguar = sug.filter(s => s.L.finalidade === 'Averiguação' && marc(s.id).estado === 'nao');
+    const k = estado.contexto;
+
+    // Avisos de coerência (não vão para o PDF)
+    const avisos = avisosCoerencia(r, sug);
+    if (avisos.length) {
+        const a = el('div', 'avisos-coerencia so-ecra');
+        a.appendChild(el('p', null, 'Antes de guardar o PDF, confirme estas respostas, que parecem contraditórias.'));
+        a.appendChild(listaSimples(avisos));
+        c.appendChild(a);
+    }
 
     // Identificação
-    const id = criarSecao('Identificação', 'secao-identificacao');
+    const id = criarSecao(null, 'secao-identificacao');
     linhaDado('Nome do aluno', val('nomeAluno'), id);
     linhaDado('Turma', val('turma'), id);
     linhaDado('Nível de ensino', val('nivel'), id);
     linhaDado('Data', formatarData(val('data')), id);
-    linhaDado('Período observado', val('periodo'), id);
-    linhaDado('Professor(a)', val('professor'), id);
+    linhaDado('Período considerado', `${val('periodo')} de ${anoLetivo(val('data'))}`, id);
+    linhaDado(val('funcao') && val('funcao') !== 'Outra função' ? val('funcao') : 'Docente', val('professor'), id);
+    const ctxPartes = [];
+    if (k.apoiosEscola.length) ctxPartes.push(`Apoios na escola: ${listaE(k.apoiosEscola.map(minuscula))}`);
+    if (k.medidas.length && !k.medidas.includes('Nenhuma') && !k.medidas.includes('Não sei')) ctxPartes.push(`medidas: ${listaE(k.medidas.map(minuscula))}`);
+    if (k.rtp === 'Sim') ctxPartes.push('tem relatório técnico-pedagógico');
+    if (val('horasTurma') !== '') ctxPartes.push(`${val('horasTurma')} horas por semana na turma`);
+    if (ctxPartes.length) linhaDado('Contexto', maiuscula(ctxPartes.join(' · ')), id, 'dado-largo');
     c.appendChild(id);
 
-    // Primeira página
+    // Síntese
     const fortesC = candidatosFortes(r);
     const barreirasC = candidatosBarreiras(r);
-    const barreirasEscolhidas = () => estado.sintese.barreiras.filter(k => barreirasC.some(b => b.k === k));
-    const p = criarSecao('O essencial para apoiar este aluno', 'secao-sintese');
+    const p = criarSecao('Síntese das necessidades e prioridades de apoio', 'secao-sintese');
     p.appendChild(el('p', 'nota-secao so-ecra', 'Esta parte abre o PDF. Escolha aqui o que entra. As caixas de escolha não aparecem no PDF.'));
 
+    // 1. Competências e fatores facilitadores
     const p1 = el('div', 'sintese-parte');
-    p1.appendChild(el('h5', null, '1. O que o aluno faz bem e o que facilita a sua participação'));
-    p1.appendChild(el('p', 'nota-secao so-ecra', `Escolha até ${MAX_FORTES}.`));
-    if (fortesC.length) p1.appendChild(escolhaLista(fortesC, 'fortes', MAX_FORTES));
-    const ft = el('textarea', 'campo-livre so-ecra');
-    ft.rows = 2; ft.placeholder = 'Acrescentar (opcional)'; ft.value = estado.sintese.fortesTexto;
-    const ftp = el('p', 'so-impressao campo-livre-relatorio', estado.sintese.fortesTexto);
-    ft.addEventListener('input', function () { estado.sintese.fortesTexto = this.value; ftp.textContent = this.value; guardarEstado(); });
-    p1.appendChild(ft);
-    p1.appendChild(ftp);
+    p1.appendChild(el('h5', null, '1. Competências, potencialidades e fatores facilitadores da participação'));
+    p1.appendChild(el('p', 'nota-secao so-ecra', `Escolha até ${MAX_FORTES}, no total das duas colunas.`));
+    const colunas = el('div', 'duas-colunas');
+    [['comp', 'Competências e potencialidades do aluno'], ['fac', 'Fatores facilitadores da aprendizagem, da participação e do bem-estar']].forEach(([tipo, titulo]) => {
+        const col = el('div', 'coluna');
+        col.appendChild(el('p', 'subtitulo-forte', titulo));
+        const cs = fortesC.filter(x => x.tipo === tipo);
+        if (cs.length) col.appendChild(escolhaLista(cs, 'fortes', MAX_FORTES, null, fortesC));
+        else col.appendChild(el('p', 'mensagem-vazia', 'Sem registos neste preenchimento.'));
+        colunas.appendChild(col);
+    });
+    p1.appendChild(colunas);
+    p1.appendChild(campoLivre('fortesTexto', 'Outras competências ou fatores facilitadores (opcional)', 'Acrescentar', ''));
     p.appendChild(p1);
 
+    // 2. Barreiras e apoios
     const p2 = el('div', 'sintese-parte');
-    p2.appendChild(el('h5', null, '2. Em que situações encontra barreiras à participação, à aprendizagem ou ao bem-estar'));
+    p2.appendChild(el('h5', null, '2. Barreiras identificadas e apoios a implementar ou a manter'));
+    const escolhidas = estado.sintese.barreiras = estado.sintese.barreiras.filter(x => barreirasC.some(b => b.k === x));
+    const semApoio = [];
     if (barreirasC.length) {
-        p2.appendChild(el('p', 'nota-secao so-ecra', `Escolha até ${MAX_BARREIRAS}.`));
-        p2.appendChild(escolhaLista(barreirasC, 'barreiras', MAX_BARREIRAS, b => {
-            const caixa = el('div', 'chegam');
-            caixa.appendChild(el('span', 'rotulo-campo', 'Os apoios que existem chegam para esta situação? '));
+        p2.appendChild(el('p', 'nota-secao so-ecra', `Escolha até ${MAX_BARREIRAS}. Para cada uma, indique se os apoios implementados respondem às necessidades.`));
+        const ecra = escolhaLista(barreirasC, 'barreiras', MAX_BARREIRAS, b => {
+            const caixa = el('div', 'chegam so-ecra');
+            caixa.appendChild(el('span', 'rotulo-campo', 'Os apoios implementados respondem às necessidades? '));
             const cur = estado.sintese.chegam[b.k] || '';
-            const sel = el('select', 'so-ecra');
+            const sel = el('select');
             ['', ...CHEGAM].forEach(o => { const op = el('option', null, o || 'Escolher'); op.value = o; if (o === cur) op.selected = true; sel.appendChild(op); });
             sel.addEventListener('change', function () { estado.sintese.chegam[b.k] = this.value; guardarEstado(); construirRelatorio(); });
             caixa.appendChild(sel);
-            caixa.appendChild(el('span', 'so-impressao', cur ? cur : 'Por indicar'));
             return caixa;
-        }));
+        });
+        ecra.classList.add('so-ecra');
+        p2.appendChild(ecra);
+        const letras = 'abc';
+        barreirasC.filter(b => escolhidas.includes(b.k)).forEach((b, n) => {
+            const bloco = el('div', 'bloco-barreira');
+            bloco.appendChild(el('p', 'barreira-titulo', `${letras[n]}) ${b.t}`));
+            const apoiosB = sug.filter(s => s.itens.includes(b.item) && s.L.finalidade !== 'Averiguação' && ESTADO_TXT[marc(s.id).estado]);
+            const ordem = { pratica: 0, nao: 1, impossivel: 2 };
+            apoiosB.sort((x, y) => ordem[marc(x.id).estado] - ordem[marc(y.id).estado]);
+            const comBeneficio = apoiosB.some(s => marc(s.id).estado === 'pratica' && ['ajuda', 'muito'].includes(marc(s.id).ajuda));
+            bloco.appendChild(el('p', 'barreira-chegam', fraseChegam(estado.sintese.chegam[b.k], comBeneficio)));
+            if (!apoiosB.length) semApoio.push(b.item);
+            apoiosB.forEach(s => {
+                const m = marc(s.id);
+                const a = el('div', 'apoio-barreira');
+                const t = el('p', 'apoio-texto');
+                t.appendChild(el('span', 'estado-etiqueta', `${ESTADO_TXT[m.estado]}: `));
+                t.appendChild(document.createTextNode(`${minuscula(s.L.texto)}.`));
+                a.appendChild(t);
+                if (m.estado === 'pratica') {
+                    a.appendChild(el('p', 'indicador', `Apreciação: ${apreciacao(s, m)}.`));
+                    if (m.responsavel) a.appendChild(el('p', 'indicador', `Responsável: ${formatarResponsavel(m.responsavel)}.`));
+                } else if (m.estado === 'nao') {
+                    a.appendChild(el('p', 'indicador', `Responsável: ${formatarResponsavel(m.responsavel)}.`));
+                    if (s.L.implementacao) a.appendChild(el('p', 'indicador', `Indicador de implementação: ${minuscula(s.L.implementacao)}.`));
+                    if (s.L.eficacia) a.appendChild(el('p', 'indicador', `Indicador de eficácia: ${minuscula(s.L.eficacia)}.`));
+                } else {
+                    a.appendChild(el('p', 'indicador', `Motivo: ${minuscula(motivoTexto(m))}`));
+                }
+                bloco.appendChild(a);
+            });
+            p2.appendChild(bloco);
+        });
+        if (!escolhidas.length) p2.appendChild(el('p', 'mensagem-vazia', 'Escolha acima as barreiras a incluir.'));
     } else p2.appendChild(el('p', 'mensagem-vazia', 'Não foram identificadas barreiras nesta observação.'));
+    if (semApoio.length) p2.appendChild(el('p', 'aviso-provisorio', `Relatório provisório. ${semApoio.length === 1 ? 'A barreira do item' : 'As barreiras dos itens'} ${listaE(semApoio)} ainda não ${semApoio.length === 1 ? 'tem' : 'têm'} nenhum apoio associado.`));
     p.appendChild(p2);
 
+    // 3. Recolha adicional de informação
+    const av = [];
+    itensAbertos().forEach(i => {
+        if (!r[i]) return;
+        const acoes = sug.filter(s => s.itens.includes(i) && s.L.finalidade === 'Averiguação' && s.itens[0] === i);
+        const previstas = acoes.filter(s => marc(s.id).estado === 'nao');
+        const feitasInsuf = acoes.filter(s => marc(s.id).estado === 'pratica' && marc(s.id).info === 'Ainda não');
+        const semInfo = semInformacao(i, r);
+        if (!previstas.length && !feitasInsuf.length && !semInfo) return;
+        let t = `${rotuloItem(i)}. `;
+        if (semInfo) t += r[i].v === NPO ? 'Não foi possível observar.' : 'Informação insuficiente para apreciação.';
+        else if (previstas.length) t += 'Situação observada, com informação a aprofundar.';
+        feitasInsuf.forEach(s => { t += ` Averiguação realizada, com informação ainda insuficiente: ${minuscula(s.L.texto)}.`; });
+        previstas.forEach(s => { t += ` Ação prevista: ${minuscula(s.L.texto)}. Responsável: ${formatarResponsavel(marc(s.id).responsavel)}.`; });
+        av.push(t.trim());
+    });
+    AREAS.filter(a => !areaAberta(a.nome)).forEach(a => av.push(`Área não abrangida pela observação realizada: ${minuscula(a.nome)}.`));
+    condicoesEscola().filter(x => x.v === 'Não sei').forEach(x => av.push(`Condição com informação insuficiente para apreciação: ${minuscula(condicaoFormal(x))}.`));
+    condicoesEscola().filter(x => x.v === 'Não').forEach(x => av.push(`Condição não assegurada: ${minuscula(condicaoFormal(x))}. A apreciar pela equipa na revisão.`));
     const p3 = el('div', 'sintese-parte');
-    p3.appendChild(el('h5', null, '3. Que apoios vamos implementar ou manter'));
-    const itensBarreiras = barreirasEscolhidas().filter(k => k.startsWith('item:')).map(k => k.slice(5));
-    const apoiosPrimeira = apoios.filter(s => s.itens.some(i => itensBarreiras.includes(i)));
-    if (apoios.length && !apoiosPrimeira.length) p3.appendChild(el('p', 'mensagem-vazia', 'Escolha as barreiras acima. Aqui aparecem os apoios marcados para essas situações. A lista completa está mais abaixo, em «Apoios sugeridos e decisões».'));
-    if (apoiosPrimeira.length) {
-        p3.appendChild(el('p', 'nota-secao so-ecra', 'Aparecem aqui os apoios das barreiras escolhidas. Os outros estão em «Apoios sugeridos e decisões».'));
-        const ul = el('ul', 'lista-sintese');
-        apoiosPrimeira.forEach(s => {
-            const m = marc(s.id);
-            const li = el('li');
-            li.appendChild(el('span', null, s.L.texto));
-            li.appendChild(el('span', 'estado-apoio', m.estado === 'nao' ? ' · a implementar' : ` · já em prática${m.ajuda ? `, ${rotulo(AJUDA, m.ajuda).toLowerCase()}` : ''}`));
-            if (m.estado === 'nao' || m.responsavel) li.appendChild(el('span', 'responsavel', ` · responsável, ${m.responsavel ? m.responsavel : 'por indicar'}`));
-            ul.appendChild(li);
-        });
-        p3.appendChild(ul);
-    } else if (!apoios.length) p3.appendChild(el('p', 'mensagem-vazia', 'Marque nas sugestões os apoios que já se fazem («Já está implementada») e os que vão começar («Ainda não»).'));
+    p3.appendChild(el('h5', null, '3. Aspetos que requerem recolha adicional de informação'));
+    if (av.length) p3.appendChild(listaSimples(av, 'lista-sintese lista-duas-colunas')); else p3.appendChild(el('p', 'mensagem-vazia', 'Sem aspetos a registar.'));
     p.appendChild(p3);
 
+    // 4. Perspetivas, contributos e revisão
+    const contributos = [];
+    if (r['9']) {
+        if (PREF_ALUNO[r['9'].seg.prefAluno]) contributos.push(`Perspetiva do aluno sobre o convívio: ${PREF_ALUNO[r['9'].seg.prefAluno]} (item 9).`);
+        if (PREF_FAMILIA[r['9'].seg.prefFamilia]) contributos.push(`Perspetiva da família sobre o convívio: ${PREF_FAMILIA[r['9'].seg.prefFamilia]} (item 9).`);
+    }
+    itensAbertos().forEach(i => {
+        const o = r[i] && r[i].seg.outro;
+        if (!o || !o.sabe || o.sabe === 'Não se sabe' || !['Família', 'Aluno'].includes(o.fonte)) return;
+        const fonte = o.fonte === 'Família' ? 'da família' : 'do aluno';
+        contributos.push(`Informação ${fonte} sobre ${minuscula(rotuloItem(i))}: ${minuscula(o.sabe)} (item ${i}).`);
+    });
     const p4 = el('div', 'sintese-parte');
-    p4.appendChild(el('h5', null, '4. Como saberemos se os apoios estão a funcionar'));
-    const aImplementar = apoiosPrimeira.filter(s => marc(s.id).estado === 'nao');
-    if (aImplementar.length) p4.appendChild(listaSimples(aImplementar.map(s => `${s.L.texto}. ${s.L.comoSaber || 'Indicador por definir'}`)));
-    const g = el('div', 'form-grid campos-acompanhamento');
-    g.innerHTML = `<div class="form-group"><label for="dataRevisao">Data de revisão</label><input type="date" id="dataRevisao" class="so-ecra"><p class="so-impressao" id="dataRevisaoTexto"></p></div>
-        <div class="form-group"><label for="contributo">Contributo do aluno e da família</label><textarea id="contributo" class="campo-livre so-ecra" rows="2" placeholder="O que o aluno e a família vão dizer ou observar"></textarea><p class="so-impressao campo-livre-relatorio" id="contributoTexto"></p></div>`;
-    p4.appendChild(g);
-    p.appendChild(p4);
-    const dat = g.querySelector('#dataRevisao'), con = g.querySelector('#contributo');
-    dat.value = estado.sintese.dataRevisao; con.value = estado.sintese.contributo;
-    const espelhar = () => { g.querySelector('#dataRevisaoTexto').textContent = dat.value ? formatarData(dat.value) : 'Por indicar'; g.querySelector('#contributoTexto').textContent = con.value || 'Por indicar'; };
+    p4.appendChild(el('h5', null, '4. Perspetivas e contributos do aluno e da família, e revisão'));
+    if (contributos.length) {
+        p4.appendChild(el('p', 'subtitulo-forte', 'Contributos registados no preenchimento'));
+        p4.appendChild(listaSimples(contributos, 'lista-sintese lista-duas-colunas'));
+    }
+    const cc = el('div', 'duas-colunas');
+    cc.appendChild(campoLivre('contributo', contributos.length ? 'Outros contributos já recolhidos' : 'Contributos já recolhidos', 'O que o aluno e a família já disseram', 'Ainda não foram recolhidos.'));
+    cc.appendChild(campoLivre('contributoPrevisto', 'Recolha prevista', 'O que falta perguntar ao aluno ou à família, e quem o faz', 'Por indicar.'));
+    p4.appendChild(cc);
+    const dr = el('div', 'campo-relatorio');
+    dr.innerHTML = '<label for="dataRevisao" class="subtitulo-forte">Data de revisão</label><input type="date" id="dataRevisao" class="so-ecra"><p class="so-impressao" id="dataRevisaoTexto"></p>';
+    p4.appendChild(dr);
+    const dat = dr.querySelector('#dataRevisao');
+    dat.value = estado.sintese.dataRevisao;
+    const espelhar = () => { dr.querySelector('#dataRevisaoTexto').textContent = dat.value ? formatarData(dat.value) : 'Por indicar'; };
     espelhar();
     dat.addEventListener('change', () => { estado.sintese.dataRevisao = dat.value; espelhar(); guardarEstado(); });
-    con.addEventListener('input', () => { estado.sintese.contributo = con.value; espelhar(); guardarEstado(); });
-
-    // O que averiguar
-    const av = [];
-    averiguar.forEach(s => av.push(`${s.L.texto} (item ${s.itens.join(', ')}) · responsável, ${marc(s.id).responsavel || 'por indicar'}`));
-    itensAbertos().forEach(i => { if (semInformacao(i, r)) av.push(`${ITENS[i].titulo} (item ${i}, ${r[i].v.toLowerCase()})`); });
-    AREAS.filter(a => !areaAberta(a.nome)).forEach(a => av.push(`Área não observada, ${a.nome.toLowerCase()}`));
-    condicoesEscola().filter(x => x.v === 'Não sei').forEach(x => av.push(`Condição da escola, ${x.t.charAt(0).toLowerCase() + x.t.slice(1)}`));
-    const p5 = el('div', 'sintese-parte parte-larga');
-    p5.appendChild(el('h5', null, 'O que averiguar'));
-    if (av.length) p5.appendChild(listaSimples(av)); else p5.appendChild(el('p', 'mensagem-vazia', 'Nada por averiguar.'));
-    p.appendChild(p5);
-
-    // Relatório provisório: uma barreira escolhida sem apoio associado
-    const semApoio = barreirasEscolhidas().filter(k => k.startsWith('item:')).map(k => k.slice(5)).filter(item => !apoiosPrimeira.some(s => s.itens.includes(item)));
-    if (semApoio.length) {
-        p.querySelector('h4').textContent = 'O essencial para apoiar este aluno (provisório)';
-        p.appendChild(el('p', 'aviso-provisorio parte-larga', `O relatório é provisório porque ${semApoio.length === 1 ? 'a barreira do item' : 'as barreiras dos itens'} ${semApoio.join(', ')} ainda não ${semApoio.length === 1 ? 'tem' : 'têm'} nenhum apoio associado.`));
-    }
+    p.appendChild(p4);
     c.appendChild(p);
 
-    // Contexto
-    const ctx = criarSecao('Contexto e apoios atuais', 'quebra-antes');
-    const k = estado.contexto;
-    linhaDado('Na turma', val('horasTurma') !== '' ? `${val('horasTurma')} h por semana` : 'Não indicado', ctx);
-    linhaDado('Apoios na escola', k.apoiosEscola.join('; ') || 'Não indicado', ctx);
-    const saude = k.apoiosFora.filter(a => APOIOS_SAUDE.includes(a));
-    const outrosFora = k.apoiosFora.filter(a => !APOIOS_SAUDE.includes(a));
-    if (saude.length) linhaDado('Terapias e saúde fora da escola', saude.join('; '), ctx, 'dado-saude');
-    if (outrosFora.length) linhaDado('Outros apoios fora da escola', outrosFora.join('; '), ctx);
-    linhaDado('Medidas em vigor', k.medidas.join('; ') || 'Não indicado', ctx);
-    if (k.rtp) linhaDado('Relatório técnico-pedagógico', k.rtp, ctx);
-    if (k.diagnostico) linhaDado('Diagnóstico de PEA', k.diagnostico, ctx, 'dado-saude');
-    c.appendChild(ctx);
-
-    // O que foi observado
-    const ob = criarSecao('O que foi observado');
+    // Registo de observação
+    const ob = criarSecao('Registo de observação', 'quebra-antes');
+    ob.appendChild(el('p', 'nota-tabela', 'Nas competências, «apoio individual pontual» indica necessidade de apoio ocasional, «apoio individual frequente» na maioria das oportunidades e «apoio individual sistemático» em quase todas as oportunidades observadas. Estas respostas têm em conta as adaptações já utilizadas pelo aluno. «Sem necessidade de apoio individual» significa que realiza a atividade com essas adaptações, sem ajuda de outra pessoa. Nos restantes itens, «Não observado no período considerado» não permite concluir que a situação não ocorra noutros momentos ou contextos.'));
     AREAS.forEach(a => {
         const ids = a.itens.filter(i => r[i]);
-        if (!ids.length) { if (!areaAberta(a.nome)) ob.appendChild(el('p', 'sinais-categoria', `${a.nome} · área não observada`)); return; }
+        if (!ids.length) {
+            if (!areaAberta(a.nome)) ob.appendChild(el('p', 'sinais-categoria', `${a.nome} · área não abrangida pela observação realizada`));
+            return;
+        }
         ob.appendChild(el('div', 'sinais-categoria', a.nome));
         const tab = el('table', 'tabela-observado');
-        tab.innerHTML = '<thead><tr><th>Item</th><th>Na escola</th><th>Outro contexto</th></tr></thead>';
+        tab.innerHTML = '<thead><tr><th>Item</th><th>Resposta (contexto escolar)</th></tr></thead>';
         const tb = el('tbody');
         ids.forEach(i => {
             const tr = el('tr');
-            tr.appendChild(el('td', null, `${i}. ${ITENS[i].titulo}`));
-            const td = el('td', necessidade(i, r) ? 'com-necessidade' : null, descreverResposta(i));
-            if (i === '17' && r[i].v === 'Sim' && r[i].seg.efeito === 'Não foi identificado desconforto nem dificuldade de participação' && !['Já aconteceu', 'Existe um risco concreto, sem incidente conhecido'].includes((r[i].seg.risco || {}).v)) {
-                td.appendChild(el('p', 'nota-sub', 'Estes movimentos podem ter uma função de autorregulação. Quando não afetam a participação, não há razão para os reduzir (Kapp et al., 2019).'));
-            }
+            tr.appendChild(el('td', null, `${i}. ${rotuloItem(i)}`));
+            const td = el('td', necessidade(i, r) ? 'com-necessidade' : null);
+            td.appendChild(el('span', 'resposta-principal', respostaCurta(i, r)));
+            notasResposta(i, r).forEach(n => td.appendChild(el('span', 'nota-resposta', n)));
             tr.appendChild(td);
-            const o = r[i].seg.outro;
-            tr.appendChild(el('td', null, o && o.sabe ? `${o.fonte || 'Fonte por indicar'}, ${o.sabe.toLowerCase()}` : ''));
             tb.appendChild(tr);
         });
         tab.appendChild(tb);
@@ -1152,41 +1378,61 @@ function construirRelatorio() {
     });
     c.appendChild(ob);
 
-    // Apoios por estado
-    const ap = criarSecao('Apoios sugeridos e decisões');
-    const grupos = [['pratica', 'Já em prática'], ['nao', 'A implementar'], ['impossivel', 'Não é possível agora']];
+    // Registo dos apoios considerados
+    const ap = criarSecao('Registo dos apoios considerados', 'quebra-antes');
+    ap.appendChild(el('p', 'nota-tabela', 'A apreciação do benefício (reduzido, algum ou claro) é feita pelo docente. Nos indicadores, o registo inicial é a resposta dada ao item neste relatório, com as observações do docente.'));
     let algum = false;
-    grupos.forEach(([e, t]) => {
+    [['pratica', 'Implementados'], ['nao', 'Previstos para implementação'], ['impossivel', 'Não implementáveis nas condições atuais']].forEach(([e, t]) => {
         const xs = sug.filter(s => marc(s.id).estado === e);
         if (!xs.length) return;
         algum = true;
         ap.appendChild(el('h5', null, t));
-        ap.appendChild(listaSimples(xs.map(s => {
+        const ul = el('ul', 'lista-apoios');
+        xs.forEach(s => {
             const m = marc(s.id);
-            let x = `${s.L.texto} (item ${s.itens.join(', ')})`;
-            if (e === 'pratica' && m.ajuda) x += `, ${rotulo(AJUDA, m.ajuda).toLowerCase()}`;
-            if (e === 'nao') x += ` · responsável, ${m.responsavel || 'por indicar'}`;
-            if (e === 'impossivel' && m.motivos && m.motivos.length) x += `, ${m.motivos.map(v => rotulo(MOTIVOS, v).toLowerCase()).join('; ')}`;
-            return x;
-        })));
+            const li = el('li');
+            li.appendChild(el('p', 'apoio-texto', `${s.L.texto}.`));
+            li.appendChild(el('p', 'indicador', `Itens associados: ${itensAssociados(s)}.`));
+            if (e === 'pratica') li.appendChild(el('p', 'indicador', `Apreciação: ${apreciacao(s, m)}.`));
+            if (e === 'nao' || (e === 'pratica' && m.responsavel)) li.appendChild(el('p', 'indicador', `Responsável: ${formatarResponsavel(m.responsavel)}.`));
+            if (e === 'impossivel') li.appendChild(el('p', 'indicador', `Motivo: ${minuscula(motivoTexto(m))}`));
+            ul.appendChild(li);
+        });
+        ap.appendChild(ul);
     });
-    if (!algum) ap.appendChild(el('p', 'mensagem-vazia', 'Ainda não foram marcadas decisões sobre as sugestões.'));
+    if (!algum) ap.appendChild(el('p', 'mensagem-vazia', 'Ainda não foram registadas decisões sobre os apoios sugeridos.'));
     c.appendChild(ap);
 
-    // Condições da escola
+    // Condições do contexto escolar
     const ce = condicoesEscola().filter(x => x.v && x.v !== 'Não é necessário nesta situação');
     if (ce.length) {
-        const s = criarSecao('Condições da escola');
-        [['Sim', 'Facilitadores'], ['Em parte', 'A melhorar'], ['Não', 'A resolver'], ['Não sei', 'Por averiguar']].forEach(([v, t]) => {
+        const s = criarSecao('Condições do contexto escolar');
+        s.appendChild(el('p', 'nota-tabela', 'Cada linha indica uma condição avaliada e o estado em que se encontra nas situações em que o aluno dela necessita.'));
+        [['Sim', 'Condições asseguradas'], ['Em parte', 'Condições parcialmente asseguradas'], ['Não', 'Condições não asseguradas'], ['Não sei', 'Condições com informação insuficiente para apreciação']].forEach(([v, t]) => {
             const xs = ce.filter(x => x.v === v);
             if (!xs.length) return;
             s.appendChild(el('h5', null, t));
-            s.appendChild(listaSimples(xs.map(x => `${x.t} (${x.area.toLowerCase()})`)));
+            s.appendChild(listaSimples(xs.map(x => `${condicaoFormal(x)} · ${x.area}.`)));
         });
         c.appendChild(s);
     }
 
-    const nota = el('p', 'relatorio-nota', 'Este documento apoia a observação e o planeamento. Não substitui o relatório técnico-pedagógico nem os procedimentos do Decreto-Lei n.º 54/2018, e pode ser entregue à EMAEI para ajudar a elaborá-lo ou a revê-lo. É uma ferramenta pedagógica de observação e não um instrumento de diagnóstico clínico. CAIDI | NIDCAIDI');
+    // Contexto e apoios atuais
+    const ctx = criarSecao('Contexto e apoios atuais');
+    linhaDado('Horas semanais na turma', val('horasTurma') !== '' ? `${val('horasTurma')} horas` : 'Não indicado', ctx);
+    linhaDado('Apoios na escola', k.apoiosEscola.join('; ') || 'Não indicado', ctx);
+    const saude = k.apoiosFora.filter(x => APOIOS_SAUDE.includes(x));
+    const outrosFora = k.apoiosFora.filter(x => !APOIOS_SAUDE.includes(x));
+    if (saude.length) linhaDado('Terapias e saúde fora da escola', saude.join('; '), ctx, 'dado-saude');
+    if (outrosFora.length) linhaDado('Outros apoios fora da escola', outrosFora.join('; '), ctx);
+    linhaDado('Medidas em vigor', k.medidas.join('; ') || 'Não indicado', ctx);
+    if (k.rtp) linhaDado('Relatório técnico-pedagógico', k.rtp, ctx);
+    if (k.diagnostico) linhaDado('Diagnóstico de PEA', k.diagnostico, ctx, 'dado-saude');
+    c.appendChild(ctx);
+
+    const nota = el('div', 'relatorio-nota');
+    nota.appendChild(el('p', null, 'Este documento apoia a observação e o planeamento na escola e não é um instrumento de diagnóstico. Não substitui o relatório técnico-pedagógico nem os procedimentos previstos no Decreto-Lei n.º 54/2018. Pode ser entregue à EMAEI para apoiar a elaboração ou a revisão desse relatório.'));
+    nota.appendChild(el('p', null, 'CAIDI · NIDCAIDI'));
     c.appendChild(nota);
     atualizarPrevia();
 }
@@ -1202,7 +1448,7 @@ function configurarEventos() {
     OPCOES.forEach(id => document.getElementById(id).addEventListener('change', function () { aplicarModos(); guardarEstado(); }));
     document.getElementById('confirmarAutorizacao').addEventListener('change', function () { document.getElementById('btnEnviar').disabled = !this.checked; });
     document.getElementById('nivel').addEventListener('change', ajustarAreasAoNivel);
-    [...CAMPOS_IDENTIFICACAO, ...CAMPOS_NUMERO].forEach(id => {
+    [...CAMPOS_IDENTIFICACAO, ...CAMPOS_NUMERO, ...CAMPOS_EXTRA].forEach(id => {
         const campo = document.getElementById(id);
         campo.addEventListener('input', function () { this.classList.remove('campo-em-falta'); guardarEstado(); });
         campo.addEventListener('change', () => guardarEstado());
@@ -1218,7 +1464,7 @@ function aplicarModos() {
 
 function guardarEstado() {
     const campos = {};
-    [...CAMPOS_IDENTIFICACAO, ...CAMPOS_NUMERO].forEach(id => { campos[id] = document.getElementById(id).value; });
+    [...CAMPOS_IDENTIFICACAO, ...CAMPOS_NUMERO, ...CAMPOS_EXTRA].forEach(id => { campos[id] = document.getElementById(id).value; });
     const opcoes = {};
     OPCOES.forEach(id => { opcoes[id] = document.getElementById(id).checked; });
     try { sessionStorage.setItem(CHAVE_ARMAZENAMENTO, JSON.stringify({ campos, opcoes, estado })); } catch (e) { /* armazenamento indisponível */ }

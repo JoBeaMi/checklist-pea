@@ -2102,3 +2102,175 @@ h3 {
         column-gap: 18px;
     }
 }
+
+/* Relatório v2.13: registo formal */
+.avisos-coerencia {
+    background: #fff4d6;
+    border-left: 4px solid #e0a800;
+    padding: 8px 12px;
+    margin-bottom: 12px;
+    font-size: 0.92em;
+}
+
+.avisos-coerencia ul {
+    margin: 4px 0 0 18px;
+}
+
+.dado-largo {
+    grid-column: 1 / -1;
+}
+
+.duas-colunas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 18px;
+}
+
+.subtitulo-forte {
+    font-weight: 700;
+    color: var(--caidi-dark);
+    margin: 6px 0 3px;
+    display: block;
+}
+
+.escolha-corpo {
+    flex: 1;
+}
+
+.bloco-barreira {
+    margin: 6px 0 10px 4px;
+}
+
+.barreira-titulo {
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.barreira-chegam {
+    font-style: italic;
+    margin-bottom: 3px;
+}
+
+.apoio-barreira {
+    margin: 3px 0 4px 16px;
+}
+
+.estado-etiqueta {
+    font-weight: 700;
+}
+
+.indicador {
+    margin-left: 12px;
+    font-size: 0.92em;
+    color: #3d4a48;
+}
+
+.lista-apoios {
+    list-style: none;
+    margin: 0 0 8px 0;
+}
+
+.lista-apoios li {
+    margin-bottom: 6px;
+    break-inside: avoid;
+}
+
+.lista-apoios .indicador {
+    margin-left: 0;
+}
+
+.nota-tabela {
+    font-size: 0.85em;
+    color: #4a5560;
+    margin-bottom: 8px;
+}
+
+.tabela-observado th:nth-child(1) { width: 50%; }
+.tabela-observado th:nth-child(2) { width: 50%; }
+
+.resposta-principal,
+.nota-resposta {
+    display: block;
+}
+
+.nota-resposta {
+    font-weight: 400;
+    font-size: 0.88em;
+    color: #4a5560;
+}
+
+.campo-relatorio {
+    margin-top: 6px;
+}
+
+.relatorio-nota p {
+    margin-bottom: 2px;
+}
+
+@media (max-width: 768px) {
+    .duas-colunas {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media print {
+    .secao-sintese {
+        display: block;
+    }
+
+    .secao-sintese .sintese-parte {
+        break-inside: auto;
+    }
+
+    .lista-duas-colunas {
+        columns: 2;
+        column-gap: 18px;
+    }
+
+    .lista-duas-colunas li {
+        break-inside: avoid;
+    }
+
+    .bloco-barreira,
+    .apoio-barreira {
+        break-inside: avoid;
+    }
+
+    .vazio-impressao {
+        display: none !important;
+    }
+
+    .relatorio-secao h5 {
+        break-after: avoid;
+    }
+
+    .campo-relatorio .so-impressao {
+        margin: 0;
+    }
+}
+
+/* Na impressão, a largura da página não deve ativar o esquema de telemóvel */
+@media print {
+    .duas-colunas {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .relatorio-secao .dado-identificacao {
+        grid-template-columns: 170px 1fr;
+        margin-bottom: 3px;
+    }
+
+    .secao-identificacao .dado-identificacao {
+        grid-template-columns: auto 1fr;
+    }
+
+    .secao-identificacao .dado-largo {
+        grid-column: 1 / -1;
+    }
+}
+
+@media print {
+    .header h2 {
+        display: none;
+    }
+}

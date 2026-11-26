@@ -18,7 +18,7 @@ Uma aplicação web gratuita, que funciona no computador, no tablet e no telemó
 - responder às condições da escola das áreas em que há necessidades;
 - ver as sugestões de apoio que correspondem às respostas, com as de segurança primeiro e as restantes em «Ver mais»;
 - dizer, em cada sugestão, se isto já se faz («Já está implementada», e quanto ajuda), se vai começar («Ainda não», e quem fica responsável) ou se não é possível (e porquê);
-- guardar como PDF um relatório que abre com «O essencial para apoiar este aluno».
+- guardar como PDF um relatório em registo formal, que abre com a síntese das necessidades e prioridades de apoio e pode apoiar a EMAEI na elaboração ou na revisão do relatório técnico-pedagógico.
 
 Não é preciso instalar nada nem criar conta.
 
@@ -33,12 +33,12 @@ Não é preciso instalar nada nem criar conta.
 ## Como usar
 
 1. Abrir a página da aplicação.
-2. Preencher a identificação, incluindo o período a que as respostas se referem, e, se souber, o contexto e os apoios.
+2. Preencher a identificação, incluindo a função de quem preenche e o período considerado (o ano letivo é calculado a partir da data), e, se souber, o contexto e os apoios.
 3. Escolher as áreas a observar. A área «Emoções e regulação» e o item 12 (exclusão, troça ou intimidação) estão sempre visíveis. A autonomia pessoal começa fechada a partir do 2.º ciclo.
 4. Responder aos itens. Cada item tem «Ajuda para escolher». As perguntas a seguir aparecem conforme a resposta.
 5. Responder às condições da escola, no fim dos itens.
 6. Clicar em **Ver as sugestões de apoio** e dizer, em cada uma, se isto já se faz. As sugestões que precisam de uma confirmação ficam como possibilidade a ponderar até se responder.
-7. Clicar em **Fazer o relatório**, escolher o que entra na primeira página (até cinco pontos fortes e até três barreiras) e indicar a data de revisão.
+7. Clicar em **Fazer o relatório**, escolher o que entra na síntese (até cinco competências ou fatores facilitadores e até três barreiras), indicar se os apoios implementados respondem às necessidades, registar os contributos do aluno e da família e indicar a data de revisão. Se houver respostas que parecem contraditórias, aparece um aviso no ecrã, que não vai para o PDF.
 8. Clicar em **Guardar como PDF** e escolher «Guardar como PDF» na janela de impressão.
 
 ## Estrutura do projeto
@@ -65,10 +65,11 @@ Não é preciso instalar nada nem criar conta.
 
 ### Editar itens e estratégias
 
-O conteúdo vem dos documentos de trabalho da checklist (itens v2.12 e as sete matrizes das estratégias).
+O conteúdo vem dos documentos de trabalho da checklist (itens v2.12, as sete matrizes das estratégias e a revisão em registo formal da versão 2.13).
 
 - Em `dados.js`, `itens` tem cada item com a pergunta, as opções, os critérios («Ajuda para escolher») e os seguimentos (`seg`). Cada seguimento tem uma chave (`k`), a pergunta (`p`), as opções (`o`) e a condição em que aparece (`se`).
-- Em `dados.js`, `linhas` tem as estratégias, com o identificador (`id`), o item, o texto, a finalidade, o indicador (`comoSaber`), o responsável possível e quem consultar. Uma ação partilhada por vários itens tem o mesmo `id` em todos e aparece uma só vez.
+- Em `dados.js`, `rotulos`, `frasesCompetencias`, `descricaoC`, `descricaoP`, `situacoes` e `escolaRelatorio` têm os textos formais que o relatório usa.
+- Em `dados.js`, `linhas` tem as estratégias, com o identificador (`id`), o item, o texto, a finalidade, os indicadores de implementação (`implementacao`) e de eficácia (`eficacia`), o responsável possível e quem consultar. Uma ação partilhada por vários itens tem o mesmo `id` em todos e aparece uma só vez.
 - Em `estrategias.js`, cada par `'id|item'` tem a condição `quando`, e pode ter `confirmacao` (a pergunta «Confirma que…?»), `primeiro`, `depois`, `verMais`, `opcional` e `planoDepende`.
 
 ```js
