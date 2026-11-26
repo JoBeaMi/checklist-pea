@@ -37,6 +37,13 @@
                 <p><strong>Para que serve.</strong> Esta checklist ajuda a identificar o que facilita e o que dificulta a participação de alunos autistas, com ou sem diagnóstico, e a planear o apoio na escola. Não serve para diagnosticar nem para sinalizar possível autismo.</p>
             </section>
 
+            <section class="continuar" aria-labelledby="titulo-continuar">
+                <h3 id="titulo-continuar">Continuar um preenchimento guardado</h3>
+                <p class="nota-secao">Se guardou um preenchimento num ficheiro, abra-o aqui para continuar ou rever. O ficheiro só abre nesta app.</p>
+                <input type="file" id="ficheiroPreenchimento" accept=".json,application/json" hidden>
+                <button type="button" class="btn btn-secondary" id="btnContinuar">📂 Continuar um preenchimento</button>
+            </section>
+
             <!-- Identificação -->
             <section class="identificacao" aria-labelledby="titulo-identificacao">
                 <h3 id="titulo-identificacao">Identificação do Aluno</h3>
@@ -158,7 +165,9 @@
 
             <section class="acoes">
                 <button type="button" class="btn btn-primary" id="btnSugestoes">Ver as sugestões de apoio</button>
+                <button type="button" class="btn btn-secondary btn-guardar-preenchimento">💾 Guardar o preenchimento</button>
                 <button type="button" class="btn btn-secondary" id="btnLimpar">🔄 Limpar Tudo</button>
+                <p class="nota-secao nota-guardar">«Guardar o preenchimento» cria um ficheiro no seu computador, para continuar mais tarde ou rever na data de revisão. Para o abrir, use esta app, em «Continuar um preenchimento», no início da página. O ficheiro tem os dados do aluno. Guarde-o num local seguro.</p>
             </section>
 
             <section class="sugestoes" id="sugestoes" hidden aria-labelledby="titulo-sugestoes" tabindex="-1">
@@ -174,7 +183,10 @@
             <section class="relatorio" id="relatorio" hidden aria-labelledby="titulo-relatorio" tabindex="-1">
                 <div class="relatorio-header">
                     <h3 id="titulo-relatorio">Relatório de Observação e Planeamento</h3>
-                    <button type="button" class="btn btn-success" id="btnPDF">💾 Guardar como PDF</button>
+                    <div class="botoes-relatorio">
+                        <button type="button" class="btn btn-secondary btn-guardar-preenchimento">💾 Guardar o preenchimento</button>
+                        <button type="button" class="btn btn-success" id="btnPDF">📄 Guardar como PDF</button>
+                    </div>
                 </div>
                 <p class="dica-pdf">Na janela de impressão, escolha <strong>«Guardar como PDF»</strong> como destino.</p>
                 <div id="relatorioConteudo"></div>
@@ -197,7 +209,7 @@
             <p>© CAIDI 2025 | Coordenação Científica: <strong>NIDCAIDI</strong></p>
             <p>Para: Agrupamento de Escolas Padre Vítor Melícias</p>
             <p class="aviso">⚠️ Esta é uma ferramenta pedagógica de observação. Não é um instrumento de diagnóstico clínico.</p>
-            <p class="privacidade">🔒 <strong>Privacidade:</strong> Os dados que identificam o aluno (nome, turma, data, nome do professor e campos de texto) nunca saem deste dispositivo. Ficam guardados temporariamente neste separador do navegador e são apagados quando o fecha ou clica em «Limpar Tudo».<span id="privacidadePartilha"> No fim do relatório, o professor pode escolher partilhar com a CAIDI, sem identificação, as respostas assinaladas e as decisões sobre as sugestões, apenas quando a família autorizou.</span> A página recolhe ainda estatísticas anónimas de visitas (Google Analytics), que não incluem nenhum dado do formulário.</p>
+            <p class="privacidade">🔒 <strong>Privacidade:</strong> Os dados que identificam o aluno (nome, turma, data, nome do professor e campos de texto) nunca saem deste dispositivo. Ficam guardados temporariamente neste separador do navegador e são apagados quando o fecha ou clica em «Limpar Tudo». O professor pode guardar o preenchimento num ficheiro no seu próprio computador, para o continuar mais tarde.<span id="privacidadePartilha"> No fim do relatório, o professor pode escolher partilhar com a CAIDI, sem identificação, as respostas assinaladas e as decisões sobre as sugestões, apenas quando a família autorizou.</span> A página recolhe ainda estatísticas anónimas de visitas (Google Analytics), que não incluem nenhum dado do formulário.</p>
         </footer>
     </div>
 

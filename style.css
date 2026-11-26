@@ -2274,3 +2274,30 @@ h3 {
         display: none;
     }
 }
+
+/* Guardar e continuar um preenchimento */
+.continuar {
+    margin-bottom: 18px;
+}
+
+.continuar .btn {
+    margin-top: 4px;
+}
+
+.nota-guardar {
+    flex-basis: 100%;
+    margin-top: 8px;
+}
+
+.botoes-relatorio {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+@media print {
+    .continuar,
+    .botoes-relatorio {
+        display: none !important;
+    }
+}

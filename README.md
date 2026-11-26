@@ -40,6 +40,7 @@ Não é preciso instalar nada nem criar conta.
 6. Clicar em **Ver as sugestões de apoio** e dizer, em cada uma, se isto já se faz. As sugestões que precisam de uma confirmação ficam como possibilidade a ponderar até se responder.
 7. Clicar em **Fazer o relatório**, escolher o que entra na síntese (até cinco competências ou fatores facilitadores e até três barreiras), indicar se os apoios implementados respondem às necessidades, registar os contributos do aluno e da família e indicar a data de revisão. Se houver respostas que parecem contraditórias, aparece um aviso no ecrã, que não vai para o PDF.
 8. Clicar em **Guardar como PDF** e escolher «Guardar como PDF» na janela de impressão.
+9. Para continuar mais tarde ou rever na data de revisão, clicar em **Guardar o preenchimento**. Fica um ficheiro `.json` no computador do professor, com um nome que não identifica o aluno. Esse ficheiro só abre na app, em **Continuar um preenchimento**, no início da página. O ficheiro tem os dados do aluno e deve ser guardado num local seguro.
 
 ## Estrutura do projeto
 

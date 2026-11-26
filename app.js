@@ -1463,8 +1463,57 @@ function configurarEventos() {
         campo.addEventListener('change', () => guardarEstado());
     });
     window.addEventListener('beforeunload', function (e) {
-        if (Object.keys(estado.respostas).length > 0) { e.preventDefault(); e.returnValue = ''; }
+        if (!aSair && Object.keys(estado.respostas).length > 0) { e.preventDefault(); e.returnValue = ''; }
     });
+    document.querySelectorAll('.btn-guardar-preenchimento').forEach(b => b.addEventListener('click', guardarPreenchimento));
+    document.getElementById('btnContinuar').addEventListener('click', () => document.getElementById('ficheiroPreenchimento').click());
+    document.getElementById('ficheiroPreenchimento').addEventListener('change', function () { if (this.files[0]) abrirPreenchimento(this.files[0]); this.value = ''; });
+}
+
+// ---------- Guardar e continuar um preenchimento (ficheiro no computador do professor) ----------
+
+let aSair = false;
+const MARCA_FICHEIRO = 'checklist-caidi-preenchimento';
+
+function dadosAtuais() {
+    const campos = {};
+    [...CAMPOS_IDENTIFICACAO, ...CAMPOS_NUMERO, ...CAMPOS_EXTRA].forEach(id => { campos[id] = document.getElementById(id).value; });
+    const opcoes = {};
+    OPCOES.forEach(id => { opcoes[id] = document.getElementById(id).checked; });
+    return { campos, opcoes, estado };
+}
+
+function guardarPreenchimento() {
+    const d = Object.assign({ tipo: MARCA_FICHEIRO, versao: CONTEUDO.versao, guardadoEm: new Date().toISOString() }, dadosAtuais());
+    const h = new Date();
+    const hora = `${String(h.getHours()).padStart(2, '0')}${String(h.getMinutes()).padStart(2, '0')}`;
+    const blob = new Blob([JSON.stringify(d, null, 1)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `checklist-caidi-preenchimento-${dataDeHoje()}-${hora}.json`;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+}
+
+function abrirPreenchimento(ficheiro) {
+    const leitor = new FileReader();
+    leitor.onload = () => {
+        let d;
+        try { d = JSON.parse(leitor.result); } catch (e) { d = null; }
+        if (!d || d.tipo !== MARCA_FICHEIRO || !d.estado) {
+            alert('Este ficheiro não é um preenchimento da Checklist CAIDI.');
+            return;
+        }
+        if (Object.keys(estado.respostas).length && !confirm('O preenchimento que está no ecrã vai ser substituído pelo do ficheiro. Deseja continuar?')) return;
+        try { sessionStorage.setItem(CHAVE_ARMAZENAMENTO, JSON.stringify({ campos: d.campos || {}, opcoes: d.opcoes || {}, estado: d.estado })); } catch (e) {
+            alert('Não foi possível abrir o ficheiro neste navegador.');
+            return;
+        }
+        aSair = true;
+        location.reload();
+    };
+    leitor.readAsText(ficheiro);
 }
 
 function aplicarModos() {
@@ -1599,7 +1648,7 @@ function enviarPartilha() {
 function limparFormulario() {
     if (!confirm('Tem a certeza que deseja limpar todos os dados? Esta ação não pode ser revertida.')) return;
     try { sessionStorage.removeItem(CHAVE_ARMAZENAMENTO); } catch (e) { /* nada a apagar */ }
-    window.removeEventListener('beforeunload', () => {});
+    aSair = true;
     estado = novoEstado();
     location.reload();
 }
