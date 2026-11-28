@@ -98,8 +98,8 @@ Para que nenhum preenchimento se perca, a app pode guardar uma cópia numa folha
 
 ### Recuperar o preenchimento de um professor
 
-1. Perguntar ao professor o dia (e, se souber, a hora) em que fez o relatório, o nível de ensino e o período.
-2. Na folha `Copias`, encontrar a linha pela `data_preenchimento` ou pelo `guardado_em`. O mesmo preenchimento pode ter várias linhas com o mesmo `id`. A mais recente é a última.
+1. Perguntar ao professor a escola, o dia (e, se souber, a hora) em que fez o relatório, o nível de ensino e o período.
+2. Na folha `Copias`, encontrar a linha pela `escola` e pela `data_preenchimento` ou pelo `guardado_em`. O mesmo preenchimento pode ter várias linhas com o mesmo `id`. A mais recente é a última.
 3. Copiar o conteúdo da célula `preenchimento` para um ficheiro de texto com a extensão `.json` (por exemplo, `preenchimento.json`) e enviá-lo ao professor.
 4. O professor abre a app, carrega em **Continuar um preenchimento**, escolhe o ficheiro e volta a escrever o nome do aluno, a turma e o seu nome (e os textos livres, se a cópia não os tiver).
 

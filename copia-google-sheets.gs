@@ -3,7 +3,7 @@
 // (sem nome do aluno, turma nem nome do professor), que se pode abrir na app em «Continuar um preenchimento».
 
 const NOME_FOLHA = 'Copias';
-const COLUNAS = ['recebido_em', 'id', 'evento', 'guardado_em', 'data_preenchimento', 'nivel', 'periodo', 'funcao', 'versao', 'preenchimento'];
+const COLUNAS = ['recebido_em', 'id', 'evento', 'guardado_em', 'data_preenchimento', 'escola', 'nivel', 'periodo', 'funcao', 'versao', 'preenchimento'];
 const CAMPOS_PROIBIDOS = ['nomeAluno', 'turma', 'professor'];
 
 function doPost(e) {

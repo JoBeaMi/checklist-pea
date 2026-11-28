@@ -8,7 +8,7 @@ const COPIA_COM_TEXTOS_LIVRES = false;
 const CHAVE_ARMAZENAMENTO = 'checklist-caidi-v2.13';
 const CAMPOS_IDENTIFICACAO = ['nomeAluno', 'turma', 'data', 'nivel', 'professor', 'periodo'];
 const CAMPOS_NUMERO = ['horasTurma'];
-const CAMPOS_EXTRA = ['funcao'];
+const CAMPOS_EXTRA = ['funcao', 'nomeEscola'];
 const OPCOES = ['incluirSaude'];
 
 // Os apoios fora da escola em APOIOS_SAUDE só aparecem no PDF se o professor o escolher
@@ -1213,6 +1213,7 @@ function construirRelatorio() {
     const id = criarSecao(null, 'secao-identificacao');
     linhaDado('Nome do aluno', val('nomeAluno'), id);
     linhaDado('Turma', val('turma'), id);
+    if (val('nomeEscola')) linhaDado('Escola', val('nomeEscola'), id);
     linhaDado('Nível de ensino', val('nivel'), id);
     linhaDado('Data', formatarData(val('data')), id);
     linhaDado('Período considerado', `${val('periodo')} de ${anoLetivo(val('data'))}`, id);
@@ -1617,6 +1618,7 @@ function guardarCopia(evento) {
         evento,
         guardado_em: preenchimento.guardadoEm,
         data_preenchimento: d.campos.data,
+        escola: d.campos.nomeEscola,
         nivel: d.campos.nivel,
         periodo: d.campos.periodo,
         funcao: d.campos.funcao,
