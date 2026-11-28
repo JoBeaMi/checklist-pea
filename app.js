@@ -1,7 +1,7 @@
 // Checklist CAIDI v2.13
 // Endereço da aplicação web do Google Apps Script que guarda a cópia de segurança (ver README).
 // Vazio = não é guardada nenhuma cópia fora do computador do professor.
-const ENDPOINT_COPIA = '';
+const ENDPOINT_COPIA = 'https://script.google.com/macros/s/AKfycbzQ3Na1jaquv9LR7RwejmLXHpdUUvIMoj5kxzE9nlTEe1gi_LAvezN_OtGFOxiS__oV/exec';
 // Se for false, os campos de texto livre não vão na cópia (podem conter nomes)
 const COPIA_COM_TEXTOS_LIVRES = false;
 
