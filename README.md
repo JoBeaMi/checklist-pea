@@ -52,6 +52,7 @@ Não é preciso instalar nada nem criar conta.
 | `condicoes.js` | As funções que as condições usam (`R.is`, `R.ajuda`, `R.ef`, `R.sit`, `R.tem`…) |
 | `app.js` | Funcionamento da aplicação (itens, seguimentos, sugestões, relatório, cópia de segurança, PDF) |
 | `rapida.html`, `rapida.js`, `rapida.css` | Versão rápida, em teste. Usa os mesmos dados, regras e relatório, e muda só a forma de preencher. Não guarda cópia na CAIDI |
+| `word.js` | Guarda o relatório em Word (`.docx`), criado no navegador, com o mesmo texto do PDF. Os logótipos do cabeçalho estão em `LOGOS_WORD`, no início do ficheiro |
 | `style.css` | Aspeto visual, versão para telemóvel e versão para impressão |
 | `copia-google-sheets.gs` | Script do Google Sheets que guarda a cópia de segurança |
 | `logo-caidi.png` | Logótipo |

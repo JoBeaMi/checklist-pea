@@ -190,10 +190,11 @@
                     <div class="botoes-relatorio">
                         <button type="button" class="btn btn-secondary btn-guardar-preenchimento">💾 Guardar o preenchimento</button>
                         <button type="button" class="btn btn-success" id="btnPDF">📄 Guardar como PDF</button>
+                        <button type="button" class="btn btn-success" id="btnWord">📝 Guardar em Word</button>
                     </div>
                     <span class="estado-copia" id="estadoCopia" aria-live="polite"></span>
                 </div>
-                <p class="dica-pdf">Na janela de impressão, escolha <strong>«Guardar como PDF»</strong> como destino.</p>
+                <p class="dica-pdf">Na janela de impressão, escolha <strong>«Guardar como PDF»</strong> como destino. Para mudar o texto, use «Guardar em Word».</p>
                 <div id="relatorioConteudo"></div>
             </section>
 
@@ -211,5 +212,6 @@
     <script src="condicoes.js"></script>
     <script src="estrategias.js"></script>
     <script src="app.js"></script>
+    <script src="word.js"></script>
 </body>
 </html>
