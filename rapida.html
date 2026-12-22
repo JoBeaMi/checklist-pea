@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checklist CAIDI - versão rápida (teste)</title>
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#2D6A63">
+    <link rel="icon" href="logo-caidi.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="rapida.css">
+</head>
+<body class="rapida">
+    <a class="saltar" href="#passos">Saltar para o preenchimento</a>
+    <div class="container">
+        <header class="header">
+            <div class="logo-container"><img src="logo-caidi.png" alt="Logo CAIDI" class="logo" id="logo"></div>
+            <h1>Checklist de Observação e Apoio</h1>
+            <p class="versao-teste">Versão rápida, em teste</p>
+        </header>
+
+        <nav class="barra-passos" aria-label="Passos do preenchimento"><ol id="listaPassos"></ol></nav>
+
+        <main id="passos" tabindex="-1">
+            <section class="passo" data-passo="1" aria-labelledby="t1">
+                <h3 id="t1" tabindex="-1">O aluno</h3>
+                <p class="nota-secao">Esta checklist ajuda a planear o apoio a alunos autistas, com ou sem diagnóstico. Não serve para diagnosticar nem para sinalizar possível autismo.</p>
+                <p class="nota-secao">Já tem um preenchimento guardado? <button type="button" class="ligacao" id="btnContinuar">Abrir o ficheiro</button></p>
+                <input type="file" id="ficheiroPreenchimento" accept=".json,application/json" hidden>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="nomeAluno">Nome do Aluno</label>
+                        <input type="text" id="nomeAluno" placeholder="Nome completo" autocomplete="off" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="turma">Turma</label>
+                        <input type="text" id="turma" placeholder="Ex: 5ºA" autocomplete="off" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="nomeEscola">Escola</label>
+                        <input type="text" id="nomeEscola" placeholder="Nome da escola" autocomplete="off">
+                    </div>
+                    <div class="form-group">
+                        <label for="data">Data</label>
+                        <input type="date" id="data" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="nivel">Nível de ensino</label>
+                        <select id="nivel" required>
+                            <option value="">Escolher</option>
+                            <option>Pré-escolar</option>
+                            <option>1.º ciclo</option>
+                            <option>2.º ciclo</option>
+                            <option>3.º ciclo</option>
+                            <option>Secundário</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="professor">Professor(a)</label>
+                        <input type="text" id="professor" placeholder="Nome do professor" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="funcao">Função</label>
+                        <select id="funcao">
+                            <option value="">Escolher</option>
+                            <option>Educador(a) de infância</option>
+                            <option>Professor(a) titular de turma</option>
+                            <option>Diretor(a) de turma</option>
+                            <option>Docente de educação especial</option>
+                            <option>Outra função</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="periodo">Período considerado</label>
+                        <select id="periodo" required>
+                            <option value="">Escolher</option>
+                            <option>1.º período</option>
+                            <option>2.º período</option>
+                            <option>3.º período</option>
+                            <option>1.º semestre</option>
+                            <option>2.º semestre</option>
+                            <option>Ano letivo</option>
+                        </select>
+                    </div>
+                </div>
+                <details class="bloco-opcional">
+                    <summary>Contexto e apoios atuais (opcional)</summary>
+                <p class="nota-secao">Preencha só o que souber.</p>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="horasTurma">Horas por semana na turma</label>
+                        <input type="number" id="horasTurma" min="0" max="45" step="1" inputmode="numeric">
+                    </div>
+                </div>
+                <fieldset class="grupo-opcoes" data-campo="apoiosEscola">
+                    <legend>Apoios na escola</legend>
+                </fieldset>
+                <fieldset class="grupo-opcoes" data-campo="apoiosFora">
+                    <legend>Apoios fora da escola <span class="legenda-saude"><span class="marca-saude">✚</span> dado de saúde</span></legend>
+                </fieldset>
+                <fieldset class="grupo-opcoes" data-campo="medidas">
+                    <legend>Medidas em vigor (Decreto-Lei n.º 54/2018)</legend>
+                </fieldset>
+                <details class="info-adicional">
+                    <summary>Informação adicional (opcional)</summary>
+                    <div class="form-grid">
+                        <fieldset class="grupo-opcoes grupo-radio" data-campo="rtp" data-tipo="radio">
+                            <legend>Tem relatório técnico-pedagógico?</legend>
+                        </fieldset>
+                        <fieldset class="grupo-opcoes grupo-radio" data-campo="diagnostico" data-tipo="radio">
+                            <legend>Diagnóstico de PEA <span class="legenda-saude"><span class="marca-saude">✚</span> dado de saúde</span></legend>
+                        </fieldset>
+                    </div>
+                </details>
+                </details>
+            </section>
+
+            <section class="passo" data-passo="2" aria-labelledby="t2" hidden>
+                <h3 id="t2" tabindex="-1">O que observou</h3>
+                <p class="nota-secao">Pense no período que indicou. Em cada área, assinale só o que se aplica ao aluno. No fim da área, diga o que fazer com os itens que não assinalou.</p>
+                <div id="checklist"></div>
+            </section>
+
+            <section class="passo" data-passo="3" aria-labelledby="t3" hidden>
+                <h3 id="t3" tabindex="-1">As prioridades</h3>
+                <p class="nota-secao">Escolha até três situações para trabalhar agora. As outras ficam no registo de observação do relatório.</p>
+                <div id="prioridades"></div>
+            </section>
+
+            <section class="passo sugestoes" id="sugestoes" data-passo="4" aria-labelledby="t4" hidden>
+                <h3 id="t4" tabindex="-1">Os apoios</h3>
+                <p class="nota-secao">Em cada prioridade, as perguntas do início ajudam a acertar nas sugestões. Depois, decida sobre cada apoio. Pode deixar por decidir os que não interessam.</p>
+                <div id="sugestoesConteudo"></div>
+            </section>
+
+            <section class="passo" data-passo="5" aria-labelledby="t5" hidden>
+                <h3 id="t5" tabindex="-1">As condições da escola</h3>
+                <p class="nota-secao">Pense nas situações em que este aluno precisa de cada condição. Assinale só o que falha.</p>
+                <div id="escola"></div>
+            </section>
+
+            <section class="passo relatorio" id="relatorio" data-passo="6" aria-labelledby="titulo-relatorio" hidden>
+                <div class="relatorio-header">
+                    <h3 id="titulo-relatorio" tabindex="-1">Relatório de Observação e Planeamento</h3>
+                    <div class="botoes-relatorio">
+                        <button type="button" class="btn btn-success" id="btnPDF">📄 Guardar como PDF</button>
+                        <button type="button" class="btn btn-secondary btn-guardar-preenchimento">💾 Guardar o preenchimento</button>
+                    </div>
+                </div>
+                <div class="so-ecra">
+                    <p class="dica-pdf">Na janela de impressão, escolha <strong>«Guardar como PDF»</strong> como destino.</p>
+                    <label class="opcao-relatorio"><input type="checkbox" id="incluirSaude"> Incluir no PDF a informação de saúde (diagnóstico e apoios fora da escola marcados com ✚)</label>
+                    <p class="nota-secao" id="notaFortes" hidden>As competências da primeira página foram pré-escolhidas a partir das suas respostas. Confirme se são as que melhor descrevem o aluno.</p>
+                    <button type="button" class="ligacao" id="btnVerOpcoes">Mudar o que entra na primeira página</button>
+                </div>
+                <div id="relatorioConteudo"></div>
+            </section>
+
+            <div class="aviso-passo" id="avisoPasso" role="alert" hidden></div>
+            <div class="nav-passos">
+                <button type="button" class="btn btn-secondary" id="btnAnterior">Anterior</button>
+                <button type="button" class="btn btn-primary" id="btnSeguinte">Seguinte</button>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p><button type="button" class="ligacao" id="btnCompleta">Continuar na versão completa</button> · <button type="button" class="ligacao" id="btnLimpar">Limpar tudo</button></p>
+            <p class="privacidade">🔒 <strong>Privacidade:</strong> Nesta versão de teste, nada do que escreve sai deste dispositivo. O preenchimento fica neste separador do navegador e é apagado quando o fecha. Pode guardá-lo num ficheiro no seu computador.</p>
+            <p class="aviso">⚠️ Esta é uma ferramenta pedagógica de observação. Não é um instrumento de diagnóstico clínico.</p>
+            <p>© CAIDI | NIDCAIDI</p>
+        </footer>
+
+        <!-- Elementos que o app.js espera encontrar e que esta versão não mostra -->
+        <div hidden>
+            <div id="listaAreas"></div>
+            <button type="button" id="btnSugestoes"></button>
+            <button type="button" id="btnGerar"></button>
+            <span id="privacidadeCopia"></span>
+        </div>
+    </div>
+
+    <script src="dados.js"></script>
+    <script src="condicoes.js"></script>
+    <script src="estrategias.js"></script>
+    <script src="app.js"></script>
+    <script src="rapida.js"></script>
+</body>
+</html>
