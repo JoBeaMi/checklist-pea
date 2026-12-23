@@ -503,7 +503,15 @@ construirRelatorio = function () {
     }
 };
 
-guardarCopia = function () {}; // em teste, não se guarda nenhuma cópia fora do dispositivo
+// Cópia na CAIDI, igual à da versão completa. Só volta a seguir se houver alterações
+const copiaCompleta = guardarCopia;
+let ultimaCopia = '';
+guardarCopia = function (evento) {
+    const agora = JSON.stringify([dadosAtuais().campos, estado.respostas, estado.marcacoes, estado.escola, estado.sintese, estado.contexto]);
+    if (agora === ultimaCopia) return;
+    ultimaCopia = agora;
+    copiaCompleta(`${evento} (curta)`);
+};
 
 function sugerirFortes() {
     if (rap().fortes || estado.sintese.fortes.length) return;
@@ -552,6 +560,7 @@ function irPara(n, semFoco) {
     document.getElementById('btnSeguinte').textContent = n === 5 ? 'Ver o relatório' : 'Seguinte';
     guardarEstado();
     if (semFoco) return;
+    if (n === 6) guardarCopia('relatorio');
     window.scrollTo(0, 0);
     if (antes !== n) document.querySelector(`.passo[data-passo="${n}"] h3`).focus({ preventScroll: true });
 }
@@ -597,6 +606,7 @@ document.addEventListener('DOMContentLoaded', function () {
         const on = document.body.classList.toggle('ver-opcoes');
         this.textContent = on ? 'Esconder as outras opções' : 'Mudar o que entra na primeira página';
     });
+    ['btnPDF', 'btnWord'].forEach(id => document.getElementById(id).addEventListener('click', () => guardarCopia('relatorio')));
     document.getElementById('btnCompleta').addEventListener('click', () => { guardarEstado(); aSair = true; location.href = 'index.html'; });
     irPara(Math.min(rap().passo || 1, PASSOS.length), true);
 });

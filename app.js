@@ -1594,6 +1594,7 @@ function semTextosLivres(e) {
     const c = JSON.parse(JSON.stringify(e));
     Object.entries(c.respostas || {}).forEach(([id, x]) => {
         const it = ITENS[id];
+        if (it && it.tipo === 'D' && x.v !== 'Não sei') x.v = ''; // interesses, também escritos à mão
         if (!it || !x.seg) return;
         it.seg.forEach(sg => {
             const v = x.seg[sg.k];
