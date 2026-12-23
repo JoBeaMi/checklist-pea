@@ -87,14 +87,15 @@ Se mudar os números ou a ordem dos itens, convém mudar também a versão (`ver
 
 Para que nenhum preenchimento se perca, a app pode guardar uma cópia numa folha de Google Sheets da CAIDI, sempre que o professor faz o relatório ou guarda o preenchimento. A cópia não leva o nome do aluno, a turma nem o nome do professor. Com `COPIA_COM_TEXTOS_LIVRES = false` (no início de `app.js`), também não leva os campos de texto livre.
 
-### Ligar a cópia (cerca de 10 minutos, com a conta da CAIDI)
+### Ligar a cópia (com a conta Google da CAIDI)
 
-1. Criar uma folha de cálculo nova e partilhá-la só com quem a gere.
-2. Na folha, abrir **Extensões → Apps Script**, apagar o conteúdo de `Código.gs`, colar o conteúdo de `copia-google-sheets.gs` e guardar.
-3. Carregar em **Implementar → Nova implementação**, escolher **Aplicação Web**, com «Executar como» a conta da CAIDI e «Quem tem acesso» **Qualquer pessoa**. Autorizar quando o Google pedir.
-4. Copiar o URL da aplicação Web, que termina em `/exec`.
-5. Em `app.js`, pôr esse URL em `const ENDPOINT_COPIA = '…';`.
-6. Fazer um relatório de teste e confirmar que aparece uma linha na folha `Copias`.
+1. Em https://script.google.com, criar um projeto e colar o conteúdo de `copia-google-sheets.gs`.
+2. Escolher a função `prepararFolha` e carregar em **Executar**. Autorizar quando o Google pedir. O registo de execução mostra a ligação da folha, que fica na Drive com o nome «Checklist CAIDI - Cópias de segurança».
+3. Carregar em **Implementar → Nova implementação**, escolher **Aplicação Web**, com «Executar como» a própria conta e «Quem tem acesso» **Qualquer pessoa**.
+4. Pôr o URL que termina em `/exec` em `const ENDPOINT_COPIA = '…';`, no início de `app.js`.
+5. Fazer um relatório de teste e confirmar que aparece uma linha no separador `Copias`.
+
+Para mudar o script sem mudar o URL, usar **Implementar → Gerir implementações → Editar → Nova versão**.
 
 «Qualquer pessoa» quer dizer que qualquer pessoa pode acrescentar uma linha à folha. Não quer dizer que a pode ler.
 
